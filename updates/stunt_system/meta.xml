@@ -1,5 +1,5 @@
 <meta>
-	<info author="Maxral" version="1.0.0" name="Stunt Arena System" description="Complete Stunt Arena Manager, HUD & Records System" type="script" />
+	<info author="Maxral" version="1.1.0" name="Stunt Arena System" description="Complete Stunt Arena Manager, HUD & Records System" type="script" />
 	<min_mta_version client="1.5.3" server="1.5.3" />
 	
 	<script src="shared.luac" type="shared" cache="false" />
@@ -15,6 +15,10 @@
 	<!-- Dropdown DX dos filtros do Gerenciador (mesmo arquivo do stunt_tools): depois do ui_c.lua -->
 	<script src="dropdown_dx_c.luac" type="client" cache="false" />
 	<script src="menu_stunts_c.luac" type="client" cache="false" />
+	<!-- aparencia_c.lua: janela APARÊNCIA (tema Carbon Orange / Classic Dark..., fonte do menu, fundo do menu) -->
+	<script src="aparencia_c.luac" type="client" cache="false" />
+	<!-- ajuda_video_c.lua: janela AJUDA (?) com player do YouTube + guia de comandos; HELP_VIDEO_URL no topo do arquivo -->
+	<script src="ajuda_video_c.luac" type="client" cache="false" />
 	<file src="completed.mp3" />
 	<file src="countdown.mp3" />
 	<file src="failed.mp3" />
@@ -32,10 +36,31 @@
 	<script src="map_c.luac" type="client" cache="false" />
 	<file src="map.png" />
 	<file src="localplayer.png" />
-	<!-- Seletor de fonte (mesmos arquivos do stunt_tools; sincronizado por "hub:fonte") -->
-	<file src="fonts/segoe.ttf" />
-	<file src="fonts/bahnschrift.ttf" />
-	<file src="fonts/calibri.ttf" />
+	<!-- Fontes do menu (Configurações > APARÊNCIA), cópias próprias (resource 100% standalone) dos
+	     arquivos do stunt_tools; SIL Open Font License (assets/fonts/OFL.txt). download="false": o client
+	     só baixa a fonte quando o jogador a escolhe (ou quando o idioma AR pede a Tajawal).
+	     A escolha é sincronizada com o stunt_tools pelo elementData "hub:fonte". -->
+	<file src="assets/fonts/bahnschrift.ttf" />
+	<file src="assets/fonts/studiosans.otf" />
+	<file src="assets/fonts/play.ttf" download="false" />
+	<file src="assets/fonts/russoone.ttf" download="false" />
+	<file src="assets/fonts/rajdhani.ttf" download="false" />
+	<file src="assets/fonts/tajawal.ttf" download="false" />
+	<!-- Ícones PNG (cabeçalho, configurações, ajuda e botões de ação) -->
+	<file src="assets/icons/help.png" />
+	<file src="assets/icons/settings.png" />
+	<file src="assets/icons/sound_on.png" />
+	<file src="assets/icons/sound_off.png" />
+	<file src="assets/icons/yt.png" />
+	<file src="assets/icons/discord.png" />
+	<file src="assets/icons/save.png" />
+	<file src="assets/icons/delete.png" />
+	<file src="assets/icons/open.png" />
+	<file src="assets/icons/preview.png" />
+	<file src="assets/icons/search.png" />
+	<!-- Fundo personalizado: coloque custom_bg.png na pasta do resource e descomente a linha abaixo
+	     (ou cada jogador carrega uma URL em Configurações > APARÊNCIA > Fundo do Menu > Personalizado).
+	<file src="custom_bg.png" /> -->
 	<export function="canUseCV" type="server" />
 	<export function="requireCV" type="server" />
 	<export function="getArenaSpawn" type="server" />

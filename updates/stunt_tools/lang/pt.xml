@@ -27,12 +27,12 @@
     <!-- ============ GERAL (ui_c.lua) ============ -->
     <t id="ui.pressione">PRESSIONE...</t>
     <!-- Rodapé do F7 ao passar o mouse num botão de idioma -->
-    <t id="ui.idioma_hover">Idioma: {nome}  •  clique para usar</t>
+    <t id="ui.idioma_hover">Idioma: {nome}  •  clique para escolher</t>
 
-    <t id="geral.boas_vindas">#FF9900[Stunt Tools] #AAAAAAIniciado! Pressione #FFFFFFF7 #AAAAAApara abrir o Hub, #FFFFFFF4 #AAAAAApara a Galeria de Replays e #FFFFFFH #AAAAAApara Freecam.</t>
+    <t id="geral.boas_vindas">#FF9900[Stunt Tools] #AAAAAAIniciado! Pressione #FFFFFFF7 #AAAAAApara abrir o Hub, #FFFFFF{galeria} #AAAAAApara a Galeria de Replays e #FFFFFF{freecam} #AAAAAApara Freecam.</t>
 
     <!-- ============ MENU PRINCIPAL (F7) ============ -->
-    <t id="menu.titulo">HUB  ·  GERENCIADOR DE STUNT</t>
+    <t id="menu.titulo">STUNT TOOLS  ·  GERENCIADOR DE WARP &amp; TAS</t>
     <t id="menu.col_id">ID</t>
     <t id="menu.col_jogador">Jogador</t>
     <t id="menu.col_veiculo">Veículo</t>
@@ -79,7 +79,7 @@
     <t id="menu.desc_teleportar">Teleporta você e seu veículo até o jogador selecionado na lista.</t>
     <t id="menu.desc_copiar_save">Copia o ponto de save atual do jogador selecionado para o seu /lw.</t>
     <t id="menu.desc_assistir">Assiste o jogador selecionado (modo espectador). Backspace ou /watch para sair.</t>
-    <t id="menu.desc_ajuda">Abre a lista completa de comandos, atalhos e dicas do servidor.</t>
+    <t id="menu.desc_ajuda">Abre a janela de ajuda: vídeo tutorial e a lista de comandos, atalhos e dicas.</t>
     <t id="menu.desc_warp">Define se outros jogadores podem teleportar até você ou copiar seu save.</t>
     <t id="menu.desc_binds">Abre o painel para personalizar suas teclas de atalho e o Auto-Tap.</t>
     <t id="menu.desc_cv">Ativa ou bloqueia a troca rápida de veículos pelo comando /cv.</t>
@@ -92,14 +92,68 @@
 
     <!-- ============ CONFIGURAR TECLAS ============ -->
     <t id="binds.titulo">CONFIGURAÇÕES</t>
-    <t id="binds.tema_classico">TEMA: CLÁSSICO</t>
-    <t id="binds.tema_moderno">TEMA: MODERNO</t>
-    <t id="binds.tema_minimalista">TEMA: MINIMALISTA</t>
-    <t id="binds.tema_hibrido">TEMA: HÍBRIDO</t>
-    <t id="binds.fonte_padrao">FONTE: PADRÃO</t>
-    <t id="binds.fonte_segoe">FONTE: SEGOE UI</t>
-    <t id="binds.fonte_bahnschrift">FONTE: BAHNSCHRIFT</t>
-    <t id="binds.fonte_calibri">FONTE: CALIBRI</t>
+    <t id="binds.aparencia">APARÊNCIA: {tema}</t>
+    <t id="binds.fonte">FONTE: {nome}</t>
+
+    <!-- ============ ÍCONES DO CABEÇALHO (ui_c.lua) ============ -->
+    <t id="ui.cab_ajuda">Ajuda: vídeo tutorial</t>
+    <t id="ui.cab_som_on">Sons da interface: ON  •  clique para silenciar</t>
+    <t id="ui.cab_som_off">Sons da interface: OFF  •  clique para ativar</t>
+    <t id="ui.cab_config">Configurações</t>
+    <t id="ui.fechar">Fechar</t>
+    <t id="ui.fechar_menu">Fechar menu (F7)</t>
+
+    <!-- ============ APARÊNCIA (aparencia_c.lua) ============ -->
+    <t id="apar.titulo">APARÊNCIA</t>
+    <t id="apar.tema">TEMA</t>
+    <t id="apar.fonte">FONTE DO MENU</t>
+    <t id="apar.fundo">FUNDO DO MENU</t>
+    <t id="apar.escurecer">Escurecer</t>
+    <t id="apar.tema_carbon">Carbon Orange</t>
+    <t id="apar.tema_hibrido">Classic Dark</t>
+    <t id="apar.tema_moderno">Moderno</t>
+    <t id="apar.tema_minimalista">Minimalista</t>
+    <t id="apar.tema_classico">Clássico</t>
+    <t id="apar.fonte_unicode">Unicode (sistema)</t>
+    <t id="apar.amostra">Ação rápida: o jogador saltou à frente  ·  0123456789</t>
+    <t id="apar.fonte_fallback">{idioma} precisa de outro alfabeto: o menu usa {fonte} automaticamente.</t>
+    <t id="apar.fundo_solido">Sólido</t>
+    <t id="apar.fundo_gradiente">Gradiente</t>
+    <t id="apar.fundo_carbono">Carbon</t>
+    <t id="apar.fundo_grade">Grade</t>
+    <t id="apar.fundo_custom">Personalizado</t>
+    <t id="apar.carregar">CARREGAR</t>
+    <t id="apar.concluir">CONCLUÍDO</t>
+    <t id="apar.custom_ok">Imagem personalizada carregada. Cole outra URL PNG/JPG e clique CARREGAR para trocar.</t>
+    <t id="apar.custom_falta">Nenhuma imagem ainda: cole uma URL PNG/JPG e clique CARREGAR (ou o servidor coloca custom_bg.png na pasta do resource).</t>
+    <t id="apar.bg_baixando">Baixando imagem...</t>
+    <t id="apar.bg_ok">Imagem de fundo carregada!</t>
+    <t id="apar.bg_erro_url">URL inválida: precisa começar com http:// ou https://</t>
+    <t id="apar.bg_erro_rede">Não foi possível baixar a imagem (confira o link e a conexão).</t>
+    <t id="apar.bg_erro_formato">O arquivo não é uma imagem PNG ou JPG.</t>
+    <t id="apar.bg_erro_disco">Não foi possível salvar a imagem no seu PC.</t>
+    <t id="apar.bg_erro_bloqueado">Download bloqueado: o site não foi autorizado.</t>
+    <t id="apar.dica">As mudanças valem na hora em todos os menus e ficam salvas só neste PC.</t>
+
+    <!-- ============ AJUDA COM VÍDEO (ajuda_video_c.lua) ============ -->
+    <t id="ajudav.titulo">AJUDA  ·  VÍDEO TUTORIAL</t>
+    <t id="ajudav.capitulos">CAPÍTULOS</t>
+    <t id="ajudav.cap_warps">Configs, Binds, Save &amp; Warp</t>
+    <t id="ajudav.cap_ghost">Teste com Ghost</t>
+    <t id="ajudav.cap_tas">Replays TAS</t>
+    <t id="ajudav.cap_mp">Utilitários Multiplayer</t>
+    <t id="ajudav.copiar_link">COPIAR LINK DO VÍDEO</t>
+    <t id="ajudav.comandos">COMANDOS</t>
+    <t id="ajudav.voltar">VOLTAR AO VÍDEO</t>
+    <t id="ajudav.links">LINKS</t>
+    <t id="ajudav.link_copiado">#ff9900[Ajuda] #ffffffLink do {nome} copiado para a área de transferência.</t>
+    <t id="ajudav.carregando">Carregando vídeo...</t>
+    <t id="ajudav.bloqueado">O player de vídeo precisa que o YouTube seja liberado no MTA. Clique abaixo para autorizar.</t>
+    <t id="ajudav.autorizar">AUTORIZAR PLAYER</t>
+    <t id="ajudav.erro_browser">O navegador do MTA está desativado (Configurações &gt; Navegador Web).</t>
+    <t id="ajudav.erro_carregar">Não foi possível carregar o vídeo. Confira a conexão e autorize o player.</t>
+    <t id="ajudav.sem_video">Nenhum vídeo tutorial configurado ainda (HELP_VIDEO_URL no topo do ajuda_video_c.lua).</t>
+    <t id="ajudav.dica">Clique num capítulo para pular para aquele momento do vídeo. Mouse e roda do mouse funcionam dentro do player.</t>
     <t id="binds.save">Salvar (/sw)</t>
     <t id="binds.warp">Voltar (/lw)</t>
     <t id="binds.del">Deletar (/dw)</t>
@@ -140,6 +194,10 @@
     <t id="binds.rastro_off">RASTRO 3D DO GHOST: OFF</t>
     <t id="binds.min_rastro">RASTRO 3D DO GHOST</t>
     <t id="binds.min_tip_rastro">ON: o Ghost desenha uma linha 3D com a trajetória exata que percorreu</t>
+    <t id="binds.som_on">SOM UI: ON</t>
+    <t id="binds.som_off">SOM UI: OFF</t>
+    <t id="binds.min_somui">SOM UI</t>
+    <t id="binds.min_tip_somui">ON: efeitos sonoros nos menus (abrir, fechar, hover, clique, sucesso, alerta)</t>
     <t id="binds.restaurar">RESTAURAR PADRÃO</t>
     <t id="binds.aplicar">APLICAR E SALVAR BINDS</t>
     <!-- Tema Minimalista: switches das CONFIGURAÇÕES -->

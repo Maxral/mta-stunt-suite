@@ -1,0 +1,817 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  stunt_tools - ЯЗЫК: Русский
+  Перевод lang/en.xml (эталон). Отсутствующие здесь ключи берутся из английского.
+  Не меняйте id="...". Сохраняйте метки {nome}, {id}, {n}... и цвета #RRGGBB.
+  Шрифты без кириллицы автоматически заменяются на Bahnschrift.
+-->
+<lang code="RU" name="Русский">
+
+    <!-- ============ ОБЩЕЕ (ui_c.lua) ============ -->
+    <t id="ui.pressione">НАЖМИТЕ...</t>
+    <t id="ui.idioma_hover">Язык: {nome}  •  нажмите, чтобы выбрать</t>
+
+    <t id="geral.boas_vindas">#FF9900[Stunt Tools] #AAAAAAЗапущено! Нажмите #FFFFFFF7 #AAAAAA, чтобы открыть Хаб, #FFFFFF{galeria} #AAAAAA— Галерею повторов и #FFFFFF{freecam} #AAAAAA— Freecam.</t>
+
+    <!-- ============ ГЛАВНОЕ МЕНЮ (F7) ============ -->
+    <t id="menu.titulo">STUNT TOOLS  ·  WARP &amp; TAS</t>
+    <t id="menu.col_id">ID</t>
+    <t id="menu.col_jogador">Игрок</t>
+    <t id="menu.col_veiculo">Транспорт</t>
+    <t id="status.coluna">Статус</t>
+    <t id="status.offline">Не в сети</t>
+    <t id="status.afk">AFK</t>
+    <t id="status.afk_minimizado">AFK (Свёрнуто)</t>
+    <t id="status.afk_inativo">AFK (Бездействие)</t>
+    <t id="status.assistindo">Наблюдает</t>
+    <t id="status.editando">Редактирует</t>
+    <t id="status.testando">Тестирует</t>
+    <t id="status.jogando">Играет</t>
+    <t id="menu.teleportar">ТЕЛЕПОРТ</t>
+    <t id="menu.copiar_save">КОПИРОВАТЬ СЕЙВ</t>
+    <t id="menu.assistir">НАБЛЮДАТЬ (WATCH)</t>
+    <t id="menu.ajuda">ПОМОЩЬ</t>
+    <t id="menu.warp_aberto">МОЙ WARP: ОТКРЫТ</t>
+    <t id="menu.warp_fechado">МОЙ WARP: ЗАКРЫТ</t>
+    <t id="menu.binds">НАСТРОЙКИ</t>
+    <t id="menu.cv_ativo">КОМАНДА /CV: ВКЛ</t>
+    <t id="menu.cv_desativado">КОМАНДА /CV: ВЫКЛ</t>
+    <t id="menu.replays">ПОВТОРЫ</t>
+    <t id="menu.min_warp">МОЙ WARP</t>
+    <t id="menu.min_aberto">ОТКРЫТ</t>
+    <t id="menu.min_fechado">ЗАКРЫТ</t>
+    <t id="menu.min_cv">КОМАНДА /CV</t>
+    <t id="menu.min_ativo">ВКЛ</t>
+    <t id="menu.min_desativado">ВЫКЛ</t>
+    <t id="menu.min_tip_teleportar">Телепорт к выбранному игроку</t>
+    <t id="menu.min_tip_replays">Открыть Галерею повторов</t>
+    <t id="menu.min_tip_copiar">Скопировать сейв игрока</t>
+    <t id="menu.min_tip_watch">Наблюдать за игроком (Watch)</t>
+    <t id="menu.min_tip_config">Настройки и клавиши</t>
+    <t id="menu.min_tip_ajuda">Помощь</t>
+    <t id="menu.min_tip_warp">Открыть / закрыть ваш warp</t>
+    <t id="menu.min_tip_cv">Включить / выключить /cv хаба</t>
+    <t id="menu.bloqueado">(Закрыт)</t>
+    <t id="menu.offline">[не в сети]</t>
+    <t id="menu.dica_padrao">Выберите игрока в списке  •  F7 или X — закрыть</t>
+    <t id="menu.desc_teleportar">Телепортирует вас и ваш транспорт к выбранному игроку.</t>
+    <t id="menu.desc_copiar_save">Копирует текущую точку сейва выбранного игрока в ваш /lw.</t>
+    <t id="menu.desc_assistir">Наблюдение за выбранным игроком. Backspace или /watch — выйти.</t>
+    <t id="menu.desc_ajuda">Открывает окно помощи: видеоурок и список команд, горячих клавиш и советов.</t>
+    <t id="menu.desc_warp">Определяет, могут ли другие игроки телепортироваться к вам или копировать ваш сейв.</t>
+    <t id="menu.desc_binds">Открывает панель настройки горячих клавиш и Auto-Tap.</t>
+    <t id="menu.desc_cv">Разрешает или блокирует быструю смену транспорта командой /cv.</t>
+    <t id="menu.desc_replays">Открывает Галерею повторов: смотрите заезды или соревнуйтесь с Ghost.</t>
+    <t id="menu.msg_binds_salvas">#00ff00[HUB] #ffffffКлавиши успешно сохранены!</t>
+    <t id="menu.msg_selecione_jogador">#ff9900[Watch] #ffffffСначала выберите игрока в списке.</t>
+    <t id="menu.msg_cv_ativo">#00ff00[HUB] #ffffffКоманда /cv хаба ВКЛЮЧЕНА.</t>
+    <t id="menu.msg_cv_desativado">#ff0000[HUB] #ffffffКоманда /cv хаба ВЫКЛЮЧЕНА (/cv игрового режима работает сам по себе).</t>
+
+    <!-- ============ НАСТРОЙКИ ============ -->
+    <t id="binds.titulo">НАСТРОЙКИ</t>
+    <t id="binds.aparencia">ВНЕШНИЙ ВИД: {tema}</t>
+    <t id="binds.fonte">ШРИФТ: {nome}</t>
+
+    <!-- ============ ЗНАЧКИ ЗАГОЛОВКА (ui_c.lua) ============ -->
+    <t id="ui.cab_ajuda">Помощь: видеоурок</t>
+    <t id="ui.cab_som_on">Звуки интерфейса: ВКЛ  •  нажмите, чтобы выключить</t>
+    <t id="ui.cab_som_off">Звуки интерфейса: ВЫКЛ  •  нажмите, чтобы включить</t>
+    <t id="ui.cab_config">Настройки</t>
+    <t id="ui.fechar">Закрыть</t>
+    <t id="ui.fechar_menu">Закрыть меню (F7)</t>
+
+    <!-- ============ ВНЕШНИЙ ВИД (aparencia_c.lua) ============ -->
+    <t id="apar.titulo">ВНЕШНИЙ ВИД</t>
+    <t id="apar.tema">ТЕМА</t>
+    <t id="apar.fonte">ШРИФТ МЕНЮ</t>
+    <t id="apar.fundo">ФОН МЕНЮ</t>
+    <t id="apar.escurecer">Затемнение</t>
+    <t id="apar.tema_carbon">Carbon Orange</t>
+    <t id="apar.tema_hibrido">Classic Dark</t>
+    <t id="apar.tema_moderno">Модерн</t>
+    <t id="apar.tema_minimalista">Минимализм</t>
+    <t id="apar.tema_classico">Классика</t>
+    <t id="apar.fonte_unicode">Unicode (системный)</t>
+    <t id="apar.amostra">Съешь же ещё этих мягких французских булок  ·  0123456789</t>
+    <t id="apar.fonte_fallback">Для языка {idioma} нужен другой алфавит: меню автоматически использует {fonte}.</t>
+    <t id="apar.fundo_solido">Сплошной</t>
+    <t id="apar.fundo_gradiente">Градиент</t>
+    <t id="apar.fundo_carbono">Карбон</t>
+    <t id="apar.fundo_grade">Сетка</t>
+    <t id="apar.fundo_custom">Свой</t>
+    <t id="apar.carregar">ЗАГРУЗИТЬ</t>
+    <t id="apar.concluir">ГОТОВО</t>
+    <t id="apar.custom_ok">Своё изображение загружено. Вставьте другую ссылку PNG/JPG и нажмите ЗАГРУЗИТЬ, чтобы заменить.</t>
+    <t id="apar.custom_falta">Изображения пока нет: вставьте ссылку PNG/JPG и нажмите ЗАГРУЗИТЬ (или сервер кладёт custom_bg.png в папку ресурса).</t>
+    <t id="apar.bg_baixando">Загрузка изображения...</t>
+    <t id="apar.bg_ok">Фоновое изображение загружено!</t>
+    <t id="apar.bg_erro_url">Неверная ссылка: она должна начинаться с http:// или https://</t>
+    <t id="apar.bg_erro_rede">Не удалось скачать изображение (проверьте ссылку и подключение).</t>
+    <t id="apar.bg_erro_formato">Файл не является изображением PNG или JPG.</t>
+    <t id="apar.bg_erro_disco">Не удалось сохранить изображение на ваш ПК.</t>
+    <t id="apar.bg_erro_bloqueado">Загрузка заблокирована: сайт не был разрешён.</t>
+    <t id="apar.dica">Изменения сразу применяются ко всем меню и сохраняются только на этом ПК.</t>
+
+    <!-- ============ ПОМОЩЬ С ВИДЕО (ajuda_video_c.lua) ============ -->
+    <t id="ajudav.titulo">ПОМОЩЬ  ·  ВИДЕОУРОК</t>
+    <t id="ajudav.capitulos">ГЛАВЫ</t>
+    <t id="ajudav.cap_warps">Настройки, бинды, сейв и warp</t>
+    <t id="ajudav.cap_ghost">Тест с Ghost</t>
+    <t id="ajudav.cap_tas">TAS-повторы</t>
+    <t id="ajudav.cap_mp">Мультиплеерные утилиты</t>
+    <t id="ajudav.copiar_link">КОПИРОВАТЬ ССЫЛКУ НА ВИДЕО</t>
+    <t id="ajudav.comandos">КОМАНДЫ</t>
+    <t id="ajudav.voltar">НАЗАД К ВИДЕО</t>
+    <t id="ajudav.links">ССЫЛКИ</t>
+    <t id="ajudav.link_copiado">#ff9900[Помощь] #ffffffСсылка на {nome} скопирована в буфер обмена.</t>
+    <t id="ajudav.carregando">Загрузка видео...</t>
+    <t id="ajudav.bloqueado">Видеоплееру нужно, чтобы YouTube был разрешён в MTA. Нажмите ниже, чтобы разрешить.</t>
+    <t id="ajudav.autorizar">РАЗРЕШИТЬ ПЛЕЕР</t>
+    <t id="ajudav.erro_browser">Веб-браузер MTA отключён (Настройки &gt; Веб-браузер).</t>
+    <t id="ajudav.erro_carregar">Не удалось загрузить видео. Проверьте подключение и разрешите плеер.</t>
+    <t id="ajudav.sem_video">Видеоурок ещё не настроен (HELP_VIDEO_URL в начале ajuda_video_c.lua).</t>
+    <t id="ajudav.dica">Нажмите на главу, чтобы перейти к этому моменту видео. Мышь и колесо работают внутри плеера.</t>
+
+    <t id="binds.save">Сохранить (/sw)</t>
+    <t id="binds.warp">Загрузить (/lw)</t>
+    <t id="binds.del">Удалить (/dw)</t>
+    <t id="binds.priv">Приватно (/privado)</t>
+    <t id="binds.autotap">Auto-Tap мотоцикла</t>
+    <t id="binds.objinv">Невидимые объекты</t>
+    <t id="binds.hideply">Скрыть игроков</t>
+    <t id="binds.transply">Прозрачные игроки</t>
+    <t id="binds.replay">Записать повтор</t>
+    <t id="binds.stopghost">Остановить Ghost</t>
+    <t id="binds.galeria">Открыть Галерею повторов</t>
+    <t id="binds.freecam">Freecam + телепорт</t>
+    <t id="binds.reparar">Починить / перевернуть транспорт</t>
+    <t id="binds.nitro">Установить / пополнить нитро</t>
+    <t id="binds.motor">Двигатель вкл / выкл</t>
+    <t id="ferr.freecam_on">Freecam включена: WASD — движение, SHIFT — быстрее, ALT — медленнее. Нажмите клавишу ещё раз, чтобы телепортироваться сюда.</t>
+    <t id="ferr.freecam_off">Телепорт в позицию камеры.</t>
+    <t id="ferr.freecam_bloq">Freecam сейчас недоступна (повтор, /watch или камера редактора).</t>
+    <t id="ferr.freecam_passageiro">Freecam недоступна для пассажира.</t>
+    <t id="ferr.sem_veiculo">Вы должны управлять транспортом.</t>
+    <t id="ferr.reparado">Транспорт починен и перевёрнут.</t>
+    <t id="ferr.nitro_ok">Нитро установлено и пополнено.</t>
+    <t id="ferr.nitro_nao">Этот транспорт не поддерживает нитро.</t>
+    <t id="ferr.motor_on">Двигатель включён.</t>
+    <t id="ferr.motor_off">Двигатель выключен.</t>
+    <t id="binds.escutando">... Нажмите клавишу ...</t>
+    <t id="binds.nenhuma">НЕТ</t>
+    <t id="binds.autotap_segurar">РЕЖИМ AUTO-TAP: УДЕРЖАНИЕ</t>
+    <t id="binds.autotap_alternar">РЕЖИМ AUTO-TAP: ПЕРЕКЛЮЧЕНИЕ</t>
+    <t id="binds.hud_on">HUD СПИДОМЕТР: ВКЛ</t>
+    <t id="binds.hud_off">HUD СПИДОМЕТР: ВЫКЛ</t>
+    <t id="binds.camlw_on">СБРОС КАМЕРЫ ПРИ /LW: ВКЛ</t>
+    <t id="binds.camlw_off">СБРОС КАМЕРЫ ПРИ /LW: ВЫКЛ</t>
+    <t id="binds.min_camlw">СБРОС КАМЕРЫ ПРИ /LW</t>
+    <t id="binds.min_tip_camlw">ВКЛ: когда /lw отпускает транспорт, камера возвращается за него</t>
+    <t id="binds.rastro_on">3D-СЛЕД GHOST: ВКЛ</t>
+    <t id="binds.rastro_off">3D-СЛЕД GHOST: ВЫКЛ</t>
+    <t id="binds.min_rastro">3D-СЛЕД GHOST</t>
+    <t id="binds.min_tip_rastro">ВКЛ: Ghost рисует 3D-линию точного пройденного пути</t>
+    <t id="binds.som_on">ЗВУК UI: ВКЛ</t>
+    <t id="binds.som_off">ЗВУК UI: ВЫКЛ</t>
+    <t id="binds.min_somui">ЗВУК UI</t>
+    <t id="binds.min_tip_somui">ВКЛ: звуковые эффекты меню (открыть, закрыть, наведение, клик, успех, тревога)</t>
+    <t id="binds.restaurar">ВОССТАНОВИТЬ ПО УМОЛЧАНИЮ</t>
+    <t id="binds.aplicar">ПРИМЕНИТЬ И СОХРАНИТЬ КЛАВИШИ</t>
+    <t id="binds.min_autotap">РЕЖИМ AUTO-TAP</t>
+    <t id="binds.min_segurar">УДЕРЖАНИЕ</t>
+    <t id="binds.min_alternar">ПЕРЕКЛЮЧЕНИЕ</t>
+    <t id="binds.min_hud">HUD СПИДОМЕТР</t>
+    <t id="binds.min_ligado">ВКЛ</t>
+    <t id="binds.min_desligado">ВЫКЛ</t>
+    <t id="binds.min_tip_autotap">Удерживать клавишу или переключать</t>
+    <t id="binds.min_tip_hud">Показать / скрыть спидометр</t>
+
+    <!-- ============ HUD СПИДОМЕТР (чат) ============ -->
+    <t id="hud.msg_ativado">#00ff00[HUD] #ffffffСпидометр хаба ВКЛЮЧЁН.</t>
+    <t id="hud.msg_desativado">#ff0000[HUD] #ffffffСпидометр хаба ВЫКЛЮЧЕН.</t>
+    <t id="hud.msg_generico">#ff9900[HUD] #ffffffЗапущен сторонний HUD/спидометр: #ffff00{lista}#ffffff. Он получил флаг hideHud; если он всё ещё перекрывает, попросите админа его остановить.</t>
+
+    <!-- ============ РЕЖИМ НАБЛЮДЕНИЯ (/watch) ============ -->
+    <t id="watch.assistindo">НАБЛЮДЕНИЕ:</t>
+    <t id="watch.espectadores">ЗРИТЕЛИ ({n}):</t>
+    <t id="watch.dica">[BACKSPACE] или /watch — выйти  •  /copiarsave — скопировать его сейв</t>
+
+    <!-- ============ ПОМОЩЬ ============ -->
+    <t id="ajuda.titulo">ПОМОЩЬ  ·  КОМАНДЫ</t>
+    <t id="ajuda.entendi">ПОНЯТНО</t>
+    <t id="ajuda.texto">
+        <l>--- СЕЙВЫ И WARP ---</l>
+        <l>СОХРАНИТЬ: /save или /sw</l>
+        <l>ЗАГРУЗИТЬ: /warp или /lw</l>
+        <l>УДАЛИТЬ: /delwarp или /dw</l>
+        <l/>
+        <l>--- ФИКСИРОВАННЫЕ СЛОТЫ ТРЕНИРОВКИ (нужен вход в аккаунт) ---</l>
+        <l>/sw 1 … /sw 5 -&gt; сохраняет позицию, поворот, скорость и транспорт в этот слот.</l>
+        <l>/lw 1 … /lw 5 -&gt; возврат в слот. Хранятся в вашем аккаунте, даже после перезапуска сервера. /sw и /lw без номера работают как раньше.</l>
+        <l/>
+        <l>ПРИВАТНО: /privado</l>
+        <l/>
+        <l>ТРАНСПОРТ: /cv, /del, /gm</l>
+        <l/>
+        <l>В Игровом режиме (измерение 0) /sw сохраняет только при ОСТАНОВЛЕННОМ транспорте (до 5 км/ч), касающемся земли. Персонал (Admin / SuperModerator / Moderator) может сохраняться свободно.</l>
+        <l/>
+        <l>--- РЕЖИМ НАБЛЮДЕНИЯ (/watch) ---</l>
+        <l>/watch [id или часть ника] -&gt; наблюдение за игроком (камера следует за ним). Также кнопкой НАБЛЮДАТЬ (WATCH) в F7, выбрав игрока в списке.</l>
+        <l>Backspace или /watch (без аргументов) -&gt; выход: вы возвращаетесь точно туда, где были, в тот же транспорт. Во время наблюдения вы «припаркованы» (заморожены, невидимы и без коллизий).</l>
+        <l>/copiarsave -&gt; во время наблюдения копирует сейв игрока, за которым вы смотрите (или /copiarsave [id или ник] в любой момент).</l>
+        <l>Учитывается МОЙ WARP: ЗАКРЫТ игрока. В Игровом режиме нужно стоять (до 3 км/ч) на земле, чтобы начать наблюдение (для персонала ограничений нет).</l>
+        <l/>
+        <l>--- HUD СПИДОМЕТР (/stanthud) ---</l>
+        <l>Необязательный спидометр в правом нижнем углу: КМ/Ч, MPH, передача/обороты и заряд нитро. По умолчанию ВЫКЛ; включается командой /stanthud или в НАСТРОЙКИ &gt; HUD СПИДОМЕТР (выбор сохраняется). Когда включён, скрывает родные элементы HUD GTA, чтобы они не перекрывались.</l>
+        <l/>
+        <l>--- ПОГОДА / ВРЕМЯ (только у вас) ---</l>
+        <l>/timeset [час]  -&gt; задаёт час (0-23). Можно с минутами: /timeset 17:30</l>
+        <l>/w [id]  -&gt; меняет погоду (0-255). Напр. /w 1</l>
+        <l/>
+        <l>Часы ЗАМОРОЖЕНЫ (по умолчанию 12:00): небо и тени не меняются между попытками — идеально для записи клипов. Выбранное время/погода не влияют на других игроков.</l>
+        <l/>
+        <l>--- ВИЗУАЛ ДЛЯ ТРЕНИРОВКИ / ЗАПИСИ (только у вас) ---</l>
+        <l>[I] Невидимые объекты -&gt; переключатель: показывает невидимые рампы, стены и платформы карты полупрозрачными. При выключении они снова невидимы. Если ничего не видно, используйте /objdebug рядом с объектом, чтобы узнать, как карта его скрывает.</l>
+        <l/>
+        <l>[O] Скрыть игроков -&gt; другие игроки и их транспорт ИСЧЕЗАЮТ с экрана (без звука мотора, дыма, фар, нитро, тени и ника) — идеально для чистых клипов.</l>
+        <l/>
+        <l>[K] Прозрачные игроки -&gt; другие игроки и транспорт становятся полупрозрачными ПРИЗРАКАМИ (без салона машины сквозь кузов) — идеально для тренировок в группе, не загораживая трассу.</l>
+        <l/>
+        <l>O и K взаимозаменяемы: включение одного выключает другое. Повторное нажатие той же клавиши возвращает всё как было. Вас и ваш транспорт это не затрагивает. Клавиши меняются в НАСТРОЙКАХ и не работают при открытом чате или курсоре.</l>
+        <l/>
+        <l>--- СЕГМЕНТИРОВАННЫЙ ПОВТОР ---</l>
+        <l>[F10] Записать повтор -&gt; за рулём транспорта начинает запись ваших действий. Каждый SAVE (/sw) становится чекпоинтом; каждый WARP (/lw) стирает неудачную попытку и перематывает запись к сейву без швов: в итоге остаётся только чистый заезд.</l>
+        <l>Нажмите F10 ещё раз, чтобы закончить: дайте название и выберите СОХРАНИТЬ ЛОКАЛЬНО (.CSV), СОХРАНИТЬ И ОПУБЛИКОВАТЬ В ГАЛЕРЕЕ (виден всему персоналу) или ОТМЕНИТЬ.</l>
+        <l/>
+        <l>--- ГАЛЕРЕЯ И ПЛЕЕР (/replays, кнопка ПОВТОРЫ или клавиша F4) ---</l>
+        <l>[F4] Открыть Галерею повторов -&gt; открывает/закрывает галерею напрямую, без F7 (закрывает меню F7, если оно открыто). Клавиша меняется в НАСТРОЙКИ &gt; Открыть Галерею повторов и не работает при активном чате, консоли или текстовом поле.</l>
+        <l>Фильтр по Мои повторы (локальные) или Общая галерея, поиск по названию/автору/транспорту; СМОТРЕТЬ (или двойной клик), ОПУБЛИКОВАТЬ или УДАЛИТЬ.</l>
+        <l>В плеере: Пробел = пуск/пауза, Стрелки = -3с/+3с, клик по полосе — переход, кнопки 0.1x–4x, LOOP, K = камера СЛЕДОВАНИЕ/FLYCAM, H = скрыть интерфейс, ESC или Backspace = выход.</l>
+        <l>СЛЕДОВАНИЕ: родная камера GTA за машиной повтора (не проходит сквозь рампы). Скройте UI (H), чтобы вращать мышью; V меняет дистанцию.</l>
+        <l>FLYCAM: WASD — движение, Q/E — вниз/вверх, Shift — быстро, Ctrl — медленно, колесо меняет скорость. При скрытом интерфейсе мышь вращает камеру без удержания кнопки.</l>
+        <l>Плеер применяет время и погоду записи и возвращает ваши при выходе.</l>
+        <l/>
+        <l>--- РЕЖИМ GHOST (гонка против повтора) ---</l>
+        <l>В галерее выберите режим Ghost и нажмите ГОНКА ПРОТИВ (GHOST): вы продолжаете ехать, а полупрозрачная машина повторяет заезд на трассе.</l>
+        <l>Синхр. с Warp + Loop: ghost перезапускается при каждом warp (/lw), так что вы стартуете вместе.</l>
+        <l>Только непрерывный Loop: ghost едет без остановки, игнорируя warp.</l>
+        <l>Отрезок A-B: отметьте A и B в плеере повторов (клавиша L / кнопка A-B), выйдите и запустите Ghost этого же повтора: он крутится только внутри A-B, всегда начиная с A (и Синхр. стартует с A).</l>
+        <l>3D-след: Ghost рисует свой точный путь 3D-линией (переключается в галерее или в F7 &gt; Настройки).</l>
+        <l>Остановить: клавиша L (настраивается в НАСТРОЙКИ &gt; Остановить Ghost), /stopghost или ОСТАНОВИТЬ GHOST в галерее.</l>
+    </t>
+
+    <!-- ============ ГАЛЕРЕЯ ПОВТОРОВ ============ -->
+    <t id="galeria.titulo">ГАЛЕРЕЯ ПОВТОРОВ</t>
+    <t id="galeria.lbl_categoria">Категория</t>
+    <t id="galeria.lbl_pesquisar">Поиск</t>
+    <t id="galeria.lbl_criador">Автор</t>
+    <t id="galeria.lbl_ordenar">Сортировка</t>
+    <t id="galeria.lbl_ghost">Режим Ghost</t>
+    <t id="galeria.cat_todos">Все</t>
+    <t id="galeria.cat_local">Мои повторы (локальные .csv)</t>
+    <t id="galeria.cat_geral">Общая галерея (сервер)</t>
+    <t id="galeria.cat_rascunhos">Черновики (TAS)</t>
+    <t id="galeria.cat_publicados">Локальные (уже опубликованы)</t>
+    <t id="galeria.todos_criadores">Все авторы</t>
+    <t id="galeria.ordem_recentes">Новые</t>
+    <t id="galeria.ordem_antigos">Старые</t>
+    <t id="galeria.ordem_maior">Самые длинные</t>
+    <t id="galeria.ordem_menor">Самые короткие</t>
+    <t id="galeria.ordem_nome">Название (А-Я)</t>
+    <t id="galeria.ghost_sync">Синхр. с Warp + Loop</t>
+    <t id="galeria.ghost_loop">Только непрерывный Loop</t>
+    <t id="galeria.col_nome">Название повтора</t>
+    <t id="galeria.col_criador">Автор</t>
+    <t id="galeria.col_veiculo">Транспорт</t>
+    <t id="galeria.col_duracao">Длит.</t>
+    <t id="galeria.col_tipo">Тип</t>
+    <t id="galeria.col_origem">Источник</t>
+    <t id="galeria.tipo_1take">1-Take</t>
+    <t id="galeria.tipo_tas_1">TAS (1)</t>
+    <t id="galeria.tipo_tas_n">TAS ({n})</t>
+    <t id="galeria.origem_local">Локальный</t>
+    <t id="galeria.origem_local_pub">Локальный (опубл. #{id})</t>
+    <t id="galeria.sufixo_rascunho">(Черновик)</t>
+    <t id="confirma.titulo">ИМЯ УЖЕ ЕСТЬ</t>
+    <t id="confirma.duplicado">Повтор с именем '{nome}' уже существует. Всё равно сохранить как '{novo}'?</t>
+    <t id="confirma.sim">ДА</t>
+    <t id="confirma.nao">НЕТ</t>
+    <t id="galeria.origem_rascunho">Черновик (TAS)</t>
+    <t id="galeria.origem_sessoes">· {n} сесс.</t>
+    <t id="galeria.origem_geral">Общий #{id}</t>
+    <t id="galeria.origem_meu">(мой)</t>
+    <t id="galeria.correr_ghost">ГОНКА ПРОТИВ (GHOST)</t>
+    <t id="galeria.gravar_fila">● ЗАПИСАТЬ ОЧЕРЕДЬ</t>
+    <t id="galeria.ghost_fila">Запись очереди (Режим кино)</t>
+    <t id="player.galeria">ГАЛЕРЕЯ (F4)</t>
+    <t id="player.fila_on">ОЧЕРЕДЬ: ВКЛ</t>
+    <t id="player.fila_off">ОЧЕРЕДЬ: ВЫКЛ</t>
+    <t id="rmsg.fila_concluida">#00ff00Запись очереди завершена!</t>
+    <t id="galeria.parar_ghost">ОСТАНОВИТЬ GHOST</t>
+    <t id="galeria.rastro_on">3D-СЛЕД: ВКЛ</t>
+    <t id="galeria.rastro_off">3D-СЛЕД: ВЫКЛ</t>
+    <t id="galeria.min_tip_rastro_on">3D-след Ghost: ВКЛ (нажмите, чтобы выключить)</t>
+    <t id="galeria.min_tip_rastro_off">3D-след Ghost: ВЫКЛ (нажмите, чтобы включить)</t>
+    <t id="galeria.assistir">СМОТРЕТЬ ПОВТОР</t>
+    <t id="galeria.publicar">ОПУБЛИКОВАТЬ В ГАЛЕРЕЕ</t>
+    <t id="galeria.continuar">ПРОДОЛЖИТЬ ЗАПИСЬ</t>
+    <t id="galeria.clonar">КЛОНИРОВАТЬ В ЧЕРНОВИК</t>
+    <t id="galeria.juntar">ОБЪЕДИНИТЬ ПОВТОРЫ</t>
+    <t id="galeria.deletar">УДАЛИТЬ</t>
+    <t id="galeria.confirmar_delete">ПОДТВЕРДИТЬ УДАЛЕНИЕ?</t>
+    <t id="galeria.atualizar">ОБНОВИТЬ СПИСОК</t>
+    <t id="galeria.renomear">ПЕРЕИМЕНОВАТЬ</t>
+    <t id="galeria.exportar">ЭКСПОРТ .CSV</t>
+    <t id="galeria.fechar">ЗАКРЫТЬ</t>
+    <t id="galeria.copiar_dica">Скопировать путь к папке повторов, чтобы открыть её в Windows (Win+R + Ctrl+V)</t>
+    <t id="galeria.min_assistir">СМОТРЕТЬ</t>
+    <t id="galeria.min_continuar">ПРОДОЛЖИТЬ</t>
+    <t id="galeria.min_tip_assistir">Смотреть повтор (двойной клик по списку)</t>
+    <t id="galeria.min_tip_continuar">Продолжить запись с этого повтора</t>
+    <t id="galeria.min_tip_ghost">Гонка против Ghost</t>
+    <t id="galeria.min_tip_fila">Запись очереди (Режим кино)</t>
+    <t id="galeria.min_tip_clonar">Клонировать в черновик</t>
+    <t id="galeria.min_tip_juntar">Объединить повторы</t>
+    <t id="galeria.min_tip_publicar">Опубликовать в Общей галерее</t>
+    <t id="galeria.min_tip_renomear">Переименовать</t>
+    <t id="galeria.min_tip_exportar">Экспорт .csv</t>
+    <t id="galeria.min_tip_copiar">Скопировать путь к папке повторов</t>
+    <t id="galeria.min_tip_atualizar">Обновить список</t>
+    <t id="galeria.min_tip_deletar">Удалить</t>
+    <t id="galeria.min_tip_confirmar_delete">Нажмите ещё раз для подтверждения</t>
+    <t id="galeria.min_tip_fechar">Закрыть</t>
+    <t id="galeria.msg_copiado">Путь к папке скопирован! Нажмите Win+R и Ctrl+V в Windows, чтобы открыть её.</t>
+    <t id="galeria.msg_pasta">#aaaaaaПапка: #ffffff{pasta}</t>
+    <t id="galeria.st_copiado">Путь к папке повторов скопирован (Win+R + Ctrl+V).</t>
+    <t id="galeria.st_copiar_falhou">Не удалось скопировать в буфер обмена.</t>
+    <t id="galeria.st_exportado">Экспортировано: {arquivo}</t>
+    <t id="galeria.st_falha_exportar">Ошибка экспорта: {erro}</t>
+    <t id="galeria.msg_exportado">#ff3333[Replay] #00ff00Экспортировано: #ffffff{arquivo}</t>
+    <t id="galeria.msg_no_pc">#aaaaaaНа вашем ПК: #ffffff{caminho}</t>
+    <t id="galeria.st_contagem">{total} повторов  ({locais} локальных, {rascunhos} черновиков, {geral} в Общей галерее)</t>
+    <t id="galeria.st_selecione">Выберите повтор в списке.</t>
+    <t id="galeria.st_nao_encontrado">Файл не найден: {arquivo}</t>
+    <t id="galeria.st_aguarde_download">Дождитесь окончания текущей загрузки.</t>
+    <t id="galeria.st_baixando">Загрузка повтора #{id} из Общей галереи...</t>
+    <t id="galeria.st_falha_download">Ошибка загрузки: {erro}</t>
+    <t id="galeria.st_rascunho_nao_publica">Черновики нельзя публиковать: продолжите его и сохраните как ФИНАЛЬНЫЙ ПОВТОР.</t>
+    <t id="galeria.st_ja_na_geral">Этот повтор уже в Общей галерее.</t>
+    <t id="galeria.st_ja_publicado">Этот повтор уже опубликован (#{id}).</t>
+    <t id="galeria.st_enviando">Отправка в Общую галерею...</t>
+    <t id="galeria.st_so_criador_deletar">Удалить этот повтор может только автор или модератор.</t>
+    <t id="galeria.st_confirmar_delete">Нажмите УДАЛИТЬ ещё раз для подтверждения: {nome}</t>
+    <t id="galeria.st_local_deletado">Локальный повтор удалён: {nome}</t>
+    <t id="galeria.st_deletando">Удаление из Общей галереи...</t>
+    <t id="galeria.st_deletado_geral">Повтор #{id} удалён из Общей галереи.</t>
+    <t id="galeria.st_nao_deletar">Не удалось удалить: {erro}</t>
+    <t id="galeria.st_selecione_rascunho">Выберите черновик (Категория: Черновики (TAS)).</t>
+    <t id="galeria.st_nao_continuar">Не удалось продолжить: {erro}</t>
+    <t id="galeria.st_so_local_clonar">Выберите локальный финальный повтор (Категория: Мои повторы) для клонирования.</t>
+    <t id="galeria.st_nao_clonar">Не удалось клонировать: {erro}</t>
+    <t id="galeria.st_clonado">«{nome}» клонирован в черновик: {arquivo} (финальный повтор не изменён).</t>
+    <t id="galeria.st_so_criador_renomear">Переименовать этот повтор может только автор или админ.</t>
+    <t id="galeria.st_renomeando">Переименование повтора #{id} в Общей галерее...</t>
+    <t id="galeria.st_renomeado_local">Переименован в: {nome}  ({arquivo})</t>
+    <t id="galeria.st_renomeado_geral">Повтор #{id} переименован в: {nome}</t>
+    <t id="galeria.st_nao_renomear">Не удалось переименовать: {erro}</t>
+    <t id="galeria.st_nao_juntar">Не удалось объединить: {erro}</t>
+    <t id="galeria.st_juntado">Повторы объединены: {nome} ({arquivo}), расстояние в месте стыка {dist} м. Оригиналы не изменены.</t>
+
+    <!-- ============ ПЕРЕИМЕНОВАНИЕ ============ -->
+    <t id="renomear.titulo">ПЕРЕИМЕНОВАТЬ ПОВТОР</t>
+    <t id="renomear.dica">Новое имя (символы \ / : * ? " &lt; &gt; | удаляются)</t>
+    <t id="renomear.confirmar">ПОДТВЕРДИТЬ</t>
+    <t id="renomear.cancelar">ОТМЕНА</t>
+    <t id="galeria.excluir_titulo">УДАЛИТЬ ПОВТОР</t>
+    <t id="galeria.excluir_pergunta">Удалить «{nome}»?</t>
+    <t id="galeria.excluir_sim">ДА (Enter)</t>
+    <t id="galeria.excluir_nao">НЕТ (ESC)</t>
+    <t id="renomear.invalido">Введите корректное имя.</t>
+
+    <!-- ============ ОБЪЕДИНЕНИЕ ПОВТОРОВ ============ -->
+    <t id="juntar.titulo">ОБЪЕДИНИТЬ ПОВТОРЫ</t>
+    <t id="juntar.parte1">Часть 1 (начало): {nome}  ({dur})</t>
+    <t id="juntar.lbl_parte2">Выберите Часть 2 (продолжение):</t>
+    <t id="juntar.lbl_nome">Название нового повтора:</t>
+    <t id="juntar.confirmar">ОБЪЕДИНИТЬ</t>
+    <t id="juntar.cancelar">ОТМЕНА</t>
+    <t id="juntar.sem_candidatos">Нет другого повтора, который мог бы быть Частью 2.</t>
+    <t id="juntar.selecione_p2">Выберите повтор Части 2 в списке.</t>
+    <t id="juntar.nome_invalido">Введите корректное название нового повтора.</t>
+    <t id="juntar.baixando">Загрузка Части 2 (повтор #{id}) из Общей галереи...</t>
+    <t id="juntar.p1">Часть 1</t>
+    <t id="juntar.p2">Часть 2</t>
+
+    <!-- ============ ЗАПИСЬ (HUD "REC") ============ -->
+    <t id="rec.gravando">Запись действий</t>
+    <t id="rec.pausado">Запись на паузе</t>
+    <t id="rec.rascunho_pronto">Черновик загружен: ГАЗ (или /lw), чтобы продолжить</t>
+    <t id="rec.rascunho_carregando">Загрузка черновика...</t>
+    <t id="rec.inputs">Действия: {n}</t>
+    <t id="rec.tempo">Время: {t}</t>
+    <t id="rec.checkpoint">ЧЕКПОИНТ {n}  {t}</t>
+    <t id="rec.rewind">ПЕРЕМОТКА -{n} кадров  -&gt;  {t}</t>
+    <t id="rec.continuando">ПРОДОЛЖЕНИЕ  {t}</t>
+    <t id="selo.um_take">1-Take</t>
+    <t id="selo.tas_1">TAS (1 warp)</t>
+    <t id="selo.tas_n">TAS ({n} warp)</t>
+
+    <!-- ============ СОХРАНЕНИЕ ПОВТОРА ============ -->
+    <t id="salvar.titulo">СОХРАНИТЬ ПОВТОР</t>
+    <t id="salvar.nome">Название повтора</t>
+    <t id="salvar.selo">Метка: {selo}</t>
+    <t id="salvar.corte">Черновик: обрезка на чекпоинте {n} ({t})</t>
+    <t id="salvar.indisponivel">Черновик недоступен (нет /sw в машине)</t>
+    <t id="salvar.final">СОХРАНИТЬ ФИНАЛЬНЫЙ ПОВТОР</t>
+    <t id="salvar.publicar">СОХРАНИТЬ ФИНАЛ И ОПУБЛИКОВАТЬ</t>
+    <t id="salvar.rascunho">СОХРАНИТЬ ЧЕРНОВИК (ПРОДОЛЖИТЬ ПОЗЖЕ)</t>
+    <t id="salvar.atualizar_rascunho">ОБНОВИТЬ ЧЕРНОВИК «{nome}»</t>
+    <t id="salvar.novo_rascunho">СОХРАНИТЬ КАК НОВЫЙ ЧЕРНОВИК</t>
+    <t id="salvar.aviso_mesmo_nome">То же имя, что и у базового черновика: он будет ОБНОВЛЁН. Смените имя, чтобы создать другой.</t>
+    <t id="salvar.aviso_nome_novo">Другое имя: станет НОВЫМ черновиком; базовый «{nome}» не изменится.</t>
+    <t id="salvar.aviso_copia">Продолжение «{nome}»: при сохранении создаются НОВЫЕ файлы; оригинал не изменится.</t>
+    <t id="salvar.descartar">ОТМЕНИТЬ</t>
+
+    <!-- ============ ПЛЕЕР ПОВТОРОВ ============ -->
+    <t id="player.dica_suave">Плавное СЛЕДОВАНИЕ (по умолч.)  |  V: СЛЕДОВАНИЕ GTA (капот/кино...)  |  Кнопка камеры: все режимы  |  H: скрыть UI и вращать мышью  |  K: свободная камера  |  Пробел: пуск/пауза  |  Стрелки: -3с/+3с  |  Shift+Стрелки: сейвы  |  L: петля A-B</t>
+    <t id="player.dica_follow">СЛЕДОВАНИЕ GTA (родная камера)  |  V: вид (капот/близко/норма/далеко/кино)  |  Кнопка камеры: все режимы  |  H: скрыть UI и вращать мышью  |  K: свободная камера  |  Пробел: пуск/пауза  |  Стрелки: -3с/+3с  |  Shift+Стрелки: сейвы  |  L: петля A-B</t>
+    <t id="player.dica_fly">WASD: движение  |  Q/E: вниз/вверх  |  Shift: быстро  |  Ctrl: медленно  |  Колесо: зум объектива (FOV)  |  ПКМ + мышь: обзор  |  K: следовать за машиной</t>
+    <t id="player.dica_orbital">Орбитальная камера  |  ПКМ + мышь (или скрытый UI): вращение 360°  |  Колесо: приблизить/отдалить (2–35 м)  |  K: свободная камера  |  Пробел: пуск/пауза  |  Стрелки: -3с/+3с</t>
+    <t id="player.orbital">ОРБИТА (ЗУМ)</t>
+    <t id="player.vista_capo">Капот (1-е лицо)</t>
+    <t id="player.vista_perto">Близко</t>
+    <t id="player.vista_media">Норма</t>
+    <t id="player.vista_longe">Далеко</t>
+    <t id="player.vista_cine">Кино</t>
+    <t id="player.vista_aviso">Вид: {modo}</t>
+    <t id="player.cam_ind_follow">СЛЕДОВАНИЕ GTA · V: {modo}</t>
+    <t id="player.cam_ind_suave">СЛЕДОВАНИЕ (плавно) · V: СЛЕДОВАНИЕ GTA</t>
+    <t id="player.cam_ind_orbital">ОРБИТА · {m} м</t>
+    <t id="player.cam_ind_fly">СВОБОДНАЯ КАМЕРА · FOV {fov}°</t>
+    <t id="player.sair">ВЫХОД (ESC)</t>
+    <t id="player.continuar_daqui">ПРОДОЛЖИТЬ ОТСЮДА</t>
+    <t id="player.corte_dica">Редактор обрезки: подрежьте края и удалите отрезки</t>
+    <t id="player.prev_dica">Предыдущий повтор в списке  ([  или  PageUp)</t>
+    <t id="player.next_dica">Следующий повтор в списке  (]  или  PageDown)</t>
+    <t id="player.prev_vazio">Первый повтор в списке</t>
+    <t id="player.next_vazio">Последний повтор в списке</t>
+    <t id="rmsg.playlist_carregando">#ffaa00Загрузка повтора {n}/{total}...</t>
+    <t id="rmsg.playlist_aguarde">#ffaa00Подождите: другой повтор загружается.</t>
+    <t id="rmsg.playlist_erro">#ff0000Не удалось открыть повтор из списка: {erro}</t>
+    <t id="player.corte_inicio">[ НАЧАЛО</t>
+    <t id="player.corte_fim">КОНЕЦ ]</t>
+    <t id="player.corte_salvar">ПРИМЕНИТЬ ОБРЕЗКУ</t>
+    <t id="player.corte_cancelar">ОТМЕНА</t>
+    <t id="player.corte_faixa">Обрезка: {ini} → {fim}  ·  удалено отрезков: {n}  ·  итог {dur}с</t>
+    <t id="player.corte_trecho">+ ОТРЕЗОК</t>
+    <t id="player.corte_trecho_dica">Создаёт отрезок для удаления на месте курсора: тяните красные ручки (ПКМ по отрезку: убрать)</t>
+    <t id="player.corte_bloco_hover">Удалённый отрезок: {a} → {b}  ·  тяните края  ·  ПКМ: убрать</t>
+    <t id="player.corte_alca_hover">Тяните, чтобы настроить обрезку</t>
+    <t id="player.aviso_trecho_fora">Поставьте курсор между НАЧАЛОМ и КОНЦОМ обрезки</t>
+    <t id="player.aviso_trecho_existe">Здесь уже есть удалённый отрезок</t>
+    <t id="player.aviso_trecho_curto">Здесь нет места для отрезка</t>
+    <t id="player.aviso_trecho_removido">Отрезок обрезки отменён</t>
+    <t id="player.cam_aviso">Камера: {modo}</t>
+    <t id="player.ocultar">СКРЫТЬ UI (H)</t>
+    <t id="player.follow">СЛЕДОВАНИЕ</t>
+    <t id="player.follow_gta">СЛЕДОВАНИЕ GTA (V)</t>
+    <t id="player.flycam">СВОБОДНАЯ КАМЕРА (K)</t>
+    <t id="player.loop">LOOP</t>
+    <t id="player.ab">A-B</t>
+    <t id="player.ab_a">A-...</t>
+    <t id="player.ab_dica">Петля A-B (L): 1-е — ставит A  |  2-е — ставит B и запускает петлю  |  3-е — сброс</t>
+    <t id="player.min_fila">ОЧЕРЕДЬ</t>
+    <t id="player.min_tip_vel">Скорость: нажмите, чтобы выбрать (ПКМ: назад)</t>
+    <t id="player.min_tip_ab">Петля A-B (L): поставить A, поставить B, сброс</t>
+    <t id="player.min_tip_loop">Непрерывная петля</t>
+    <t id="player.min_tip_fila">Записать непрерывную очередь</t>
+    <t id="player.min_tip_ocultar">Скрыть UI (H)</t>
+    <t id="player.min_tip_sair">Выйти из повтора (ESC)</t>
+    <t id="player.min_tip_play">Пуск / пауза (Пробел)</t>
+    <t id="player.min_tip_cam">Камера: {modo}  (Клик: выбрать | ПКМ: предыдущая)</t>
+    <t id="player.corte_tip_aplicar">Применить обрезку: сохранить копию _cut (оригинал не изменится)</t>
+    <t id="player.corte_tip_cancelar">Отменить обрезку</t>
+    <t id="player.saves_titulo">СЕЙВЫ ПОВТОРА ({n})</t>
+    <t id="player.saves_item">Сейв #{n} · {t}</t>
+    <t id="player.saves_tip_ir">Перейти к этому сейву</t>
+    <t id="player.saves_tip_copiar">Скопировать этот сейв в ваш /sw · /lw</t>
+    <t id="player.saves_fechar">Закрыть список сейвов</t>
+    <t id="player.min_tip_galeria">Галерея повторов (F4)</t>
+    <t id="player.min_tip_cont">Продолжить отсюда: записывать TAS с этой точки</t>
+    <t id="player.min_aj_titulo">ГОРЯЧИЕ КЛАВИШИ</t>
+    <t id="player.min_aj_fixar">нажмите ?, чтобы закрепить</t>
+    <t id="player.min_aj_soltar">нажмите ?, чтобы закрыть</t>
+    <t id="player.min_aj_geral">ВОСПРОИЗВЕДЕНИЕ</t>
+    <t id="player.min_aj_follow">КАМЕРА СЛЕДОВАНИЯ</t>
+    <t id="player.min_aj_orbital">ОРБИТАЛЬНАЯ КАМЕРА</t>
+    <t id="player.min_aj_fly">СВОБОДНАЯ КАМЕРА</t>
+    <t id="player.min_aj_space_k">Пробел</t>
+    <t id="player.min_aj_space">Пуск / пауза</t>
+    <t id="player.min_aj_setas_k">Стрелки</t>
+    <t id="player.min_aj_setas">Назад / вперёд на 3 с</t>
+    <t id="player.min_aj_shift_k">Shift + Стрелки</t>
+    <t id="player.min_aj_shift">Предыдущий / следующий сейв (/dw /lw)</t>
+    <t id="player.min_aj_l_k">L</t>
+    <t id="player.min_aj_l">Петля A-B (поставить A, поставить B, сброс)</t>
+    <t id="player.min_aj_lista_k">[ ]  PgUp PgDn</t>
+    <t id="player.min_aj_lista">Предыдущий / следующий повтор в списке</t>
+    <t id="player.min_aj_h_k">H</t>
+    <t id="player.min_aj_h">Скрыть / показать UI</t>
+    <t id="player.min_aj_k_k">K</t>
+    <t id="player.min_aj_k">Переключить свободную камеру</t>
+    <t id="player.min_aj_esc_k">ESC</t>
+    <t id="player.min_aj_esc">Выйти из повтора</t>
+    <t id="player.min_aj_v_k">V</t>
+    <t id="player.min_aj_v">СЛЕДОВАНИЕ GTA: капот / близко / норма / далеко / кино</t>
+    <t id="player.min_aj_girar_follow_k">H + мышь</t>
+    <t id="player.min_aj_girar_follow">Скрыть UI и вращать мышью</t>
+    <t id="player.min_aj_girar_orbital_k">ПКМ + мышь</t>
+    <t id="player.min_aj_girar_orbital">Вращение 360° (или при скрытом UI)</t>
+    <t id="player.min_aj_zoom_orbital_k">Колесо</t>
+    <t id="player.min_aj_zoom_orbital">Приблизить / отдалить (2–35 м)</t>
+    <t id="player.min_aj_wasd_k">WASD</t>
+    <t id="player.min_aj_wasd">Движение</t>
+    <t id="player.min_aj_qe_k">Q / E</t>
+    <t id="player.min_aj_qe">Вниз / вверх</t>
+    <t id="player.min_aj_vel_fly_k">Shift / Ctrl</t>
+    <t id="player.min_aj_vel_fly">Быстро / медленно</t>
+    <t id="player.min_aj_fov_fly_k">Колесо</t>
+    <t id="player.min_aj_fov_fly">Зум объектива (FOV)</t>
+    <t id="player.min_aj_olhar_fly_k">ПКМ + мышь</t>
+    <t id="player.min_aj_olhar_fly">Осмотреться</t>
+    <t id="player.aviso_ab_a">Точка A на {t}  -  нажмите L ещё раз, чтобы поставить B</t>
+    <t id="player.aviso_ab_on">Петля A-B активна: {a} → {b}</t>
+    <t id="player.aviso_ab_off">Петля A-B выключена</t>
+    <t id="player.aviso_ab_curto">Отрезок слишком короткий: продвиньтесь немного вперёд, прежде чем ставить B</t>
+    <t id="player.aviso_save">Сейв {n}/{total}  ({t})</t>
+    <t id="player.aviso_sem_saves">В этом повторе нет сейвов на шкале времени</t>
+    <t id="player.aviso_primeiro_save">До этой точки сейвов нет</t>
+    <t id="player.aviso_ultimo_save">После этой точки сейвов нет</t>
+    <t id="player.marcador">Сейв #{n} ({t})</t>
+    <t id="player.cont_exato">С ТОЧНОГО МОМЕНТА</t>
+    <t id="player.cont_save">С ПОСЛЕДНЕГО СЕЙВА (#{n} - {t})</t>
+
+    <!-- ============ КАРТОЧКА GHOST ============ -->
+    <t id="ghost.modo_sync">Синхр. с Warp</t>
+    <t id="ghost.modo_loop">Loop</t>
+    <t id="ghost.trecho_ab">A-B {a} → {b}</t>
+    <t id="ghost.sair_tecla">Нажмите {tecla} или /stopghost, чтобы выйти</t>
+    <t id="ghost.sair">/stopghost — выйти</t>
+    <t id="ghost.aguardando">ЖДЁМ, ПОКА ВЫ НАЖМЁТЕ ГАЗ...</t>
+
+    <t id="menu.a_pe">Пешком</t>
+
+    <!-- ============ СООБЩЕНИЯ ПОВТОРОВ (client) ============ -->
+    <t id="rmsg.limite_tempo">#ffaa00Достигнут лимит 30 минут: запись завершена.</t>
+    <t id="rmsg.precisa_veiculo">#ff0000Чтобы начать запись, нужно управлять транспортом.</t>
+    <t id="rmsg.gravando">#00ff00Запись! #ffffffSave (/sw) = чекпоинт, Warp (/lw) = отбросить попытку. Нажмите клавишу ещё раз, чтобы закончить.</t>
+    <t id="rmsg.vazia">Пустая запись: нечего сохранять.</t>
+    <t id="rmsg.movidos">#aaaaaaСтарых повторов перемещено в replays/finais/: {n}.</t>
+    <t id="rmsg.erro_criar_arquivo">#ff0000Не удалось создать файл {arquivo}</t>
+    <t id="rmsg.salvo">#00ff00Сохранено: #ffffff{arquivo} #aaaaaa({frames} кадров, {kb} КБ, {selo})</t>
+    <t id="rmsg.rascunho_salvo">#00ff00Черновик сохранён: #ffffff{arquivo} #aaaaaa({frames} кадров, {kb} КБ, {selo})</t>
+    <t id="rmsg.recuperado">#ffaa00Предыдущая запись была прервана: резервная копия стала черновиком #ffffff{nome} #ffaa00(/replays &gt; Черновики (TAS)).</t>
+    <t id="rmsg.aguarde_envio">#ffaa00Дождитесь окончания предыдущей отправки.</t>
+    <t id="rmsg.grande_demais">#ff0000Повтор слишком большой для публикации (макс. 16 МБ). Он сохранён только локально.</t>
+    <t id="rmsg.enviando">Отправка в Общую галерею... #aaaaaa({kb} КБ)</t>
+    <t id="rmsg.publicado">#00ff00Опубликовано в Общей галерее! #aaaaaa(ID {id})</t>
+    <t id="rmsg.falha_publicar">#ff0000Ошибка публикации: #ffffff{erro}</t>
+    <t id="rmsg.digite_nome">#ff0000Введите название повтора.</t>
+    <t id="rmsg.base_continua">#aaaaaaБазовый черновик #ffffff{nome} #aaaaaaостаётся в Галерее (Черновики (TAS)) для записи других трюков.</t>
+    <t id="rmsg.novo_rascunho">#aaaaaaСоздан новый черновик; базовый черновик #ffffff{nome} #aaaaaaне изменён.</t>
+    <t id="rmsg.frames_fora">#aaaaaaКадров после последнего чекпоинта отброшено: {n}.</t>
+    <t id="rmsg.como_continuar">Чтобы продолжить: #ffff00/replays#ffffff &gt; Категория #ffff00Черновики (TAS)#ffffff &gt; ПРОДОЛЖИТЬ ЗАПИСЬ.</t>
+    <t id="rmsg.descartada">Запись отменена.</t>
+    <t id="rmsg.confirmar_fechar">#ffaa00Нажмите ✕ ещё раз, чтобы ОТМЕНИТЬ запись (или сначала сохраните её).</t>
+    <t id="rmsg.finalizada">Запись завершена: {frames} кадров, {tempo}, чекпоинтов: {checkpoints}, {selo}.</t>
+    <t id="rmsg.erro_continuar">#ff0000Не удалось продолжить черновик: #ffffff{erro}</t>
+    <t id="rmsg.continuar_daqui">#00ff00Повтор обрезан на #ffffff{t}#00ff00: всё после отброшено. Эта точка — чекпоинт #{n} (/lw возвращает к ней; сохранено прежних сейвов: {saves}, /dw идёт по ним назад).</t>
+    <t id="rmsg.continuar_save">#00ff00Продолжение с #ffffffсейва #{n}#00ff00 ({t}): всё после отброшено. Загружено сейвов на шкалу: {saves} (/lw возвращает к нему, /dw идёт назад по прежним).</t>
+    <t id="rmsg.cont_sem_save">#ffaa00До этой точки сейвов нет: продолжаем с точного момента.</t>
+    <t id="rmsg.nav_save">#ff9900Сейв #{n}#ffffff/{total} #aaaaaa({t})</t>
+    <t id="rmsg.nav_sem_saves">#aaaaaaВ этом повторе нет отмеченных сейвов на шкале времени.</t>
+    <t id="rmsg.nav_primeiro">#aaaaaaДо этой точки сейвов нет (/lw переходит к следующему).</t>
+    <t id="rmsg.nav_ultimo">#aaaaaaПосле этой точки сейвов нет (/dw возвращает к предыдущему).</t>
+    <t id="rmsg.tas_lw">#aaaaaa/lw (TAS): возврат к чекпоинту #ffffff{cp}#aaaaaa ({t}). Кадры после него обрезаны.</t>
+    <t id="rmsg.tas_dw">#aaaaaa/dw (TAS): последний чекпоинт отменён. Возврат к чекпоинту #ffffff{cp}#aaaaaa ({t}), последующие кадры обрезаны.</t>
+    <t id="rmsg.tas_dw_primeiro">#ffaa00/dw (TAS): вы уже на первом чекпоинте этой записи; возвращаемся к нему.</t>
+    <t id="rmsg.tas_cp_inicio">старт</t>
+    <t id="rmsg.tas_cp_sem_estado">Этот чекпоинт сохранён пешком: его нельзя восстановить во время записи.</t>
+    <t id="rmsg.corte_salvo">#00ff00Обрезка сохранена как финальный повтор: #ffffff{arquivo} #aaaaaa({ini} → {fim}, удалено отрезков: {n}, {dur}с). Оригинал не изменён.</t>
+    <t id="rmsg.corte_invalido">НАЧАЛО обрезки должно быть раньше КОНЦА.</t>
+    <t id="rmsg.corte_curto">Обрезанный клип должен длиться не менее 1 секунды.</t>
+    <t id="rmsg.corte_erro">Не удалось записать обрезанный повтор.</t>
+    <t id="rmsg.juntar_ok">#00ff00Повторы объединены: #ffffff{nome} #aaaaaa(Часть 1 обрезана на {corte}, отброшено кадров: {descartados}, стык на {dist} м, всего {dur}с, сейвов: {saves}). Оригиналы не изменены.</t>
+    <t id="rmsg.juntar_distante">Внимание: ближайшая точка между частями находится в {dist} м. Переход ~250 мс может выглядеть как телепорт.</t>
+    <t id="rmsg.tas_repita">#ffaa00Запись уже закончилась: используйте команду снова.</t>
+    <t id="rmsg.continuando">#00ff00Продолжение #ffffff{nome} #aaaaaa({frames} кадров, {tempo}, сессия {sessao}, {selo})</t>
+    <t id="rmsg.continuando_copia">#aaaaaaОригинальный повтор не изменится: при сохранении создаётся НОВЫЙ черновик/повтор.</t>
+    <t id="rmsg.retomada_ultimo_frame">#aaaaaaВ файле нет чекпоинта для продолжения: продолжаем с #ffffffпоследнего кадра#aaaaaa записи.</t>
+    <t id="rmsg.pronto_checkpoint">#00ff00Готово на чекпоинте! #ffffffЖмите газ, чтобы продолжить запись (или /lw, чтобы повторить warp).</t>
+    <t id="rmsg.camera_recusada">#ff0000MTA не дал навести родную камеру на машину-призрак; остаётся FLYCAM.</t>
+    <t id="rmsg.servidor_nao_respondeu">#ff0000Сервер не ответил; повтор отменён.</t>
+    <t id="rmsg.preparando">Подготовка повтора...</t>
+    <t id="rmsg.camera_flycam">#ffaa00Родная камера не смогла следовать за повтором; запуск в FLYCAM.</t>
+    <t id="rmsg.assistindo">Просмотр: #ffff00{nome} #aaaaaa(ESC или Backspace — выход)</t>
+    <t id="rmsg.encerrado">Повтор закрыт.</t>
+    <t id="rmsg.integridade">Воспроизведение отменено: обнаружена внешняя смена транспорта.</t>
+    <t id="rmsg.erro_carro_visivel">Не удалось создать видимую машину повтора.</t>
+    <t id="rmsg.servidor_sem_veiculo">Сервер не смог создать транспорт повтора.</t>
+    <t id="rmsg.erro_entrar_veiculo">Не удалось сесть в транспорт повтора.</t>
+    <t id="rmsg.ja_aberto">#ffaa00Повтор уже открыт.</t>
+    <t id="rmsg.finalize_antes_assistir">#ffaa00Завершите запись (F10), прежде чем смотреть повтор.</t>
+    <t id="rmsg.invalido">#ff0000Пустой или неверный повтор.</t>
+    <t id="rmsg.carregando">Загрузка повтора...</t>
+    <t id="rmsg.erro_ler">#ff0000Ошибка чтения повтора: {erro}</t>
+    <t id="rmsg.poucos_frames">#ff0000В повторе недостаточно кадров.</t>
+    <t id="rmsg.ghost_desligado">Ghost выключен.</t>
+    <t id="rmsg.feche_replay_ghost">#ffaa00Закройте открытый повтор, прежде чем гоняться с ghost.</t>
+    <t id="rmsg.ghost_ainda_carregando">#ffaa00Ghost ещё загружается.</t>
+    <t id="rmsg.carregando_ghost">Загрузка ghost...</t>
+    <t id="rmsg.ghost_cancelado">#ffaa00Был открыт повтор: ghost отменён.</t>
+    <t id="rmsg.erro_carro_ghost">#ff0000Не удалось создать машину-призрак.</t>
+    <t id="rmsg.gravando_sem_tp">#ffaa00Идёт запись (F10): автоматического телепорта на старт нет (это испортило бы запись).</t>
+    <t id="rmsg.ghost_ativo">#00ff00Ghost активен: #ffffff{nome} #aaaaaa({modo}, /stopghost — остановить)</t>
+    <t id="rmsg.ghost_modo_sync">перезапуск при каждом warp</t>
+    <t id="rmsg.ghost_modo_loop">непрерывная петля</t>
+    <t id="rmsg.ghost_trecho_ab">#8fd3ffОтрезок A-B {a} → {b} (задан в плеере повторов)</t>
+    <t id="rmsg.nenhum_ghost">#ffaa00Нет активного ghost.</t>
+    <t id="rmsg.radar_uso">#ffaa00Используйте во время воспроизведения повтора.</t>
+    <t id="radar.linha">rz повтора {rz} | машина звука {som} ({estado}) | видимая машина {visivel} | вы {voce} | внутри: {dentro} | камера: {camera}</t>
+    <t id="radar.congelado">ЗАМОРОЖЕНА</t>
+    <t id="radar.solto">свободна</t>
+    <t id="radar.carro_visivel">видимая машина</t>
+    <t id="radar.carro_som">машина звука</t>
+    <t id="radar.voce">вы</t>
+    <t id="radar.matriz">матрица (flycam)</t>
+
+    <!-- Причины ошибок (без цветовых кодов) -->
+    <t id="rerro.cp_nenhum">Сделайте хотя бы один чекпоинт (/sw) во время записи, чтобы сохранить черновик.</t>
+    <t id="rerro.cp_fora_veiculo">Последний чекпоинт сделан вне транспорта: продолжить нельзя.</t>
+    <t id="rerro.cp_poucos_frames">В последнем чекпоинте недостаточно кадров.</t>
+    <t id="rerro.vazio">пустой повтор</t>
+    <t id="rerro.criar">не удалось создать {arquivo}</t>
+    <t id="rerro.nome_vazio">пустое имя</t>
+    <t id="rerro.arquivo_invalido">неверный файл</t>
+    <t id="rerro.aguarde_envio">дождитесь окончания отправки в Общую галерею</t>
+    <t id="rerro.nao_encontrado">файл не найден</t>
+    <t id="rerro.cabecalho">заголовок повтора не распознан</t>
+    <t id="rerro.gravar">не удалось записать {arquivo}</t>
+    <t id="rerro.finalize_gravacao">завершите текущую запись (F10), прежде чем продолжать черновик.</t>
+    <t id="rerro.decida_janela">сначала решите судьбу предыдущей записи в окне СОХРАНИТЬ ПОВТОР.</t>
+    <t id="rerro.feche_replay">сначала закройте открытый повтор.</t>
+    <t id="rerro.nao_encontrado_arquivo">файл не найден: {arquivo}</t>
+    <t id="rerro.sem_estado">в файле нет состояния для продолжения (это не черновик).</t>
+    <t id="rerro.poucos_frames">в черновике недостаточно кадров.</t>
+    <t id="rerro.teleporte">телепорт от сервера не пришёл.</t>
+    <t id="rerro.juntar_poucos">В {parte} недостаточно корректных кадров.</t>
+
+    <!-- ============ СООБЩЕНИЯ СЕРВЕРА ============ -->
+    <t id="srv.cv_uso">#ff0000[Ошибка] #ffffffИспользование: /cv [Название или ID]</t>
+    <t id="srv.cv_invalido">#ff0000[Ошибка] #ffffffНеверный транспорт.</t>
+    <t id="srv.cv_erro_criar">#ff0000[Ошибка] #ffffffНе удалось создать транспорт.</t>
+    <t id="srv.cv_pronto">#00ff00[Stunt] #ffffff{veiculo} готов!</t>
+    <t id="srv.del_removido">#00ff00[Stunt] #ffffffТранспорт удалён!</t>
+    <t id="srv.del_sem_veiculo">#ff0000[Ошибка] #ffffffВы не в транспорте.</t>
+    <t id="srv.erro_veiculo_save">#ff0000[Ошибка] #ffffffНе удалось создать транспорт сейва.</t>
+    <t id="srv.save_pare">#ff0000[Сейв] #ffffffПолностью остановите транспорт на земле, прежде чем сохранять позицию!</t>
+    <t id="srv.save_ok">#00ff00[Stunt] #ffffffСохранено! Слот: #ffff00{n}/5</t>
+    <t id="srv.sem_save">#ff0000[Ошибка] #ffffffУ вас нет активного сейва.</t>
+    <t id="srv.del_ultimo">#00ff00[Stunt] #ffffffПоследний сейв удалён! Осталось: #ffff00{n}/5</t>
+    <t id="srv.del_save">#00ff00[Stunt] #ffffffСейв удалён!</t>
+    <t id="srv.historico_vazio">#ff0000[Ошибка] #ffffffИстория пуста.</t>
+    <t id="srv.warp_aberto">#ffffff[Stunt] Ваш warp теперь: #00ff00ОТКРЫТ</t>
+    <t id="srv.warp_fechado">#ffffff[Stunt] Ваш warp теперь: #ff0000ЗАКРЫТ</t>
+    <t id="srv.save_nao_encontrado">#ff0000[Ошибка] #ffffffСейв не найден.</t>
+    <t id="srv.jogador_sem_save">#ff9900[Внимание] #ffffffУ {nome} ещё нет сейва (/sw). Используйте НАБЛЮДАТЬ, чтобы следовать за ним.</t>
+    <t id="srv.save_privado">#ff0000[Ошибка] #ffffffЭтот игрок сделал свой сейв приватным.</t>
+    <t id="srv.save_proprio">#ff0000[Ошибка] #ffffffЭто уже ваш сейв.</t>
+    <t id="srv.save_copiado">#00ff00[Stunt] #ffffffСейв #ffff00{nome}#ffffff скопирован в ваш слот!</t>
+    <t id="srv.slot_uso_sw">Используйте /sw (обычный сейв) или /sw 1 … /sw {max}.</t>
+    <t id="srv.slot_uso_lw">Используйте /lw (обычный сейв) или /lw 1 … /lw {max}.</t>
+    <t id="srv.slot_login_sw">Войдите в аккаунт, чтобы использовать фиксированные слоты (/sw 1..{max}).</t>
+    <t id="srv.slot_login_lw">Войдите в аккаунт, чтобы использовать фиксированные слоты (/lw 1..{max}).</t>
+    <t id="srv.slot_login">Войдите в аккаунт, чтобы использовать фиксированные слоты.</t>
+    <t id="srv.slot_vazio">Слот {slot} пуст. Сохраните в него через /sw {slot}.</t>
+    <t id="srv.tas_slot_bloqueado">Во время записи повтора используйте /lw (без номера): слоты вывели бы вас со шкалы времени.</t>
+    <t id="srv.slot_salvo">#00ff00[Stunt] #ffffffСохранено в фиксированный слот #ffff00{slot}#ffffff (навсегда). Используйте #ffff00/lw {slot}</t>
+    <t id="srv.prefixo_erro">#ff0000[Ошибка]</t>
+    <t id="srv.busca_vazia">Введите ID игрока или часть его ника.</t>
+    <t id="srv.busca_varios">Найдено несколько игроков ({nomes}). Уточните или используйте ID.</t>
+    <t id="srv.busca_nenhum">Нет игроков в сети, подходящих под «{termo}».</t>
+    <t id="srv.copiarsave_uso">#ff0000[Ошибка] #ffffffИспользуйте /copiarsave [id или ник] (или без аргументов во время наблюдения через /watch).</t>
+    <t id="srv.watch_saia_antes_tp">#ff9900[Watch] #ffffffВыйдите из режима наблюдения (/watch или Backspace) перед телепортом.</t>
+    <t id="srv.watch_saiu">Вы вышли из режима наблюдения.</t>
+    <t id="srv.watch_uso">Используйте #ffff00/watch [id или ник]#ffffff, чтобы наблюдать за игроком.</t>
+    <t id="srv.watch_offline">Этот игрок не в сети.</t>
+    <t id="srv.watch_nao_encontrado">Игрок не найден.</t>
+    <t id="srv.watch_si_mesmo">Нельзя наблюдать за самим собой.</t>
+    <t id="srv.watch_ja_assistindo">Вы уже наблюдаете за #ffff00{nome}#ffffff.</t>
+    <t id="srv.watch_morto">Чтобы использовать /watch, нужно быть живым.</t>
+    <t id="srv.watch_saia_replay">Выйдите из повтора, прежде чем наблюдать за игроком.</t>
+    <t id="srv.watch_alvo_replay">{nome} сейчас смотрит повтор.</t>
+    <t id="srv.watch_alvo_assistindo">{nome} сейчас наблюдает за другим игроком.</t>
+    <t id="srv.watch_alvo_privado">У {nome} warp #ff0000ЗАКРЫТ#ffffff: наблюдение невозможно.</t>
+    <t id="srv.watch_pare">Полностью остановите транспорт, прежде чем наблюдать за другим игроком!</t>
+    <t id="srv.watch_inicio">Наблюдение за #ffff00{nome}#ffffff. #aaaaaa[Backspace] или /watch — выйти • /copiarsave копирует его сейв.</t>
+    <t id="srv.watch_fim_saiu">Игрок, за которым вы наблюдали, покинул сервер.</t>
+    <t id="srv.watch_fim_assistindo">{nome} начал наблюдать за другим игроком.</t>
+    <t id="srv.watch_fim_replay">{nome} начал смотреть повтор.</t>
+    <t id="srv.watch_fim_privado">{nome} сделал свой warp ПРИВАТНЫМ.</t>
+    <t id="srv.watch_cmd_bloqueado">Команда заблокирована в режиме наблюдения. Используйте #ffff00/watch#ffffff или #ffff00Backspace#ffffff для выхода.</t>
+    <t id="srv.ghost_largada">#00ff00[Ghost] #ffffffВы на старте. Используйте #ffff00/lw#ffffff, чтобы возвращаться сюда при каждой попытке.</t>
+    <t id="srv.rascunho_largada">#ff3333[Replay] #ffffffЧерновик загружен на последнем чекпоинте. #ffff00Жмите газ#ffffff, чтобы продолжить запись.</t>
+    <t id="srv.pub_anuncio">#ff3333[Replay] #ffffff{criador} опубликовал #ffff00{nome} #ffffffв Общей галерее.</t>
+    <t id="srv.pub_indisponivel">галерея недоступна на сервере</t>
+    <t id="srv.pub_dados_invalidos">неверные данные</t>
+    <t id="srv.pub_tamanho">неверный размер</t>
+    <t id="srv.pub_formato">неверный формат повтора</t>
+    <t id="srv.pub_rascunho">черновики нельзя публиковать</t>
+    <t id="srv.pub_cooldown">подождите несколько секунд перед публикацией следующего повтора</t>
+    <t id="srv.pub_erro_arquivo">ошибка создания файла на сервере</t>
+    <t id="srv.erro_banco">ошибка записи в базу данных</t>
+    <t id="srv.replay_nao_encontrado">повтор не найден</t>
+    <t id="srv.replay_nao_encontrado_servidor">повтор не найден на сервере</t>
+    <t id="srv.so_criador_deletar">удалить может только автор или модератор</t>
+    <t id="srv.so_criador_renomear">переименовать может только автор или админ</t>
+    <t id="srv.ren_aguarde">подождите немного</t>
+    <t id="srv.ren_nome_vazio">пустое имя</t>
+    <t id="srv.ren_erro_ler">ошибка чтения файла на сервере</t>
+    <t id="srv.ren_erro_gravar">ошибка записи файла на сервере</t>
+    <t id="srv.replay_cmd_bloqueado">#ff8800[Replay] #ffffffКоманда заблокирована во время просмотра повтора.</t>
+    <t id="srv.sync_so_equipe">#ff3333[Replay] #ffffffТолько персонал может использовать /replaysync.</t>
+    <t id="srv.sync_nao_encontrado">#ff0000Файл не найден: #ffffff{arquivo}</t>
+    <t id="srv.sync_ja_existe">#ffaa00Этот файл уже есть в Галерее (#{id}).</t>
+    <t id="srv.sync_importado">#00ff00Импортирован как #{id}: #ffffff{arquivo}</t>
+    <t id="srv.sync_falha">#ff0000Не удалось импортировать: #ffffff{erro}</t>
+    <t id="srv.sync_ok">#00ff00Синхронизировано: #ffffffимпортировано {importados}, удалено {removidos}, перенесено {migrados}.</t>
+    <t id="srv.sync_sem_listagem">#ffaa00(Этот сервер не может читать список папок: используйте /replaysync &lt;файл.csv&gt;.)</t>
+    <t id="srv.imp_tamanho">пустой или слишком большой</t>
+    <t id="srv.imp_formato">это не CSV рекордера</t>
+    <t id="srv.imp_rascunho">это черновик (TAS)</t>
+    <t id="srv.replay_saves_restaurados">#ff3333[Replay] #ffffffВаши личные сейвы (/sw) до повтора восстановлены.</t>
+    <t id="srv.editor_saindo">#ff9900[Editor] #ffffffВы в камере редактирования: переход в тестовый режим перед продолжением...</t>
+    <t id="editor.saindo">Вы в камере редактирования: переход в тестовый режим перед продолжением...</t>
+    <t id="editor.feche_janela">Закройте открытое окно редактора (Browse.../Properties) и нажмите F6, чтобы вернуться в тестовый режим.</t>
+    <t id="srv.fixdim_sem_permissao">Только персонал (Admin / SuperModerator / Moderator) может использовать /fixdim.</t>
+    <t id="srv.fixdim_ok">#ffff00{nome}#ffffff возвращён в измерение #ffff00{dim}#ffffff (watch/повтор завершён).</t>
+    <t id="srv.fixdim_alvo">Персонал исправил ваше измерение: теперь вы в #ffff00{dim}#ffffff.</t>
+    <t id="srv.fixdim_watch">Режим наблюдения завершён персоналом (/fixdim).</t>
+    <t id="srv.fixdim_replay">Повтор завершён персоналом (/fixdim).</t>
+
+    <!-- ===== ПАНЕЛЬ АДМИНА: НАСТРОЙКИ SAVE/WARP ===== -->
+    <t id="cfgwarp.titulo">НАСТРОЙКИ SAVE/WARP</t>
+    <t id="cfgwarp.btn">ADM</t>
+    <t id="cfgwarp.tip">Настройки Save/Warp (Админ)</t>
+    <t id="cfgwarp.desc_abrir">Открывает панель админа: настраивайте /sw и /lw на лету для всех игроков.</t>
+    <t id="cfgwarp.dica_padrao">Наведите на параметр, чтобы узнать, что он делает.</t>
+    <t id="cfgwarp.on">ВКЛ</t>
+    <t id="cfgwarp.off">ВЫКЛ</t>
+    <t id="cfgwarp.salvar">СОХРАНИТЬ НАСТРОЙКИ</t>
+    <t id="cfgwarp.restaurar">ВОССТАНОВИТЬ ПО УМОЛЧАНИЮ</t>
+    <t id="cfgwarp.d_salvar">Записывает config_warp.json и сразу применяет ко всем игрокам в сети.</t>
+    <t id="cfgwarp.d_restaurar">Сбрасывает всё по умолчанию (400 мс, скорость ВКЛ, без задержки, 20 сейвов...) и сразу применяет.</t>
+    <t id="cfgwarp.l_assentamentoMs">Время стабилизации /lw (мс)</t>
+    <t id="cfgwarp.l_cooldownLw">Задержка /lw (с)</t>
+    <t id="cfgwarp.l_maxSaves">Макс. сейвов на игрока</t>
+    <t id="cfgwarp.l_salvarVelocidade">Восстанавливать скорость</t>
+    <t id="cfgwarp.l_permitirCopiar">Разрешить копирование warp</t>
+    <t id="cfgwarp.l_permitirAr">Разрешить /sw в воздухе</t>
+    <t id="cfgwarp.l_repararLw">Чинить при /lw</t>
+    <t id="cfgwarp.d_assentamentoMs">0–1500 мс (по умолч. 400): время неподвижности на точке перед тем, как отпустить транспорт и применить скорость. 0 = отпускается в том же кадре.</t>
+    <t id="cfgwarp.d_cooldownLw">0–10 с (по умолч. 0): минимальный интервал между двумя /lw одного игрока. 0 = без ограничений.</t>
+    <t id="cfgwarp.d_maxSaves">1–50 (по умолч. 20): сколько /sw каждый игрок хранит в истории (/dw идёт назад по одному).</t>
+    <t id="cfgwarp.d_salvarVelocidade">ВКЛ: /lw возвращает сохранённую линейную и угловую скорость. ВЫКЛ: только позиция и поворот, на месте.</t>
+    <t id="cfgwarp.d_permitirCopiar">ВКЛ: включает кнопку КОПИРОВАТЬ СЕЙВ в F7 и /copiarsave (/cwarp). ВЫКЛ: заблокировано для всех.</t>
+    <t id="cfgwarp.d_permitirAr">ВКЛ: сохранение работает везде. ВЫКЛ: игроки могут сохраняться только когда транспорт касается земли (на персонал не влияет).</t>
+    <t id="cfgwarp.d_repararLw">ВКЛ: /lw чинит транспорт, если он повреждён. ВЫКЛ: кузов остаётся как есть.</t>
+    <t id="cfgwarp.l_editorVoltaPonto">Редактор (F6): возврат на прежнее место</t>
+    <t id="cfgwarp.d_editorVoltaPonto">ВКЛ: при выходе из редактора (F6) игрок и транспорт возвращаются туда, где были до редактирования. ВЫКЛ: переносятся туда, где была камера редактора (как freecam H).</t>
+    <t id="toast.save">Сохранено! Слот: #ff9900{n}/{max}</t>
+    <t id="toast.del">Последний сейв удалён! Осталось: #ff9900{n}/{max}</t>
+    <t id="toast.copy">Сейв повтора скопирован в ваш /lw! Слот: #ff9900{n}/{max}</t>
+    <t id="cfgwarp.msg_cooldown">#ff0000Подождите #ffffff{s}с #ff0000перед следующим /lw.</t>
+    <t id="srv.cfgwarp_sem_permissao">#ff0000Нет прав: только админы могут менять настройки Save/Warp.</t>
+    <t id="srv.cfgwarp_salvo">#00ff00Настройки Save/Warp сохранены и применены ко всем игрокам.</t>
+    <t id="srv.cfgwarp_restaurado">#00ff00Настройки Save/Warp сброшены по умолчанию и применены ко всем игрокам.</t>
+    <t id="srv.cfgwarp_cooldown">#ff0000Подождите #ffffff{s}с #ff0000перед следующим /lw.</t>
+    <t id="srv.cfgwarp_copia_off">#ff0000Копирование warp на этом сервере отключено.</t>
+    <t id="srv.cfgwarp_save_ar">#ff0000На этом сервере можно сохраняться только когда транспорт на земле (не в воздухе и не в падении).</t>
+
+    <!-- ============ АВТООБНОВЛЕНИЕ (updater_s.lua) ============ -->
+    <t id="upd.selo_nova">Доступна новая версия</t>
+    <t id="upd.nova_disponivel">#FF9900[{nome}] #FFFFFFДоступна новая версия: #FFCC00v{nova} #AAAAAA(установлена: v{atual})</t>
+    <t id="upd.changelog">#AAAAAAИзменения: #FFFFFF{texto}</t>
+    <t id="upd.como_atualizar">#AAAAAAИспользуйте #FFFFFF/{cmd} #AAAAAAдля обновления или скачайте вручную: #8FD3FF{url}</t>
+    <t id="upd.sem_admin">#FF6969Обновлять могут только админы (ACL Admin).</t>
+    <t id="upd.ocupado">#FFAA00Проверка/обновление уже выполняется.</t>
+    <t id="upd.atualizado">#00FF00У вас уже последняя версия (v{atual}).</t>
+    <t id="upd.falha_checar">#FFAA00Не удалось связаться с GitHub (нет интернета, GitHub недоступен или нет права function.fetchRemote).</t>
+    <t id="upd.manifesto_invalido">#FF6969Манифест версии неверен. Ничего не изменено.</t>
+    <t id="upd.baixando">#8FD3FFЗагрузка v{nova} (файлов: {n})...</t>
+    <t id="upd.erro_download">#FF6969Не удалось скачать {arquivo}. Ничего не изменено.</t>
+    <t id="upd.erro_backup">#FF6969Не удалось создать резервную копию. Ничего не изменено.</t>
+    <t id="upd.erro_gravar">#FF6969Не удалось записать {arquivo}. Резервная копия восстановлена.</t>
+    <t id="upd.sucesso">#00FF00[{nome}] Обновлено до v{nova}! Резервная копия в {pasta}. Перезапуск ресурса...</t>
+    <t id="upd.reinicie">#FFAA00Перезапустите вручную командой /restart {recurso}.</t>
+</lang>

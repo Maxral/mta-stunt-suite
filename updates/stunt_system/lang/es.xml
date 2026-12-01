@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  stunt_system - IDIOMA: Español
+  Traducción de lang/en.xml (referencia). Las claves que falten aquí usan el inglés.
+  No cambies los id="...". Mantén {nome}, {valor}, {n}... y los colores #RRGGBB.
+-->
+<lang code="ES" name="Español">
+
+    <!-- ============ GENERAL ============ -->
+    <t id="ui.idioma_hover">Idioma: {nome}  •  clic para usar</t>
+    <t id="ui.fechar_janela">Cerrar ventana</t>
+    <t id="ui.fechar_menu">Cerrar menú (Alt+F2 o /stunts)</t>
+    <t id="ui.fechar_nota">Cerrar ventana (Esc)</t>
+    <t id="geral.iniciado">#00FF00* #FFFFFFScript iniciado</t>
+    <t id="geral.boas_vindas">#FF9900[Stunt System] #AAAAAA¡Iniciado! Pulsa #FFFFFFAlt+F2 #AAAAAA(o #FFFFFF/stunts#AAAAAA) para abrir el Gestor de la Arena y #FFFFFFF2 #AAAAAApara abrir el Mapa.</t>
+    <t id="veic.qualquer">Cualquier Vehículo</t>
+    <t id="veic.qualquer_curto">Cualquiera</t>
+
+    <!-- ============ GESTOR DE LA ARENA (Alt+F2 / /stunts) ============ -->
+    <t id="menu.titulo">Gestor de la Arena de Stunts</t>
+    <t id="menu.barra">#FF9900ARENA: #FFFFFF{arena}  #FF9900|  Total: #FFFFFF{total}  #FF9900|  Probados: #FFFFFF{testados}  #FF9900|  En Prueba: #FFFFFF{em_teste}  #FF9900|  Mis Completados: #FFFFFF{completos}  #FF9900|  Dinero Total: #FFFFFF${dinheiro}</t>
+    <t id="menu.sem_arena">Ninguna arena cargada</t>
+
+    <t id="filtro.pesquisar">Buscar (nombre, vehículo...):</t>
+    <t id="filtro.tipo">Tipo:</t>
+    <t id="filtro.status">Estado del equipo:</t>
+    <t id="filtro.dificuldade">Dificultad:</t>
+    <t id="filtro.progresso">Mi Progreso:</t>
+    <t id="filtro.ordenar">Ordenar por:</t>
+    <t id="filtro.limpar">Limpiar filtros</t>
+    <t id="filtro.todos">Todos</t>
+    <t id="filtro.todas">Todas</t>
+    <t id="filtro.em_teste">En Prueba</t>
+    <t id="filtro.testados">Probados</t>
+    <t id="filtro.pendentes">Pendientes</t>
+    <t id="filtro.completos">Completados</t>
+    <t id="ord.nome_az">Nombre (A-Z)</t>
+    <t id="ord.nome_za">Nombre (Z-A)</t>
+    <t id="ord.maior">Mayor Valor ($)</t>
+    <t id="ord.menor">Menor Valor ($)</t>
+    <t id="ord.recentes">Más Recientes</t>
+    <t id="ord.antigos">Más Antiguos</t>
+
+    <t id="tipo.touch">Toque</t>
+    <t id="tipo.3s">3 Segundos</t>
+    <t id="tipo.challenge">Desafío</t>
+
+    <t id="col.nome">Nombre del Stunt</t>
+    <t id="col.veiculo">Vehículo</t>
+    <t id="col.valor">Valor</t>
+    <t id="col.tipo">Tipo</t>
+    <t id="col.status">Estado del Equipo</t>
+    <t id="col.testado_por">Probado por</t>
+    <t id="col.progresso">Mi Progreso</t>
+    <t id="status.testado">PROBADO</t>
+    <t id="status.em_teste">EN PRUEBA</t>
+    <t id="prog.completo">Completado</t>
+    <t id="prog.pendente">Pendiente</t>
+    <t id="menu.equipe_legado">Equipo</t>
+    <t id="menu.vazio_filtros">Ningún stunt coincide con los filtros.</t>
+    <t id="menu.carregando">Cargando stunts del servidor...</t>
+
+    <t id="menu.info_vazio">Selecciona un stunt de la lista.</t>
+    <t id="menu.info_selecionado">Seleccionado: {nome}  •  {veiculo}  •  ${valor} ({dificuldade})  •  {tipo}</t>
+    <t id="menu.info_testado_por">Probado por: {nome}</t>
+    <t id="menu.info_conta">[cuenta: {conta}]</t>
+
+    <t id="obs.rotulo">Nota:</t>
+    <t id="obs.menu_adicionar">Añadir Nota</t>
+    <t id="obs.menu_editar">Editar Nota</t>
+    <t id="obs.menu_remover">Quitar Nota</t>
+    <t id="obs.titulo">NOTA DEL STUNT</t>
+    <t id="obs.stunt">Stunt: {nome}</t>
+    <t id="obs.confirmar">Confirmar</t>
+    <t id="obs.cancelar">Cancelar</t>
+    <t id="obs.srv_salva">#FFFFFFNota del stunt #FF9900{nome} #FFFFFFguardada.</t>
+    <t id="obs.srv_removida">#FFFFFFNota del stunt #FF9900{nome} #FFFFFFeliminada.</t>
+    <t id="obs.srv_sem_perm">Sin permiso: solo el equipo puede editar las notas.</t>
+
+    <t id="menu.btn_sync">SINCRONIZAR MAPA</t>
+    <t id="menu.btn_sync_confirmar">¿CONFIRMAR SYNC? ({n}s)</t>
+    <t id="menu.btn_sync_remocao">CONFIRMAR ELIMINACIÓN ({n})</t>
+    <t id="menu.btn_sync_remocao_nome">CONFIRMAR ELIMINACIÓN</t>
+    <t id="menu.btn_status">PROBADO / EN PRUEBA</t>
+    <t id="menu.btn_testados">MARKERS PROBADOS: {estado}</t>
+    <t id="menu.btn_pendente">MARCAR COMO PENDIENTE</t>
+    <t id="menu.btn_config">CONFIGURACIÓN</t>
+
+    <t id="menu.rodape">Mostrando {n} de {total} stunts  •  /stunts o {tecla} para cerrar  •  doble clic teletransporta</t>
+    <t id="menu.dica_sync">Recarga los stunts desde el archivo del mapa actual y actualiza la lista.</t>
+    <t id="menu.dica_status">Alterna el estado oficial del stunt seleccionado entre Probado y En Prueba (Equipo).</t>
+    <t id="menu.dica_testados">Muestra u oculta en el mapa los markers de los stunts ya probados por el equipo.</t>
+    <t id="menu.dica_pendente">Vuelve tu progreso personal en este stunt a Pendiente, para hacerlo de nuevo.</t>
+    <t id="menu.dica_config">Abre el panel lateral para configurar las dificultades ($) y el modo del resource.</t>
+
+    <t id="menu.prefixo">[Panel]</t>
+    <t id="menu.msg_selecione">Selecciona primero un stunt.</t>
+    <t id="menu.msg_nao_completou">Todavía no has completado este stunt.</t>
+    <t id="menu.msg_sem_perm_sync">Sin permiso para sincronizar el mapa.</t>
+    <t id="menu.msg_sincronizando">Sincronizando los stunts del mapa con la base de datos...</t>
+    <t id="menu.msg_remocao_confirmada">#FF4040Eliminación masiva confirmada. #FFFFFFSincronizando...</t>
+    <t id="menu.msg_roxo">Markers probados en morado: {estado}</t>
+
+    <!-- ============ DIFICULTADES ============ -->
+    <t id="dif.1">Fácil</t>
+    <t id="dif.2">Medio</t>
+    <t id="dif.3">Difícil</t>
+    <t id="dif.4">Muy Difícil</t>
+    <t id="dif.5">Demoníaco</t>
+    <t id="dif.1_completo">Fácil</t>
+    <t id="dif.2_completo">Medio</t>
+    <t id="dif.3_completo">Difícil</t>
+    <t id="dif.4_completo">Muy Difícil</t>
+    <t id="dif.5_completo">Demoníaco</t>
+    <t id="dif.acima">más de ${valor}</t>
+
+    <!-- ============ CONFIGURACIÓN Y DIFICULTADES ============ -->
+    <t id="cfg.titulo">Configuración y Dificultades</t>
+    <t id="cfg.intro">El color del nombre del stunt en la lista indica su dificultad según el valor.</t>
+    <t id="cfg.col_dificuldade">Dificultad</t>
+    <t id="cfg.col_faixa">Rango actual</t>
+    <t id="cfg.col_teto">Tope ($)</t>
+    <t id="cfg.sem_teto">sin tope</t>
+    <t id="cfg.dica">Los topes deben ser crecientes. Demoníaco = por encima del tope de Muy Difícil.</t>
+    <t id="cfg.perm_editar">Puedes editar los topes. Al guardar, todos los jugadores conectados se actualizan.</t>
+    <t id="cfg.perm_consulta">Solo lectura: solo la gerencia puede cambiar los rangos.</t>
+    <t id="cfg.salvar">GUARDAR CONFIGURACIÓN</t>
+    <t id="cfg.salvar_info">Guarda los topes de dificultad y actualiza a todos los jugadores conectados.</t>
+    <t id="cfg.modo_gamemode">MODO: GAMEMODE COMPLETO</t>
+    <t id="cfg.modo_criador">MODO: CREADOR (PLUGIN)</t>
+    <t id="cfg.modo_confirmar">¿CONFIRMAR CAMBIO DE MODO?</t>
+    <t id="cfg.modo_info_gamemode">Dinero real, saldo en la cuenta, RANKING en F2, spawn en los peds y CV Zone en /cv activos.</t>
+    <t id="cfg.modo_info_criador">Plugin: solo herramientas de creación. Sin dinero, ranking, spawn forzado ni bloqueo de /cv.</t>
+    <t id="cfg.modo_so_admin">Solo Admin puede cambiar el modo del resource.</t>
+    <t id="cfg.aparencia">APARIENCIA: {tema}</t>
+    <t id="cfg.tema_info">Abre APARIENCIA: tema, fuente y fondo del menú con vista previa en vivo (también vale para stunt_tools).</t>
+    <t id="cfg.fonte">FUENTE: {nome}</t>
+    <t id="cfg.fonte_info">Haz clic para alternar la fuente del menú (también vale para stunt_tools).</t>
+    <t id="cfg.som_on">SONIDO UI: ON</t>
+    <t id="cfg.som_off">SONIDO UI: OFF</t>
+    <t id="cfg.som_info">Haz clic para activar/desactivar los efectos de sonido de los menús (también vale para stunt_tools y mmth).</t>
+
+    <!-- ============ ICONOS DE LA CABECERA ============ -->
+    <t id="ui.cab_ajuda">Ayuda: vídeo tutorial</t>
+    <t id="ui.cab_som_on">Sonidos de la interfaz: ON  •  clic para silenciar</t>
+    <t id="ui.cab_som_off">Sonidos de la interfaz: OFF  •  clic para activar</t>
+    <t id="ui.cab_config">Configuración</t>
+
+    <!-- ============ APARIENCIA ============ -->
+    <t id="apar.titulo">APARIENCIA</t>
+    <t id="apar.tema">TEMA</t>
+    <t id="apar.fonte">FUENTE DEL MENÚ</t>
+    <t id="apar.fundo">FONDO DEL MENÚ</t>
+    <t id="apar.escurecer">Oscurecer</t>
+    <t id="apar.tema_carbon">Carbon Orange</t>
+    <t id="apar.tema_hibrido">Classic Dark</t>
+    <t id="apar.tema_moderno">Moderno</t>
+    <t id="apar.tema_minimalista">Minimalista</t>
+    <t id="apar.tema_classico">Clásico</t>
+    <t id="apar.fonte_unicode">Unicode (sistema)</t>
+    <t id="apar.amostra">El veloz murciélago hindú comía feliz cardillo y kiwi  ·  0123456789</t>
+    <t id="apar.fonte_fallback">{idioma} necesita otro alfabeto: el menú usa {fonte} automáticamente.</t>
+    <t id="apar.fundo_solido">Sólido</t>
+    <t id="apar.fundo_gradiente">Degradado</t>
+    <t id="apar.fundo_carbono">Carbon</t>
+    <t id="apar.fundo_grade">Cuadrícula</t>
+    <t id="apar.fundo_custom">Personalizado</t>
+    <t id="apar.carregar">CARGAR</t>
+    <t id="apar.concluir">LISTO</t>
+    <t id="apar.custom_ok">Imagen personalizada cargada. Pega otra URL PNG/JPG y pulsa CARGAR para cambiarla.</t>
+    <t id="apar.custom_falta">Aún no hay imagen: pega una URL PNG/JPG y pulsa CARGAR (o el servidor pone custom_bg.png en la carpeta del resource).</t>
+    <t id="apar.bg_baixando">Descargando imagen...</t>
+    <t id="apar.bg_ok">¡Imagen de fondo cargada!</t>
+    <t id="apar.bg_erro_url">URL no válida: debe empezar por http:// o https://</t>
+    <t id="apar.bg_erro_rede">No se pudo descargar la imagen (revisa el enlace y tu conexión).</t>
+    <t id="apar.bg_erro_formato">El archivo no es una imagen PNG o JPG.</t>
+    <t id="apar.bg_erro_disco">No se pudo guardar la imagen en tu PC.</t>
+    <t id="apar.bg_erro_bloqueado">Descarga bloqueada: el sitio no fue autorizado.</t>
+    <t id="apar.dica">Los cambios se aplican al instante en todos los menús y solo se guardan en este PC.</t>
+
+    <!-- ============ AYUDA · VÍDEO TUTORIAL ============ -->
+    <t id="ajudav.titulo">AYUDA  ·  VÍDEO TUTORIAL</t>
+    <t id="ajudav.capitulos">CAPÍTULOS</t>
+    <t id="ajudav.cap_arena">Arena y Gestor de Stunts</t>
+    <t id="ajudav.cap_criar">Crear y Editar Stunts</t>
+    <t id="ajudav.cap_sync">Sync y Teletransportes</t>
+    <t id="ajudav.copiar_link">COPIAR ENLACE DEL VÍDEO</t>
+    <t id="ajudav.comandos">COMANDOS</t>
+    <t id="ajudav.voltar">VOLVER AL VÍDEO</t>
+    <t id="ajudav.links">ENLACES</t>
+    <t id="ajudav.link_copiado">#ff9900[Ayuda] #ffffffEnlace de {nome} copiado al portapapeles.</t>
+    <t id="ajudav.carregando">Cargando vídeo...</t>
+    <t id="ajudav.bloqueado">El reproductor de vídeo necesita que YouTube esté permitido en MTA. Pulsa abajo para autorizarlo.</t>
+    <t id="ajudav.autorizar">AUTORIZAR REPRODUCTOR</t>
+    <t id="ajudav.erro_browser">El navegador de MTA está desactivado (Ajustes &gt; Navegador web).</t>
+    <t id="ajudav.erro_carregar">No se pudo cargar el vídeo. Revisa tu conexión y autoriza el reproductor.</t>
+    <t id="ajudav.sem_video">Aún no hay vídeo tutorial configurado (HELP_VIDEO_URL al inicio de ajuda_video_c.lua).</t>
+    <t id="ajudav.dica">Haz clic en un capítulo para saltar a ese momento del vídeo. El ratón y la rueda funcionan dentro del reproductor.</t>
+    <t id="ajudav.cmd_titulo">AYUDA  ·  COMANDOS Y ATAJOS</t>
+    <t id="ajudav.cmd_texto">
+        <l>--- MENÚS Y TECLAS ---</l>
+        <l>Alt+F2 o /stunts: abre/cierra el Gestor de la Arena de Stunts.</l>
+        <l>F2: abre/cierra el mapa de la arena (rueda: zoom, arrastrar: mover, casita azul: ir a la CV Zone).</l>
+        <l>F11: mapa nativo de GTA.</l>
+        <l>Lista del Gestor: flechas arriba/abajo mueven la selección; doble clic o Enter teletransporta (equipo); clic derecho: notas del stunt (equipo).</l>
+        <l>Esc: cierra esta ayuda o la ventana de notas.</l>
+        <l>--- COMANDOS DEL JUGADOR ---</l>
+        <l>/mvs [id o nombre]: resalta en naranja los stunts de un vehículo (/mvs any, /mvs off).</l>
+        <l>/mark [id o nombre]: rastrea a un jugador en el radar y en el mapa (/mark off).</l>
+        <l>/blips: recrea los blips de los stunts.  /blipsize [1-25]: tamaño de los blips.</l>
+        <l>/resetstunt [nombre]: reinicia tu progreso en un stunt.</l>
+        <l>/resetallstunts: reinicia todos tus stunts de la arena activa.</l>
+        <l>/resetstunts: recarga el estado de los markers desde el servidor.</l>
+        <l>/stuntarena: muestra la arena activa.</l>
+        <l>--- COMANDOS DEL EQUIPO / ADMIN ---</l>
+        <l>/resetstunt [nombre] all: reinicia un stunt para todos los jugadores (Admin).</l>
+        <l>/stuntarena [nombre]: fuerza el nombre de la arena en mapas sin [STUNTAGE] (/stuntarena off: automático).</l>
+        <l>/stuntdiag [nombre]: muestra todas las copias de un stunt en el servidor y lo que tiene la base de datos.</l>
+        <l>/cvdiag: diagnóstico de la CV Zone (por qué /cv está permitido o no).</l>
+        <l>/atualizarstunt: revisa GitHub y actualiza el resource (Admin).</l>
+        <l>--- CONSEJOS ---</l>
+        <l>Crea los stunts en el Map Editor, guarda el mapa como [STUNTAGE]Nombre y pulsa SINCRONIZAR MAPA en el Gestor.</l>
+        <l>Configuración y Dificultades: topes de valor ($), modo del resource, APARIENCIA, fuente, sonido de la UI y reinicio del progreso.</l>
+    </t>
+    <t id="cfg.reset_btn">REINICIAR MI PROGRESO</t>
+    <t id="cfg.reset_confirmar">¿CONFIRMAR REINICIO?</t>
+    <t id="cfg.reset_info">Borra solo tus stunts completados en esta arena (el estado del equipo y los demás jugadores no cambian).</t>
+    <t id="cfg.reset_nada">Todavía no has completado ningún stunt en esta arena.</t>
+    <t id="cfg.reset_ok">Tu progreso en la arena {arena} se ha reiniciado.</t>
+    <t id="cfg.msg_sem_perm">Sin permiso para cambiar los rangos de dificultad.</t>
+    <t id="cfg.msg_teto_invalido">Tope de {nome} no válido: usa un número entero mayor que cero.</t>
+    <t id="cfg.msg_teto_crescente">El tope de {nome} debe ser mayor que el tope de {anterior}.</t>
+    <t id="cfg.srv_invalida">Configuración de dificultad no válida.</t>
+    <t id="cfg.srv_teto_invalido">Tope de {nome} no válido (usa un número entero entre 1 y {max}).</t>
+    <t id="cfg.srv_aguarde">Espera unos segundos antes de guardar de nuevo.</t>
+    <t id="cfg.srv_salvas">Rangos de dificultad guardados: #AAAAAA{resumo}</t>
+    <t id="modo.alterado">#FF9900[Stunts] #FFFFFFModo del resource cambiado a {modo} #FFFFFFpor {nome}.</t>
+    <t id="modo.nome_gamemode">#00FF00GAMEMODE COMPLETO</t>
+    <t id="modo.nome_criador">#FFA500CREADOR (PLUGIN)</t>
+
+    <!-- ============ MAPA (F2) ============ -->
+    <t id="mapa.barra">#FF9900ARENA: #FFFFFF{arena}     #FF9900STUNTS DE LA ARENA: #FFFFFF{feitos}/{total}</t>
+    <t id="mapa.btn_veiculos">VEHÍCULOS</t>
+    <t id="mapa.btn_stunts">STUNTS</t>
+    <t id="mapa.btn_ranking">RANKING</t>
+    <t id="mapa.toggle_marcados">Solo Marcados</t>
+    <t id="mapa.toggle_pulsante">Efecto Pulsante</t>
+    <t id="mapa.col_veiculo">Vehículo</t>
+    <t id="mapa.col_stunts">Stunts</t>
+    <t id="mapa.col_feitos">Hechos</t>
+    <t id="mapa.nenhum_carregado">Ningún stunt cargado.</t>
+    <t id="mapa.col_id">ID</t>
+    <t id="mapa.col_nome">Nombre</t>
+    <t id="mapa.col_dinheiro">Dinero</t>
+    <t id="mapa.nenhum_encontrado">Ningún stunt encontrado.</t>
+    <t id="mapa.tip_duplo_clique">(doble clic: teletransportar)</t>
+    <t id="mapa.tip_challenge">Desafío {n}s</t>
+    <t id="mapa.tip_completo">(completado)</t>
+    <t id="mapa.tip_cv_zone">CV Zone - clic para ir aquí</t>
+    <t id="mapa.rodape">F2 cerrar  •  Rueda: zoom  •  Arrastrar: mover  •  Casita azul: ir a la CV Zone</t>
+    <t id="rank.aba_stunters">Top Stunters</t>
+    <t id="rank.aba_recordistas">Top Plusmarquistas</t>
+    <t id="rank.col_jogador">Jugador</t>
+    <t id="rank.col_completos">Completados</t>
+    <t id="rank.col_dinheiro">Dinero</t>
+    <t id="rank.col_records">Récords</t>
+    <t id="rank.carregando">Cargando...</t>
+    <t id="rank.vazio_stunters">Nadie ha completado stunts en esta arena todavía.</t>
+    <t id="rank.vazio_recordistas">Todavía no hay Récords Mundiales en esta arena.</t>
+
+    <!-- ============ CV ZONE ============ -->
+    <t id="zona.dentro">Estás dentro de una zona de vehículos</t>
+    <t id="cv.negado">Solo puedes usar /cv y /v dentro de la CV Zone de la arena (cuadrado verde).</t>
+    <t id="cv.em_movimento">¡Detente por completo antes de cambiar o crear un vehículo!</t>
+    <t id="cv.jogador_invalido">Jugador no válido.</t>
+    <t id="cvdiag.conta">#00FFFF[CV diag] #FFFFFFCuenta: {conta} | Grupo del equipo: {grupo}</t>
+    <t id="cvdiag.zonas">#00FFFF[CV diag] #FFFFFFZonas cargadas: {n} | Tú: {x}, {y}, {z} (dim {dim}, int {int}) | Dentro de la zona: {dentro}</t>
+    <t id="cvdiag.zona">#00FFFF[CV diag] #AAAAAA  zona #{i}: centro {x}, {y}, {z} | lado {lado} m | {info} | {estado}</t>
+    <t id="cvdiag.parado">#00FFFF[CV diag] #FFFFFFDetenido/en el suelo: {estado}{extra}</t>
+    <t id="cvdiag.permitido">#00FFFF[CV diag] #FFFFFF/cv permitido ahora: {estado}</t>
+    <t id="cvdiag.convidado">invitado</t>
+    <t id="cvdiag.nenhum">ninguno</t>
+    <t id="cvdiag.sim">SÍ</t>
+    <t id="cvdiag.nao">NO</t>
+    <t id="cvdiag.dentro">DENTRO</t>
+    <t id="cvdiag.so_dim0">(solo se exige en la dim 0)</t>
+    <t id="cvdiag.motivo_dim">dimensión {a} != {b}</t>
+    <t id="cvdiag.motivo_int">interior {a} != {b}</t>
+    <t id="cvdiag.motivo_x">fuera en X ({a} &gt; {b})</t>
+    <t id="cvdiag.motivo_y">fuera en Y ({a} &gt; {b})</t>
+    <t id="cvdiag.motivo_altura">fuera en altura ({a} &gt; {b})</t>
+    <t id="cvdiag.motivo_movimento">en movimiento ({v})</t>
+    <t id="cvdiag.motivo_ar">en el aire</t>
+
+    <!-- ============ MARKERS (texto 3D) ============ -->
+    <t id="marker.challenge">Desafío</t>
+    <t id="marker.world_record">Récord mundial: {tempo}</t>
+    <t id="marker.nenhum">Ninguno</t>
+    <t id="marker.por">por:</t>
+    <t id="marker.3s">3 Segundos</t>
+    <t id="marker.touch">Toque</t>
+
+    <!-- ============ STUNT / DESAFÍO (chat) ============ -->
+    <t id="stunt.concluido">#00FF00* #FFFFFF¡Stunt #00FF00{nome} #FFFFFFcompletado! #00FF00+${valor}</t>
+    <t id="stunt.veiculo_errado">#00FF00* #FFFFFF¡VEHÍCULO INCORRECTO! ¡NECESITAS {veiculo}#FFFFFF!</t>
+    <t id="stunt.veiculo_terrestre">un #FF0000vehículo terrestre/marítimo (sin aviones/helicópteros)</t>
+    <t id="chal.iniciou">#00FF00* #FFFFFF¡Desafío #00FF00{nome} #FFFFFFiniciado! Tienes #00FF00{n} #FFFFFFsegundos.</t>
+    <t id="chal.concluiu">#00FF00* #FFFFFF¡Has #00FF00Completado #FFFFFFel Desafío en #00FF00{tempo}#FFFFFF!</t>
+    <t id="chal.falhou">#00FF00* #FFFFFFDesafío #FF0000Fallido#FFFFFF: ¡{motivo}!</t>
+    <t id="chal.motivo_veiculo">Saliste/cambiaste de vehículo</t>
+    <t id="chal.motivo_tempo">Se acabó el tiempo</t>
+    <t id="chal.motivo_teleporte">Teletransporte detectado</t>
+    <t id="chal.hud_checkpoint">Checkpoint {atual}/{total}</t>
+    <t id="rec.novo">#FF6600[Desafío] #FFFFFF¡Nuevo Récord Mundial en #2B7FFF{nome}#FFFFFF: #00FF00{tempo} #FFFFFFpor #FF6600{jogador}#FFFFFF!</t>
+    <t id="pag.recebido">+#00FF00${valor} #FFFFFFpor #2B7FFF{nome}#FFFFFF!</t>
+
+    <!-- ============ TELETRANSPORTE (servidor) ============ -->
+    <t id="tp.sem_perm">Sin permiso para teletransportarte por el panel.</t>
+    <t id="tp.veiculo_trocado">Vehículo cambiado a {veiculo} (exigido por el stunt).</t>
+    <t id="tp.veiculo_criado">Vehículo {veiculo} creado para el stunt.</t>
+    <t id="tp.exige_veiculo">Aviso: este stunt exige {veiculo} ({id}).</t>
+    <t id="tp.qualquer_veiculo">Este stunt acepta cualquier vehículo (excepto aviones/helicópteros). Coge uno para probar.</t>
+    <t id="tp.challenge">Teletransportado al inicio del desafío '{nome}'. Pasa por el marker azul para empezar.</t>
+    <t id="tp.ok">Teletransportado a '{nome}'.</t>
+    <t id="tp.editor_janela">Cierra la ventana del editor (Browse... / Properties) antes de teletransportarte.</t>
+    <t id="tp.editor_saindo">Saliendo del modo de edición al modo de prueba antes de teletransportar...</t>
+    <t id="tp.editor_timeout">No se pudo salir del modo de edición. Pulsa F5 e intenta teletransportarte de nuevo.</t>
+
+    <!-- ============ ESTADO DEL EQUIPO (servidor) ============ -->
+    <t id="status.srv_sem_perm">Sin permiso para cambiar el estado del equipo.</t>
+    <t id="status.srv_login">Inicia sesión en tu cuenta (/login) para cambiar el estado de prueba.</t>
+    <t id="status.srv_marcado">'{nome}' marcado como {status}#FFFFFF.</t>
+
+    <!-- ============ SINCRONIZACIÓN DEL MAPA (servidor) ============ -->
+    <t id="sync.aguarde">Espera unos segundos antes de sincronizar de nuevo.</t>
+    <t id="sync.editor_carregando">Sync cancelado: el Map Editor aún está cargando el mapa ({mapa}). Espera a que termine y haz clic de nuevo.</t>
+    <t id="sync.sem_stunts">Sync cancelado: no hay stunts cargados en el mapa.</t>
+    <t id="sync.sem_nome">Aviso: el mapa abierto en el Map Editor aún no tiene nombre. Guarda el mapa (ej. [STUNTAGE]MiArena) o usa /stuntarena [nombre]; hasta entonces los stunts quedan en '{arena}'.</t>
+    <t id="sync.confirmacao_expirada">La confirmación de eliminación expiró. Pulsa SINCRONIZAR MAPA de nuevo.</t>
+    <t id="sync.falhou">El sync falló; no se hizo ningún cambio.</t>
+    <t id="sync.alerta_critico">#FF2020[ALERTA CRÍTICA] #FFFFFF¡Este sync va a #FF2020ELIMINAR {n} stunts #FFFFFFde la arena {arena} (más del 10% de {total})! Pulsa '#FF2020{botao}#FFFFFF' de nuevo en {tempo} segundos si estás totalmente seguro.</t>
+    <t id="sync.remocoes_mudaram">El número de eliminaciones cambió desde la última confirmación (era {n}).</t>
+    <t id="sync.resumo">[Sync {arena}] Añadidos: {adicionados} | Actualizados/Renombrados: {atualizados} | Eliminados: {removidos} #AAAAAA({total} stunts en el mapa)</t>
+    <t id="sync.duplicados">#FFA500[Sync] {n} stunt(s) con nombre repetido en el mapa. Borra las copias antiguas en el editor:</t>
+    <t id="sync.duplicados_mais">#AAAAAA  ... y {n} más (usa /stuntdiag nombre)</t>
+    <t id="sync.duplicado_usado">#FFFFFF  {nome} #00FF00usado: {copia}</t>
+    <t id="sync.duplicado_ignorado">#FF6666      ignorado: {copia}</t>
+
+    <!-- ============ COMANDOS (servidor) ============ -->
+    <t id="cmd.sem_arena">No hay ninguna arena de stunts cargada en este momento.</t>
+    <t id="cmd.reset_uso">Uso: /resetstunt [nombre] [all]</t>
+    <t id="cmd.reset_so_admin">Solo los admins pueden reiniciar un stunt para todos los jugadores.</t>
+    <t id="cmd.reset_nenhum_registro">No se encontraron registros de '{nome}' en esta arena.</t>
+    <t id="cmd.reset_todos_ok">Stunt '{nome}' reiniciado para todos ({n} registros).</t>
+    <t id="cmd.reset_nao_completou">No has completado ningún stunt llamado '{nome}' en esta arena.</t>
+    <t id="cmd.reset_ok">Stunt '{nome}' reiniciado.</t>
+    <t id="cmd.reset_all_ok">Todos tus stunts de la arena {arena} se han reiniciado.</t>
+    <t id="cmd.reset_um_ok">Tu progreso en este stunt se ha reiniciado.</t>
+    <t id="cmd.arena_ativa">Arena activa: #A020F0{arena}{extra}</t>
+    <t id="cmd.arena_nenhuma">ninguna</t>
+    <t id="cmd.arena_forcada">#AAAAAA(nombre forzado: {nome})</t>
+    <t id="cmd.arena_editor">#AAAAAA(Map Editor vía {fonte})</t>
+    <t id="cmd.arena_sem_perm">Sin permiso para cambiar la arena.</t>
+    <t id="cmd.arena_auto">Detección automática de la arena restaurada.</t>
+    <t id="cmd.arena_longo">Nombre de arena demasiado largo.</t>
+    <t id="cmd.arena_definida">Los mapas sin [STUNTAGE] ahora usan la arena '#A020F0{nome}#FFFFFF'.</t>
+    <t id="diag.uso">Uso: /stuntdiag [nombre del stunt]</t>
+    <t id="diag.arena">#00FFFF[diag] #FFFFFFArena activa: {arena} | Editor -&gt; {editor}{fonte}</t>
+    <t id="diag.copia">#00FFFF[diag] {tag}#FFFFFF {copia} | arena: {arena}</t>
+    <t id="diag.tag_usado">[USADO]</t>
+    <t id="diag.tag_ignorado">[IGNORADO]</t>
+    <t id="diag.tag_fora">[FUERA DE LA ARENA]</t>
+    <t id="diag.nenhum">#00FFFF[diag] #FFFFFFNingún marker con ese nombre en el servidor.</t>
+    <t id="diag.banco">#00FFFF[diag] #FFFFFFBase de datos: {dados}</t>
+    <t id="diag.nao_cadastrado">no registrado</t>
+
+    <!-- ============ /mvs ============ -->
+    <t id="mvs.removido">Filtro de vehículo eliminado.</t>
+    <t id="mvs.uso">Ningún filtro activo. Uso: /mvs [id o nombre del vehículo] | /mvs any | /mvs off</t>
+    <t id="mvs.id_invalido">ID de vehículo no válido: {id} (usa de 400 a 611).</t>
+    <t id="mvs.nome_invalido">Nombre de vehículo no válido.</t>
+    <t id="mvs.nenhum">Ningún vehículo encontrado para '{busca}'.</t>
+    <t id="mvs.varios">Se encontraron varios vehículos: {lista}. Sé más específico.</t>
+    <t id="mvs.marcados_qualquer">{n} stunts de cualquier vehículo marcados en naranja. Usa /mvs off para limpiar.</t>
+    <t id="mvs.marcados">{n} stunts de {veiculo} (ID: {id}) marcados en naranja{extra}. Usa /mvs off para limpiar.</t>
+    <t id="mvs.extra_qualquer">(+{n} que aceptan cualquier vehículo)</t>
+
+    <!-- ============ /mark ============ -->
+    <t id="mark.removido">Marca en {nome} eliminada.</t>
+    <t id="mark.uso">Ningún jugador marcado. Uso: /mark [id o nombre] | /mark off</t>
+    <t id="mark.nenhum">Ningún jugador encontrado para '{busca}'.</t>
+    <t id="mark.varios">Se encontraron varios jugadores: {lista}. Sé más específico.</t>
+    <t id="mark.si_mesmo">No puedes marcarte a ti mismo.</t>
+    <t id="mark.marcando">Marcando al jugador {nome} en el mapa (cian). Usa /mark off para quitar.</t>
+    <t id="mark.saiu">El jugador marcado ({nome}) salió del servidor. Marca eliminada.</t>
+
+    <!-- ============ /blipsize ============ -->
+    <t id="blips.tamanho_invalido">#FF6969[BLIPS] #FF0000¡DEBES INDICAR UN TAMAÑO VÁLIDO! (1-25)</t>
+    <t id="blips.tamanho_ok">#FF6969[BLIPS] #FF8900¡TAMAÑO DE LOS BLIPS CAMBIADO A #FFFFFF{n} #FF8900CON ÉXITO!</t>
+
+    <!-- ============ AUTO-ACTUALIZACIÓN ============ -->
+    <t id="upd.selo_nova">Nueva versión disponible</t>
+    <t id="upd.nova_disponivel">#FF9900[{nome}] #FFFFFFNueva versión disponible: #FFCC00v{nova} #AAAAAA(instalada: v{atual})</t>
+    <t id="upd.changelog">#AAAAAACambios: #FFFFFF{texto}</t>
+    <t id="upd.como_atualizar">#AAAAAAUsa #FFFFFF/{cmd} #AAAAAApara actualizar o descarga manualmente en #8FD3FF{url}</t>
+    <t id="upd.sem_admin">#FF6969Solo los Admins (ACL Admin) pueden actualizar.</t>
+    <t id="upd.ocupado">#FFAA00Ya hay una comprobación/actualización en curso.</t>
+    <t id="upd.atualizado">#00FF00Ya tienes la última versión (v{atual}).</t>
+    <t id="upd.falha_checar">#FFAA00No se pudo contactar con GitHub ahora (sin internet, GitHub caído o falta el permiso function.fetchRemote).</t>
+    <t id="upd.manifesto_invalido">#FF6969El manifiesto de versión no es válido. No se cambió nada.</t>
+    <t id="upd.baixando">#8FD3FFDescargando v{nova} ({n} archivos)...</t>
+    <t id="upd.erro_download">#FF6969Error al descargar {arquivo}. No se cambió nada.</t>
+    <t id="upd.erro_backup">#FF6969No se pudo crear la copia de seguridad. No se cambió nada.</t>
+    <t id="upd.erro_gravar">#FF6969Error al escribir {arquivo}. Se restauró la copia de seguridad.</t>
+    <t id="upd.sucesso">#00FF00[{nome}] ¡Actualizado a v{nova}! Copia de seguridad en {pasta}. Reiniciando el resource...</t>
+    <t id="upd.reinicie">#FFAA00Reinicia manualmente con /restart {recurso}.</t>
+</lang>

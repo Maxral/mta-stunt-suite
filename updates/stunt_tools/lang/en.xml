@@ -29,12 +29,12 @@
     <!-- ============ GENERAL (ui_c.lua) ============ -->
     <t id="ui.pressione">PRESS...</t>
     <!-- F7 footer when hovering a language button -->
-    <t id="ui.idioma_hover">Language: {nome}  •  click to use</t>
+    <t id="ui.idioma_hover">Language: {nome}  •  click to choose</t>
 
-    <t id="geral.boas_vindas">#FF9900[Stunt Tools] #AAAAAAStarted! Press #FFFFFFF7 #AAAAAAto open the Hub, #FFFFFFF4 #AAAAAAfor the Replay Gallery and #FFFFFFH #AAAAAAfor Freecam.</t>
+    <t id="geral.boas_vindas">#FF9900[Stunt Tools] #AAAAAAStarted! Press #FFFFFFF7 #AAAAAAto open the Hub, #FFFFFF{galeria} #AAAAAAfor the Replay Gallery and #FFFFFF{freecam} #AAAAAAfor Freecam.</t>
 
     <!-- ============ MAIN MENU (F7) ============ -->
-    <t id="menu.titulo">HUB  ·  STUNT MANAGER</t>
+    <t id="menu.titulo">STUNT TOOLS  ·  WARP &amp; TAS</t>
     <t id="menu.col_id">ID</t>
     <t id="menu.col_jogador">Player</t>
     <t id="menu.col_veiculo">Vehicle</t>
@@ -81,7 +81,7 @@
     <t id="menu.desc_teleportar">Teleports you and your vehicle to the selected player.</t>
     <t id="menu.desc_copiar_save">Copies the selected player's current save point to your /lw.</t>
     <t id="menu.desc_assistir">Spectates the selected player. Backspace or /watch to leave.</t>
-    <t id="menu.desc_ajuda">Opens the full list of server commands, shortcuts and tips.</t>
+    <t id="menu.desc_ajuda">Opens the help window: video tutorial and the list of commands, shortcuts and tips.</t>
     <t id="menu.desc_warp">Sets whether other players can teleport to you or copy your save.</t>
     <t id="menu.desc_binds">Opens the panel to customize your hotkeys and the Auto-Tap.</t>
     <t id="menu.desc_cv">Enables or blocks quick vehicle swapping with the /cv command.</t>
@@ -94,14 +94,68 @@
 
     <!-- ============ CONFIGURE KEYS ============ -->
     <t id="binds.titulo">SETTINGS</t>
-    <t id="binds.tema_classico">THEME: CLASSIC</t>
-    <t id="binds.tema_moderno">THEME: MODERN</t>
-    <t id="binds.tema_minimalista">THEME: MINIMALIST</t>
-    <t id="binds.tema_hibrido">THEME: HYBRID</t>
-    <t id="binds.fonte_padrao">FONT: DEFAULT</t>
-    <t id="binds.fonte_segoe">FONT: SEGOE UI</t>
-    <t id="binds.fonte_bahnschrift">FONT: BAHNSCHRIFT</t>
-    <t id="binds.fonte_calibri">FONT: CALIBRI</t>
+    <t id="binds.aparencia">APPEARANCE: {tema}</t>
+    <t id="binds.fonte">FONT: {nome}</t>
+
+    <!-- ============ HEADER ICONS (ui_c.lua) ============ -->
+    <t id="ui.cab_ajuda">Help: video tutorial</t>
+    <t id="ui.cab_som_on">Interface sounds: ON  •  click to mute</t>
+    <t id="ui.cab_som_off">Interface sounds: OFF  •  click to enable</t>
+    <t id="ui.cab_config">Settings</t>
+    <t id="ui.fechar">Close</t>
+    <t id="ui.fechar_menu">Close menu (F7)</t>
+
+    <!-- ============ APPEARANCE (aparencia_c.lua) ============ -->
+    <t id="apar.titulo">APPEARANCE</t>
+    <t id="apar.tema">THEME</t>
+    <t id="apar.fonte">MENU FONT</t>
+    <t id="apar.fundo">MENU BACKGROUND</t>
+    <t id="apar.escurecer">Darken</t>
+    <t id="apar.tema_carbon">Carbon Orange</t>
+    <t id="apar.tema_hibrido">Classic Dark</t>
+    <t id="apar.tema_moderno">Modern</t>
+    <t id="apar.tema_minimalista">Minimalist</t>
+    <t id="apar.tema_classico">Classic</t>
+    <t id="apar.fonte_unicode">Unicode (system)</t>
+    <t id="apar.amostra">The quick brown fox jumps over the lazy dog  ·  0123456789</t>
+    <t id="apar.fonte_fallback">{idioma} needs another alphabet: the menu automatically uses {fonte}.</t>
+    <t id="apar.fundo_solido">Solid</t>
+    <t id="apar.fundo_gradiente">Gradient</t>
+    <t id="apar.fundo_carbono">Carbon</t>
+    <t id="apar.fundo_grade">Grid</t>
+    <t id="apar.fundo_custom">Custom</t>
+    <t id="apar.carregar">LOAD</t>
+    <t id="apar.concluir">DONE</t>
+    <t id="apar.custom_ok">Custom image loaded. Paste another PNG/JPG URL and click LOAD to replace it.</t>
+    <t id="apar.custom_falta">No image yet: paste a PNG/JPG URL and click LOAD (or the server puts custom_bg.png in the resource folder).</t>
+    <t id="apar.bg_baixando">Downloading image...</t>
+    <t id="apar.bg_ok">Background image loaded!</t>
+    <t id="apar.bg_erro_url">Invalid URL: it must start with http:// or https://</t>
+    <t id="apar.bg_erro_rede">Could not download the image (check the link and your connection).</t>
+    <t id="apar.bg_erro_formato">The file is not a PNG or JPG image.</t>
+    <t id="apar.bg_erro_disco">Could not save the image on your PC.</t>
+    <t id="apar.bg_erro_bloqueado">Download blocked: the site was not authorized.</t>
+    <t id="apar.dica">Changes apply instantly to every menu and are saved only on this PC.</t>
+
+    <!-- ============ HELP WITH VIDEO (ajuda_video_c.lua) ============ -->
+    <t id="ajudav.titulo">HELP  ·  VIDEO TUTORIAL</t>
+    <t id="ajudav.capitulos">CHAPTERS</t>
+    <t id="ajudav.cap_warps">Configs, Binds, Save &amp; Warp</t>
+    <t id="ajudav.cap_ghost">Test with Ghost</t>
+    <t id="ajudav.cap_tas">TAS Replays</t>
+    <t id="ajudav.cap_mp">Multiplayer Utilities</t>
+    <t id="ajudav.copiar_link">COPY VIDEO LINK</t>
+    <t id="ajudav.comandos">COMMANDS</t>
+    <t id="ajudav.voltar">BACK TO VIDEO</t>
+    <t id="ajudav.links">LINKS</t>
+    <t id="ajudav.link_copiado">#ff9900[Help] #ffffff{nome} link copied to the clipboard.</t>
+    <t id="ajudav.carregando">Loading video...</t>
+    <t id="ajudav.bloqueado">The video player needs YouTube to be allowed in MTA. Click below to authorize it.</t>
+    <t id="ajudav.autorizar">AUTHORIZE PLAYER</t>
+    <t id="ajudav.erro_browser">The MTA web browser is disabled (Settings &gt; Web Browser).</t>
+    <t id="ajudav.erro_carregar">Could not load the video. Check your connection and authorize the player.</t>
+    <t id="ajudav.sem_video">No tutorial video configured yet (HELP_VIDEO_URL at the top of ajuda_video_c.lua).</t>
+    <t id="ajudav.dica">Click a chapter to jump to that moment of the video. Mouse and scroll wheel work inside the player.</t>
     <t id="binds.save">Save (/sw)</t>
     <t id="binds.warp">Load (/lw)</t>
     <t id="binds.del">Delete (/dw)</t>
@@ -142,6 +196,10 @@
     <t id="binds.rastro_off">GHOST 3D TRAIL: OFF</t>
     <t id="binds.min_rastro">GHOST 3D TRAIL</t>
     <t id="binds.min_tip_rastro">ON: the Ghost draws a 3D line with the exact path it has driven</t>
+    <t id="binds.som_on">UI SOUND: ON</t>
+    <t id="binds.som_off">UI SOUND: OFF</t>
+    <t id="binds.min_somui">UI SOUND</t>
+    <t id="binds.min_tip_somui">ON: menu sound effects (open, close, hover, click, success, alert)</t>
     <t id="binds.restaurar">RESTORE DEFAULTS</t>
     <t id="binds.aplicar">APPLY AND SAVE BINDS</t>
     <!-- Minimalist theme: SETTINGS switches -->

@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  stunt_system - اللغة: العربية
+  ترجمة lang/en.xml (المرجع). المفاتيح غير الموجودة هنا تُؤخذ من الإنجليزية.
+  لا تغيّر id="...". احتفظ بـ {nome} و {valor} و {n}... وبألوان #RRGGBB.
+  الخط: عند اختيار العربية يستخدم القائمة خط Tajawal تلقائيًا (assets/fonts/tajawal.ttf).
+-->
+<lang code="SA" name="العربية (Saudi Arabic)">
+
+    <!-- ============ عام ============ -->
+    <t id="ui.idioma_hover">اللغة: {nome}  •  انقر للاستخدام</t>
+    <t id="ui.fechar_janela">إغلاق النافذة</t>
+    <t id="ui.fechar_menu">إغلاق القائمة (Alt+F2 أو /stunts)</t>
+    <t id="ui.fechar_nota">إغلاق النافذة (Esc)</t>
+    <t id="geral.iniciado">#00FF00* #FFFFFFتم تشغيل السكربت</t>
+    <t id="geral.boas_vindas">#FF9900[Stunt System] #AAAAAAتم التشغيل! اضغط #FFFFFFAlt+F2 #AAAAAA(أو #FFFFFF/stunts#AAAAAA) لفتح مدير الساحة و #FFFFFFF2 #AAAAAAلفتح الخريطة.</t>
+    <t id="veic.qualquer">أي مركبة</t>
+    <t id="veic.qualquer_curto">أي</t>
+
+    <!-- ============ مدير الساحة (Alt+F2 / /stunts) ============ -->
+    <t id="menu.titulo">مدير ساحة الستانت</t>
+    <t id="menu.barra">#FF9900الساحة: #FFFFFF{arena}  #FF9900|  المجموع: #FFFFFF{total}  #FF9900|  مُختبَرة: #FFFFFF{testados}  #FF9900|  قيد الاختبار: #FFFFFF{em_teste}  #FF9900|  المكتملة لي: #FFFFFF{completos}  #FF9900|  مجموع المال: #FFFFFF${dinheiro}</t>
+    <t id="menu.sem_arena">لا توجد ساحة محمّلة</t>
+
+    <t id="filtro.pesquisar">بحث (الاسم، المركبة...):</t>
+    <t id="filtro.tipo">النوع:</t>
+    <t id="filtro.status">حالة الفريق:</t>
+    <t id="filtro.dificuldade">الصعوبة:</t>
+    <t id="filtro.progresso">تقدّمي:</t>
+    <t id="filtro.ordenar">ترتيب حسب:</t>
+    <t id="filtro.limpar">مسح الفلاتر</t>
+    <t id="filtro.todos">الكل</t>
+    <t id="filtro.todas">الكل</t>
+    <t id="filtro.em_teste">قيد الاختبار</t>
+    <t id="filtro.testados">مُختبَرة</t>
+    <t id="filtro.pendentes">غير مكتملة</t>
+    <t id="filtro.completos">مكتملة</t>
+    <t id="ord.nome_az">الاسم (A-Z)</t>
+    <t id="ord.nome_za">الاسم (Z-A)</t>
+    <t id="ord.maior">الأعلى قيمة ($)</t>
+    <t id="ord.menor">الأقل قيمة ($)</t>
+    <t id="ord.recentes">الأحدث</t>
+    <t id="ord.antigos">الأقدم</t>
+
+    <t id="tipo.touch">لمس</t>
+    <t id="tipo.3s">3 ثوانٍ</t>
+    <t id="tipo.challenge">تحدٍّ</t>
+
+    <t id="col.nome">اسم الستانت</t>
+    <t id="col.veiculo">المركبة</t>
+    <t id="col.valor">القيمة</t>
+    <t id="col.tipo">النوع</t>
+    <t id="col.status">حالة الفريق</t>
+    <t id="col.testado_por">اختبره</t>
+    <t id="col.progresso">تقدّمي</t>
+    <t id="status.testado">مُختبَر</t>
+    <t id="status.em_teste">قيد الاختبار</t>
+    <t id="prog.completo">مكتمل</t>
+    <t id="prog.pendente">غير مكتمل</t>
+    <t id="menu.equipe_legado">الفريق</t>
+    <t id="menu.vazio_filtros">لا يوجد ستانت يطابق الفلاتر.</t>
+    <t id="menu.carregando">جارٍ تحميل الستانتات من الخادم...</t>
+
+    <t id="menu.info_vazio">اختر ستانت من القائمة.</t>
+    <t id="menu.info_selecionado">المحدد: {nome}  •  {veiculo}  •  ${valor} ({dificuldade})  •  {tipo}</t>
+    <t id="menu.info_testado_por">اختبره: {nome}</t>
+    <t id="menu.info_conta">[الحساب: {conta}]</t>
+
+    <t id="obs.rotulo">ملاحظة:</t>
+    <t id="obs.menu_adicionar">إضافة ملاحظة</t>
+    <t id="obs.menu_editar">تعديل الملاحظة</t>
+    <t id="obs.menu_remover">حذف الملاحظة</t>
+    <t id="obs.titulo">ملاحظة الستانت</t>
+    <t id="obs.stunt">الستانت: {nome}</t>
+    <t id="obs.confirmar">تأكيد</t>
+    <t id="obs.cancelar">إلغاء</t>
+    <t id="obs.srv_salva">#FFFFFFتم حفظ ملاحظة الستانت #FF9900{nome}#FFFFFF.</t>
+    <t id="obs.srv_removida">#FFFFFFتم حذف ملاحظة الستانت #FF9900{nome}#FFFFFF.</t>
+    <t id="obs.srv_sem_perm">لا تملك الصلاحية: الفريق فقط يمكنه تعديل الملاحظات.</t>
+
+    <t id="menu.btn_sync">مزامنة الخريطة</t>
+    <t id="menu.btn_sync_confirmar">تأكيد المزامنة؟ ({n}ث)</t>
+    <t id="menu.btn_sync_remocao">تأكيد الحذف ({n})</t>
+    <t id="menu.btn_sync_remocao_nome">تأكيد الحذف</t>
+    <t id="menu.btn_status">مُختبَر / قيد الاختبار</t>
+    <t id="menu.btn_testados">العلامات المُختبَرة: {estado}</t>
+    <t id="menu.btn_pendente">تعليم كغير مكتمل</t>
+    <t id="menu.btn_config">الإعدادات</t>
+
+    <t id="menu.rodape">عرض {n} من {total} ستانت  •  /stunts أو {tecla} للإغلاق  •  النقر المزدوج للانتقال</t>
+    <t id="menu.dica_sync">يعيد تحميل الستانتات من ملف الخريطة الحالية ويحدّث القائمة.</t>
+    <t id="menu.dica_status">يبدّل الحالة الرسمية للستانت المحدد بين مُختبَر وقيد الاختبار (الفريق).</t>
+    <t id="menu.dica_testados">يُظهر أو يُخفي على الخريطة علامات الستانتات التي اختبرها الفريق.</t>
+    <t id="menu.dica_pendente">يعيد تقدّمك الشخصي في هذا الستانت إلى غير مكتمل لتؤديه مجددًا.</t>
+    <t id="menu.dica_config">يفتح اللوحة الجانبية لضبط الصعوبات ($) ووضع المورد.</t>
+
+    <t id="menu.prefixo">[اللوحة]</t>
+    <t id="menu.msg_selecione">اختر ستانت أولًا.</t>
+    <t id="menu.msg_nao_completou">لم تُكمل هذا الستانت بعد.</t>
+    <t id="menu.msg_sem_perm_sync">لا تملك صلاحية مزامنة الخريطة.</t>
+    <t id="menu.msg_sincronizando">جارٍ مزامنة ستانتات الخريطة مع قاعدة البيانات...</t>
+    <t id="menu.msg_remocao_confirmada">#FF4040تم تأكيد الحذف الجماعي. #FFFFFFجارٍ المزامنة...</t>
+    <t id="menu.msg_roxo">العلامات المُختبَرة باللون البنفسجي: {estado}</t>
+
+    <!-- ============ الصعوبات ============ -->
+    <t id="dif.1">سهل</t>
+    <t id="dif.2">متوسط</t>
+    <t id="dif.3">صعب</t>
+    <t id="dif.4">صعب جدًا</t>
+    <t id="dif.5">شيطاني</t>
+    <t id="dif.1_completo">سهل</t>
+    <t id="dif.2_completo">متوسط</t>
+    <t id="dif.3_completo">صعب</t>
+    <t id="dif.4_completo">صعب جدًا</t>
+    <t id="dif.5_completo">شيطاني</t>
+    <t id="dif.acima">أكثر من ${valor}</t>
+
+    <!-- ============ الإعدادات والصعوبات ============ -->
+    <t id="cfg.titulo">الإعدادات والصعوبات</t>
+    <t id="cfg.intro">لون اسم الستانت في القائمة يوضّح صعوبته حسب القيمة.</t>
+    <t id="cfg.col_dificuldade">الصعوبة</t>
+    <t id="cfg.col_faixa">النطاق الحالي</t>
+    <t id="cfg.col_teto">الحد ($)</t>
+    <t id="cfg.sem_teto">بلا حد</t>
+    <t id="cfg.dica">يجب أن تكون الحدود تصاعدية. شيطاني = أعلى من حد «صعب جدًا».</t>
+    <t id="cfg.perm_editar">يمكنك تعديل الحدود. عند الحفظ يتم تحديث كل اللاعبين المتصلين.</t>
+    <t id="cfg.perm_consulta">للعرض فقط: الإدارة فقط يمكنها تغيير النطاقات.</t>
+    <t id="cfg.salvar">حفظ الإعدادات</t>
+    <t id="cfg.salvar_info">يحفظ حدود الصعوبة ويحدّث كل اللاعبين المتصلين.</t>
+    <t id="cfg.modo_gamemode">الوضع: جيم مود كامل</t>
+    <t id="cfg.modo_criador">الوضع: صانع (إضافة)</t>
+    <t id="cfg.modo_confirmar">تأكيد تغيير الوضع؟</t>
+    <t id="cfg.modo_info_gamemode">مال حقيقي، رصيد الحساب، التصنيف في F2، الظهور عند الشخصيات و CV Zone في /cv مفعّلة.</t>
+    <t id="cfg.modo_info_criador">إضافة: أدوات الإنشاء فقط. بلا مال أو تصنيف أو ظهور إجباري أو حظر /cv.</t>
+    <t id="cfg.modo_so_admin">فقط Admin يمكنه تغيير وضع المورد.</t>
+    <t id="cfg.aparencia">المظهر: {tema}</t>
+    <t id="cfg.tema_info">يفتح المظهر: السمة وخط القائمة وخلفيتها مع معاينة مباشرة (ينطبق أيضًا على stunt_tools).</t>
+    <t id="cfg.fonte">الخط: {nome}</t>
+    <t id="cfg.fonte_info">انقر لتبديل خط القائمة (ينطبق أيضًا على stunt_tools).</t>
+    <t id="cfg.som_on">صوت الواجهة: تشغيل</t>
+    <t id="cfg.som_off">صوت الواجهة: إيقاف</t>
+    <t id="cfg.som_info">انقر لتشغيل/إيقاف المؤثرات الصوتية للقوائم (ينطبق أيضًا على stunt_tools و mmth).</t>
+
+    <!-- ============ أيقونات الترويسة ============ -->
+    <t id="ui.cab_ajuda">مساعدة: فيديو تعليمي</t>
+    <t id="ui.cab_som_on">أصوات الواجهة: تشغيل  •  انقر للكتم</t>
+    <t id="ui.cab_som_off">أصوات الواجهة: إيقاف  •  انقر للتفعيل</t>
+    <t id="ui.cab_config">الإعدادات</t>
+
+    <!-- ============ المظهر ============ -->
+    <t id="apar.titulo">المظهر</t>
+    <t id="apar.tema">السمة</t>
+    <t id="apar.fonte">خط القائمة</t>
+    <t id="apar.fundo">خلفية القائمة</t>
+    <t id="apar.escurecer">التعتيم</t>
+    <t id="apar.tema_carbon">Carbon Orange</t>
+    <t id="apar.tema_hibrido">Classic Dark</t>
+    <t id="apar.tema_moderno">عصري</t>
+    <t id="apar.tema_minimalista">بسيط</t>
+    <t id="apar.tema_classico">كلاسيكي</t>
+    <t id="apar.fonte_unicode">Unicode (النظام)</t>
+    <t id="apar.amostra">نص تجريبي: قفز السائق فوق المنحدر بسرعة  ·  0123456789</t>
+    <t id="apar.fonte_fallback">لغة {idioma} تحتاج إلى أبجدية أخرى: تستخدم القائمة خط {fonte} تلقائيًا.</t>
+    <t id="apar.fundo_solido">لون ثابت</t>
+    <t id="apar.fundo_gradiente">تدرّج</t>
+    <t id="apar.fundo_carbono">كربون</t>
+    <t id="apar.fundo_grade">شبكة</t>
+    <t id="apar.fundo_custom">مخصّص</t>
+    <t id="apar.carregar">تحميل</t>
+    <t id="apar.concluir">تم</t>
+    <t id="apar.custom_ok">تم تحميل الصورة المخصصة. الصق رابط PNG/JPG آخر وانقر تحميل لاستبدالها.</t>
+    <t id="apar.custom_falta">لا توجد صورة بعد: الصق رابط PNG/JPG وانقر تحميل (أو يضع الخادم custom_bg.png في مجلد المورد).</t>
+    <t id="apar.bg_baixando">جارٍ تنزيل الصورة...</t>
+    <t id="apar.bg_ok">تم تحميل صورة الخلفية!</t>
+    <t id="apar.bg_erro_url">رابط غير صالح: يجب أن يبدأ بـ http:// أو https://</t>
+    <t id="apar.bg_erro_rede">تعذّر تنزيل الصورة (تحقق من الرابط والاتصال).</t>
+    <t id="apar.bg_erro_formato">الملف ليس صورة PNG أو JPG.</t>
+    <t id="apar.bg_erro_disco">تعذّر حفظ الصورة على جهازك.</t>
+    <t id="apar.bg_erro_bloqueado">تم حظر التنزيل: لم يتم السماح بالموقع.</t>
+    <t id="apar.dica">تُطبَّق التغييرات فورًا على كل القوائم وتُحفظ على هذا الجهاز فقط.</t>
+
+    <!-- ============ مساعدة · فيديو تعليمي ============ -->
+    <t id="ajudav.titulo">مساعدة  ·  فيديو تعليمي</t>
+    <t id="ajudav.capitulos">الفصول</t>
+    <t id="ajudav.cap_arena">الساحة ومدير الستانت</t>
+    <t id="ajudav.cap_criar">إنشاء وتعديل الستانتات</t>
+    <t id="ajudav.cap_sync">المزامنة والانتقال</t>
+    <t id="ajudav.copiar_link">نسخ رابط الفيديو</t>
+    <t id="ajudav.comandos">الأوامر</t>
+    <t id="ajudav.voltar">العودة إلى الفيديو</t>
+    <t id="ajudav.links">روابط</t>
+    <t id="ajudav.link_copiado">#ff9900[مساعدة] #ffffffتم نسخ رابط {nome} إلى الحافظة.</t>
+    <t id="ajudav.carregando">جارٍ تحميل الفيديو...</t>
+    <t id="ajudav.bloqueado">مشغّل الفيديو يحتاج إلى السماح بـ YouTube في MTA. انقر بالأسفل للسماح.</t>
+    <t id="ajudav.autorizar">السماح بالمشغّل</t>
+    <t id="ajudav.erro_browser">متصفح MTA معطّل (الإعدادات &gt; متصفح الويب).</t>
+    <t id="ajudav.erro_carregar">تعذّر تحميل الفيديو. تحقق من الاتصال واسمح بالمشغّل.</t>
+    <t id="ajudav.sem_video">لم يتم إعداد فيديو تعليمي بعد (HELP_VIDEO_URL في بداية ajuda_video_c.lua).</t>
+    <t id="ajudav.dica">انقر على فصل للانتقال إلى تلك اللحظة من الفيديو. الفأرة وعجلة التمرير تعملان داخل المشغّل.</t>
+    <t id="ajudav.cmd_titulo">مساعدة  ·  الأوامر والاختصارات</t>
+    <t id="ajudav.cmd_texto">
+        <l>--- القوائم والمفاتيح ---</l>
+        <l>Alt+F2 أو /stunts: فتح/إغلاق مدير ساحة الستانت.</l>
+        <l>F2: فتح/إغلاق خريطة الساحة (العجلة: تكبير، السحب: تحريك، البيت الأزرق: الذهاب إلى CV Zone).</l>
+        <l>F11: خريطة GTA الأصلية.</l>
+        <l>قائمة المدير: الأسهم للأعلى/للأسفل تحرّك التحديد؛ النقر المزدوج أو Enter للانتقال (الفريق)؛ النقر الأيمن: ملاحظات الستانت (الفريق).</l>
+        <l>Esc: يغلق هذه المساعدة أو نافذة الملاحظة.</l>
+        <l>--- أوامر اللاعب ---</l>
+        <l>/mvs [رقم أو اسم]: يميّز بالبرتقالي ستانتات مركبة معيّنة (/mvs any، /mvs off).</l>
+        <l>/mark [رقم أو اسم]: يتتبّع لاعبًا على الرادار والخريطة (/mark off).</l>
+        <l>/blips: يعيد إنشاء علامات الستانت.  /blipsize [1-25]: حجم العلامات.</l>
+        <l>/resetstunt [اسم]: يعيد ضبط تقدّمك في ستانت واحد.</l>
+        <l>/resetallstunts: يعيد ضبط كل ستانتاتك في الساحة النشطة.</l>
+        <l>/resetstunts: يعيد تحميل حالة العلامات من الخادم.</l>
+        <l>/stuntarena: يعرض الساحة النشطة.</l>
+        <l>--- أوامر الفريق / المشرف ---</l>
+        <l>/resetstunt [اسم] all: يعيد ضبط ستانت لكل اللاعبين (Admin).</l>
+        <l>/stuntarena [اسم]: يفرض اسم الساحة للخرائط بدون [STUNTAGE] (/stuntarena off: تلقائي).</l>
+        <l>/stuntdiag [اسم]: يعرض كل نسخ الستانت على الخادم وما في قاعدة البيانات.</l>
+        <l>/cvdiag: تشخيص CV Zone (لماذا /cv مسموح أو لا).</l>
+        <l>/atualizarstunt: يفحص GitHub ويحدّث المورد (Admin).</l>
+        <l>--- نصائح ---</l>
+        <l>أنشئ الستانتات في Map Editor، احفظ الخريطة باسم [STUNTAGE]Name ثم انقر مزامنة الخريطة في المدير.</l>
+        <l>الإعدادات والصعوبات: حدود القيمة ($)، وضع المورد، المظهر، الخط، صوت الواجهة وإعادة ضبط التقدّم.</l>
+    </t>
+    <t id="cfg.reset_btn">إعادة ضبط تقدّمي</t>
+    <t id="cfg.reset_confirmar">تأكيد إعادة الضبط؟</t>
+    <t id="cfg.reset_info">يحذف فقط ستانتاتك المكتملة في هذه الساحة (حالة الفريق واللاعبون الآخرون لا يتغيرون).</t>
+    <t id="cfg.reset_nada">لم تُكمل أي ستانت في هذه الساحة بعد.</t>
+    <t id="cfg.reset_ok">تمت إعادة ضبط تقدّمك في الساحة {arena}.</t>
+    <t id="cfg.msg_sem_perm">لا تملك صلاحية تغيير نطاقات الصعوبة.</t>
+    <t id="cfg.msg_teto_invalido">حد «{nome}» غير صالح: استخدم عددًا صحيحًا أكبر من صفر.</t>
+    <t id="cfg.msg_teto_crescente">يجب أن يكون حد «{nome}» أكبر من حد «{anterior}».</t>
+    <t id="cfg.srv_invalida">إعدادات صعوبة غير صالحة.</t>
+    <t id="cfg.srv_teto_invalido">حد «{nome}» غير صالح (عدد صحيح بين 1 و {max}).</t>
+    <t id="cfg.srv_aguarde">انتظر بضع ثوانٍ قبل الحفظ مرة أخرى.</t>
+    <t id="cfg.srv_salvas">تم حفظ نطاقات الصعوبة: #AAAAAA{resumo}</t>
+    <t id="modo.alterado">#FF9900[Stunts] #FFFFFFتم تغيير وضع المورد إلى {modo} #FFFFFFبواسطة {nome}.</t>
+    <t id="modo.nome_gamemode">#00FF00جيم مود كامل</t>
+    <t id="modo.nome_criador">#FFA500صانع (إضافة)</t>
+
+    <!-- ============ الخريطة (F2) ============ -->
+    <t id="mapa.barra">#FF9900الساحة: #FFFFFF{arena}     #FF9900ستانتات الساحة: #FFFFFF{feitos}/{total}</t>
+    <t id="mapa.btn_veiculos">المركبات</t>
+    <t id="mapa.btn_stunts">الستانتات</t>
+    <t id="mapa.btn_ranking">التصنيف</t>
+    <t id="mapa.toggle_marcados">المُعلَّمة فقط</t>
+    <t id="mapa.toggle_pulsante">تأثير النبض</t>
+    <t id="mapa.col_veiculo">المركبة</t>
+    <t id="mapa.col_stunts">الستانتات</t>
+    <t id="mapa.col_feitos">المنجزة</t>
+    <t id="mapa.nenhum_carregado">لا توجد ستانتات محمّلة.</t>
+    <t id="mapa.col_id">ID</t>
+    <t id="mapa.col_nome">الاسم</t>
+    <t id="mapa.col_dinheiro">المال</t>
+    <t id="mapa.nenhum_encontrado">لم يتم العثور على ستانت.</t>
+    <t id="mapa.tip_duplo_clique">(نقر مزدوج: انتقال)</t>
+    <t id="mapa.tip_challenge">تحدٍّ {n}ث</t>
+    <t id="mapa.tip_completo">(مكتمل)</t>
+    <t id="mapa.tip_cv_zone">CV Zone - انقر للذهاب إلى هنا</t>
+    <t id="mapa.rodape">F2 إغلاق  •  العجلة: تكبير  •  السحب: تحريك  •  البيت الأزرق: الذهاب إلى CV Zone</t>
+    <t id="rank.aba_stunters">أفضل اللاعبين</t>
+    <t id="rank.aba_recordistas">أصحاب الأرقام القياسية</t>
+    <t id="rank.col_jogador">اللاعب</t>
+    <t id="rank.col_completos">المكتملة</t>
+    <t id="rank.col_dinheiro">المال</t>
+    <t id="rank.col_records">الأرقام</t>
+    <t id="rank.carregando">جارٍ التحميل...</t>
+    <t id="rank.vazio_stunters">لم يُكمل أحد ستانتات في هذه الساحة بعد.</t>
+    <t id="rank.vazio_recordistas">لا توجد أرقام قياسية عالمية في هذه الساحة بعد.</t>
+
+    <!-- ============ CV ZONE ============ -->
+    <t id="zona.dentro">أنت داخل منطقة المركبات</t>
+    <t id="cv.negado">يمكنك استخدام /cv و /v فقط داخل CV Zone الخاصة بالساحة (المربع الأخضر).</t>
+    <t id="cv.em_movimento">توقف تمامًا قبل تغيير المركبة أو إنشائها!</t>
+    <t id="cv.jogador_invalido">لاعب غير صالح.</t>
+    <t id="cvdiag.conta">#00FFFF[CV diag] #FFFFFFالحساب: {conta} | مجموعة الفريق: {grupo}</t>
+    <t id="cvdiag.zonas">#00FFFF[CV diag] #FFFFFFالمناطق المحمّلة: {n} | أنت: {x}, {y}, {z} (dim {dim}, int {int}) | داخل المنطقة: {dentro}</t>
+    <t id="cvdiag.zona">#00FFFF[CV diag] #AAAAAA  المنطقة #{i}: المركز {x}, {y}, {z} | الضلع {lado} م | {info} | {estado}</t>
+    <t id="cvdiag.parado">#00FFFF[CV diag] #FFFFFFمتوقف/على الأرض: {estado}{extra}</t>
+    <t id="cvdiag.permitido">#00FFFF[CV diag] #FFFFFF/cv مسموح الآن: {estado}</t>
+    <t id="cvdiag.convidado">زائر</t>
+    <t id="cvdiag.nenhum">لا شيء</t>
+    <t id="cvdiag.sim">نعم</t>
+    <t id="cvdiag.nao">لا</t>
+    <t id="cvdiag.dentro">بالداخل</t>
+    <t id="cvdiag.so_dim0">(مطلوب فقط في dim 0)</t>
+    <t id="cvdiag.motivo_dim">البُعد {a} != {b}</t>
+    <t id="cvdiag.motivo_int">الداخلية {a} != {b}</t>
+    <t id="cvdiag.motivo_x">خارج على X ({a} &gt; {b})</t>
+    <t id="cvdiag.motivo_y">خارج على Y ({a} &gt; {b})</t>
+    <t id="cvdiag.motivo_altura">خارج في الارتفاع ({a} &gt; {b})</t>
+    <t id="cvdiag.motivo_movimento">في حركة ({v})</t>
+    <t id="cvdiag.motivo_ar">في الهواء</t>
+
+    <!-- ============ العلامات (نص ثلاثي الأبعاد) ============ -->
+    <t id="marker.challenge">تحدٍّ</t>
+    <t id="marker.world_record">الرقم العالمي: {tempo}</t>
+    <t id="marker.nenhum">لا يوجد</t>
+    <t id="marker.por">بواسطة:</t>
+    <t id="marker.3s">3 ثوانٍ</t>
+    <t id="marker.touch">لمس</t>
+
+    <!-- ============ الستانت / التحدي (الدردشة) ============ -->
+    <t id="stunt.concluido">#00FF00* #FFFFFFتم إكمال الستانت #00FF00{nome}#FFFFFF! #00FF00+${valor}</t>
+    <t id="stunt.veiculo_errado">#00FF00* #FFFFFFمركبة خاطئة! تحتاج إلى {veiculo}#FFFFFF!</t>
+    <t id="stunt.veiculo_terrestre">#FF0000مركبة برية/بحرية (بدون طائرات/مروحيات)</t>
+    <t id="chal.iniciou">#00FF00* #FFFFFFبدأ التحدي #00FF00{nome}#FFFFFF! لديك #00FF00{n} #FFFFFFثانية.</t>
+    <t id="chal.concluiu">#00FF00* #FFFFFFلقد #00FF00أكملت #FFFFFFالتحدي في #00FF00{tempo}#FFFFFF!</t>
+    <t id="chal.falhou">#00FF00* #FFFFFFالتحدي #FF0000فشل#FFFFFF: {motivo}!</t>
+    <t id="chal.motivo_veiculo">غادرت المركبة/غيّرتها</t>
+    <t id="chal.motivo_tempo">انتهى الوقت</t>
+    <t id="chal.motivo_teleporte">تم اكتشاف انتقال</t>
+    <t id="chal.hud_checkpoint">نقطة التفتيش {atual}/{total}</t>
+    <t id="rec.novo">#FF6600[تحدٍّ] #FFFFFFرقم عالمي جديد في #2B7FFF{nome}#FFFFFF: #00FF00{tempo} #FFFFFFبواسطة #FF6600{jogador}#FFFFFF!</t>
+    <t id="pag.recebido">+#00FF00${valor} #FFFFFFمقابل #2B7FFF{nome}#FFFFFF!</t>
+
+    <!-- ============ الانتقال (الخادم) ============ -->
+    <t id="tp.sem_perm">لا تملك صلاحية الانتقال عبر اللوحة.</t>
+    <t id="tp.veiculo_trocado">تم تغيير المركبة إلى {veiculo} (مطلوبة للستانت).</t>
+    <t id="tp.veiculo_criado">تم إنشاء المركبة {veiculo} للستانت.</t>
+    <t id="tp.exige_veiculo">تنبيه: هذا الستانت يتطلب {veiculo} ({id}).</t>
+    <t id="tp.qualquer_veiculo">هذا الستانت يقبل أي مركبة (عدا الطائرات/المروحيات). خذ واحدة للاختبار.</t>
+    <t id="tp.challenge">تم الانتقال إلى بداية التحدي '{nome}'. مرّ عبر العلامة الزرقاء للبدء.</t>
+    <t id="tp.ok">تم الانتقال إلى '{nome}'.</t>
+    <t id="tp.editor_janela">أغلق نافذة المحرر (Browse... / Properties) قبل الانتقال.</t>
+    <t id="tp.editor_saindo">جارٍ الخروج من وضع التحرير إلى وضع الاختبار قبل الانتقال...</t>
+    <t id="tp.editor_timeout">تعذّر الخروج من وضع التحرير. اضغط F5 وحاول الانتقال مجددًا.</t>
+
+    <!-- ============ حالة الفريق (الخادم) ============ -->
+    <t id="status.srv_sem_perm">لا تملك صلاحية تغيير حالة الفريق.</t>
+    <t id="status.srv_login">سجّل الدخول إلى حسابك (/login) لتغيير حالة الاختبار.</t>
+    <t id="status.srv_marcado">تم تعليم '{nome}' كـ {status}#FFFFFF.</t>
+
+    <!-- ============ مزامنة الخريطة (الخادم) ============ -->
+    <t id="sync.aguarde">انتظر بضع ثوانٍ قبل المزامنة مرة أخرى.</t>
+    <t id="sync.editor_carregando">أُلغيت المزامنة: Map Editor ما زال يحمّل الخريطة ({mapa}). انتظر حتى ينتهي وانقر مجددًا.</t>
+    <t id="sync.sem_stunts">أُلغيت المزامنة: لا توجد ستانتات محمّلة على الخريطة.</t>
+    <t id="sync.sem_nome">تنبيه: الخريطة المفتوحة في Map Editor بلا اسم بعد. احفظ الخريطة (مثل [STUNTAGE]MyArena) أو استخدم /stuntarena [اسم]؛ حتى ذلك الحين تبقى الستانتات في '{arena}'.</t>
+    <t id="sync.confirmacao_expirada">انتهت صلاحية تأكيد الحذف. انقر مزامنة الخريطة مجددًا.</t>
+    <t id="sync.falhou">فشلت المزامنة؛ لم يتم أي تغيير.</t>
+    <t id="sync.alerta_critico">#FF2020[تنبيه حرج] #FFFFFFهذه المزامنة ستقوم #FF2020بحذف {n} ستانت #FFFFFFمن الساحة {arena} (أكثر من 10% من {total})! انقر '#FF2020{botao}#FFFFFF' مجددًا خلال {tempo} ثانية إذا كنت متأكدًا تمامًا.</t>
+    <t id="sync.remocoes_mudaram">تغيّر عدد عمليات الحذف منذ آخر تأكيد (كان {n}).</t>
+    <t id="sync.resumo">[مزامنة {arena}] أُضيف: {adicionados} | حُدّث/أُعيدت تسميته: {atualizados} | حُذف: {removidos} #AAAAAA({total} ستانت على الخريطة)</t>
+    <t id="sync.duplicados">#FFA500[مزامنة] {n} ستانت باسم مكرر على الخريطة. احذف النسخ القديمة في المحرر:</t>
+    <t id="sync.duplicados_mais">#AAAAAA  ... و {n} أخرى (استخدم /stuntdiag الاسم)</t>
+    <t id="sync.duplicado_usado">#FFFFFF  {nome} #00FF00المستخدمة: {copia}</t>
+    <t id="sync.duplicado_ignorado">#FF6666      المتجاهلة: {copia}</t>
+
+    <!-- ============ الأوامر (الخادم) ============ -->
+    <t id="cmd.sem_arena">لا توجد ساحة ستانت محمّلة حاليًا.</t>
+    <t id="cmd.reset_uso">الاستخدام: /resetstunt [الاسم] [all]</t>
+    <t id="cmd.reset_so_admin">فقط المشرفون يمكنهم إعادة ضبط ستانت لكل اللاعبين.</t>
+    <t id="cmd.reset_nenhum_registro">لم يتم العثور على سجلات لـ '{nome}' في هذه الساحة.</t>
+    <t id="cmd.reset_todos_ok">تمت إعادة ضبط الستانت '{nome}' للجميع ({n} سجل).</t>
+    <t id="cmd.reset_nao_completou">لم تُكمل أي ستانت باسم '{nome}' في هذه الساحة.</t>
+    <t id="cmd.reset_ok">تمت إعادة ضبط الستانت '{nome}'.</t>
+    <t id="cmd.reset_all_ok">تمت إعادة ضبط كل ستانتاتك في الساحة {arena}.</t>
+    <t id="cmd.reset_um_ok">تمت إعادة ضبط تقدّمك في هذا الستانت.</t>
+    <t id="cmd.arena_ativa">الساحة النشطة: #A020F0{arena}{extra}</t>
+    <t id="cmd.arena_nenhuma">لا شيء</t>
+    <t id="cmd.arena_forcada">#AAAAAA(اسم مفروض: {nome})</t>
+    <t id="cmd.arena_editor">#AAAAAA(Map Editor عبر {fonte})</t>
+    <t id="cmd.arena_sem_perm">لا تملك صلاحية تغيير الساحة.</t>
+    <t id="cmd.arena_auto">تمت استعادة الاكتشاف التلقائي للساحة.</t>
+    <t id="cmd.arena_longo">اسم الساحة طويل جدًا.</t>
+    <t id="cmd.arena_definida">الخرائط بدون [STUNTAGE] تستخدم الآن الساحة '#A020F0{nome}#FFFFFF'.</t>
+    <t id="diag.uso">الاستخدام: /stuntdiag [اسم الستانت]</t>
+    <t id="diag.arena">#00FFFF[diag] #FFFFFFالساحة النشطة: {arena} | المحرر -&gt; {editor}{fonte}</t>
+    <t id="diag.copia">#00FFFF[diag] {tag}#FFFFFF {copia} | الساحة: {arena}</t>
+    <t id="diag.tag_usado">[مستخدمة]</t>
+    <t id="diag.tag_ignorado">[متجاهلة]</t>
+    <t id="diag.tag_fora">[خارج الساحة]</t>
+    <t id="diag.nenhum">#00FFFF[diag] #FFFFFFلا توجد علامة بهذا الاسم على الخادم.</t>
+    <t id="diag.banco">#00FFFF[diag] #FFFFFFقاعدة البيانات: {dados}</t>
+    <t id="diag.nao_cadastrado">غير مسجّل</t>
+
+    <!-- ============ /mvs ============ -->
+    <t id="mvs.removido">تمت إزالة فلتر المركبة.</t>
+    <t id="mvs.uso">لا يوجد فلتر نشط. الاستخدام: /mvs [رقم أو اسم المركبة] | /mvs any | /mvs off</t>
+    <t id="mvs.id_invalido">رقم مركبة غير صالح: {id} (استخدم 400 إلى 611).</t>
+    <t id="mvs.nome_invalido">اسم مركبة غير صالح.</t>
+    <t id="mvs.nenhum">لم يتم العثور على مركبة لـ '{busca}'.</t>
+    <t id="mvs.varios">تم العثور على عدة مركبات: {lista}. كن أكثر تحديدًا.</t>
+    <t id="mvs.marcados_qualquer">تم تمييز {n} ستانت لأي مركبة بالبرتقالي. استخدم /mvs off للمسح.</t>
+    <t id="mvs.marcados">تم تمييز {n} ستانت لـ {veiculo} (ID: {id}) بالبرتقالي{extra}. استخدم /mvs off للمسح.</t>
+    <t id="mvs.extra_qualquer">(+{n} تقبل أي مركبة)</t>
+
+    <!-- ============ /mark ============ -->
+    <t id="mark.removido">تمت إزالة العلامة عن {nome}.</t>
+    <t id="mark.uso">لا يوجد لاعب مُعلَّم. الاستخدام: /mark [رقم أو اسم] | /mark off</t>
+    <t id="mark.nenhum">لم يتم العثور على لاعب لـ '{busca}'.</t>
+    <t id="mark.varios">تم العثور على عدة لاعبين: {lista}. كن أكثر تحديدًا.</t>
+    <t id="mark.si_mesmo">لا يمكنك تعليم نفسك.</t>
+    <t id="mark.marcando">جارٍ تعليم اللاعب {nome} على الخريطة (سماوي). استخدم /mark off للإزالة.</t>
+    <t id="mark.saiu">اللاعب المُعلَّم ({nome}) غادر الخادم. تمت إزالة العلامة.</t>
+
+    <!-- ============ /blipsize ============ -->
+    <t id="blips.tamanho_invalido">#FF6969[BLIPS] #FF0000يجب تحديد حجم صالح! (1-25)</t>
+    <t id="blips.tamanho_ok">#FF6969[BLIPS] #FF8900تم ضبط حجم العلامات على #FFFFFF{n} #FF8900بنجاح!</t>
+
+    <!-- ============ التحديث التلقائي ============ -->
+    <t id="upd.selo_nova">إصدار جديد متاح</t>
+    <t id="upd.nova_disponivel">#FF9900[{nome}] #FFFFFFإصدار جديد متاح: #FFCC00v{nova} #AAAAAA(المثبّت: v{atual})</t>
+    <t id="upd.changelog">#AAAAAAالتغييرات: #FFFFFF{texto}</t>
+    <t id="upd.como_atualizar">#AAAAAAاستخدم #FFFFFF/{cmd} #AAAAAAللتحديث أو نزّل يدويًا من #8FD3FF{url}</t>
+    <t id="upd.sem_admin">#FF6969فقط Admin (ACL Admin) يمكنه التحديث.</t>
+    <t id="upd.ocupado">#FFAA00هناك فحص/تحديث قيد التنفيذ بالفعل.</t>
+    <t id="upd.atualizado">#00FF00لديك أحدث إصدار بالفعل (v{atual}).</t>
+    <t id="upd.falha_checar">#FFAA00تعذّر الوصول إلى GitHub الآن (لا إنترنت، أو GitHub متوقف، أو تنقص صلاحية function.fetchRemote).</t>
+    <t id="upd.manifesto_invalido">#FF6969ملف الإصدار غير صالح. لم يتم تغيير شيء.</t>
+    <t id="upd.baixando">#8FD3FFجارٍ تنزيل v{nova} ({n} ملف)...</t>
+    <t id="upd.erro_download">#FF6969فشل تنزيل {arquivo}. لم يتم تغيير شيء.</t>
+    <t id="upd.erro_backup">#FF6969تعذّر إنشاء النسخة الاحتياطية. لم يتم تغيير شيء.</t>
+    <t id="upd.erro_gravar">#FF6969فشلت كتابة {arquivo}. تمت استعادة النسخة الاحتياطية.</t>
+    <t id="upd.sucesso">#00FF00[{nome}] تم التحديث إلى v{nova}! النسخة الاحتياطية في {pasta}. جارٍ إعادة تشغيل المورد...</t>
+    <t id="upd.reinicie">#FFAA00أعد التشغيل يدويًا بـ /restart {recurso}.</t>
+</lang>

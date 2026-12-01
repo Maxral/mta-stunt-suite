@@ -10,7 +10,7 @@
        e name="..." (nome mostrado no rodapé ao passar o mouse, ex.: Español).
     3. Traduza só o TEXTO entre as tags. NÃO altere os id="...".
     4. Reinicie o resource (restart stunt_system). O botão do idioma aparece sozinho
-       no canto superior esquerdo do Gerenciador (Alt+F2): PT | EN | ES ...
+       na lista "EN ▾" do canto superior esquerdo do Gerenciador (Alt+F2).
   REGRAS:
     - Chave que faltar no seu arquivo usa o texto do en.xml automaticamente
       (o console do servidor mostra quantas chaves faltam em cada idioma).
@@ -30,6 +30,9 @@
     <!-- ============ GERAL ============ -->
     <!-- Rodapé do Alt+F2 ao passar o mouse num botão de idioma -->
     <t id="ui.idioma_hover">Idioma: {nome}  •  clique para usar</t>
+    <t id="ui.fechar_janela">Fechar janela</t>
+    <t id="ui.fechar_menu">Fechar menu (Alt+F2 ou /stunts)</t>
+    <t id="ui.fechar_nota">Fechar janela (Esc)</t>
     <!-- Chat ao carregar o resource -->
     <t id="geral.iniciado">#00FF00* #FFFFFFScript iniciado</t>
     <t id="geral.boas_vindas">#FF9900[Stunt System] #AAAAAAIniciado! Pressione #FFFFFFAlt+F2 #AAAAAA(ou #FFFFFF/stunts#AAAAAA) para abrir o Gerenciador da Arena e #FFFFFFF2 #AAAAAApara abrir o Mapa.</t>
@@ -168,16 +171,97 @@
     <t id="cfg.modo_info_criador">Plugin: só ferramentas de criação. Sem dinheiro, ranking, spawn forçado ou bloqueio do /cv.</t>
     <t id="cfg.modo_so_admin">Somente Admin pode alterar o modo do resource.</t>
     <!-- Tema visual -->
-    <t id="cfg.tema_classico">TEMA: CLÁSSICO</t>
-    <t id="cfg.tema_moderno">TEMA: MODERNO</t>
-    <t id="cfg.tema_minimalista">TEMA: MINIMALISTA</t>
-    <t id="cfg.tema_hibrido">TEMA: HÍBRIDO</t>
-    <t id="cfg.tema_info">Clique para alternar o visual das janelas (também vale para o stunt_tools).</t>
-    <t id="cfg.fonte_padrao">FONTE: PADRÃO</t>
-    <t id="cfg.fonte_segoe">FONTE: SEGOE UI</t>
-    <t id="cfg.fonte_bahnschrift">FONTE: BAHNSCHRIFT</t>
-    <t id="cfg.fonte_calibri">FONTE: CALIBRI</t>
-    <t id="cfg.fonte_info">Clique para trocar a fonte do texto das janelas (também vale para o stunt_tools).</t>
+    <!-- Aparência ({tema} = nome do tema, apar.tema_*) e fonte ({nome} = nome da fonte) -->
+    <t id="cfg.aparencia">APARÊNCIA: {tema}</t>
+    <t id="cfg.tema_info">Abre a APARÊNCIA: tema, fonte do menu e fundo do menu com prévia ao vivo (também vale para o stunt_tools).</t>
+    <t id="cfg.fonte">FONTE: {nome}</t>
+    <t id="cfg.fonte_info">Clique para alternar a fonte do menu (também vale para o stunt_tools).</t>
+    <t id="cfg.som_on">SOM UI: ON</t>
+    <t id="cfg.som_off">SOM UI: OFF</t>
+    <t id="cfg.som_info">Clique para ligar/desligar os efeitos sonoros dos menus (vale também para stunt_tools e mmth).</t>
+
+    <!-- ============ ÍCONES DO CABEÇALHO ============ -->
+    <t id="ui.cab_ajuda">Ajuda: vídeo tutorial</t>
+    <t id="ui.cab_som_on">Sons da interface: ON  •  clique para silenciar</t>
+    <t id="ui.cab_som_off">Sons da interface: OFF  •  clique para ativar</t>
+    <t id="ui.cab_config">Configurações</t>
+
+    <!-- ============ JANELA APARÊNCIA (aparencia_c.lua) ============ -->
+    <t id="apar.titulo">APARÊNCIA</t>
+    <t id="apar.tema">TEMA</t>
+    <t id="apar.fonte">FONTE DO MENU</t>
+    <t id="apar.fundo">FUNDO DO MENU</t>
+    <t id="apar.escurecer">Escurecer</t>
+    <t id="apar.tema_carbon">Carbon Orange</t>
+    <t id="apar.tema_hibrido">Classic Dark</t>
+    <t id="apar.tema_moderno">Moderno</t>
+    <t id="apar.tema_minimalista">Minimalista</t>
+    <t id="apar.tema_classico">Clássico</t>
+    <t id="apar.fonte_unicode">Unicode (sistema)</t>
+    <t id="apar.amostra">Ação rápida: o jogador saltou à frente  ·  0123456789</t>
+    <t id="apar.fonte_fallback">{idioma} precisa de outro alfabeto: o menu usa {fonte} automaticamente.</t>
+    <t id="apar.fundo_solido">Sólido</t>
+    <t id="apar.fundo_gradiente">Gradiente</t>
+    <t id="apar.fundo_carbono">Carbon</t>
+    <t id="apar.fundo_grade">Grade</t>
+    <t id="apar.fundo_custom">Personalizado</t>
+    <t id="apar.carregar">CARREGAR</t>
+    <t id="apar.concluir">CONCLUÍDO</t>
+    <t id="apar.custom_ok">Imagem personalizada carregada. Cole outra URL PNG/JPG e clique CARREGAR para trocar.</t>
+    <t id="apar.custom_falta">Nenhuma imagem ainda: cole uma URL PNG/JPG e clique CARREGAR (ou o servidor coloca custom_bg.png na pasta do resource).</t>
+    <t id="apar.bg_baixando">Baixando imagem...</t>
+    <t id="apar.bg_ok">Imagem de fundo carregada!</t>
+    <t id="apar.bg_erro_url">URL inválida: precisa começar com http:// ou https://</t>
+    <t id="apar.bg_erro_rede">Não foi possível baixar a imagem (confira o link e a conexão).</t>
+    <t id="apar.bg_erro_formato">O arquivo não é uma imagem PNG ou JPG.</t>
+    <t id="apar.bg_erro_disco">Não foi possível salvar a imagem no seu PC.</t>
+    <t id="apar.bg_erro_bloqueado">Download bloqueado: o site não foi autorizado.</t>
+    <t id="apar.dica">As mudanças valem na hora em todos os menus e ficam salvas só neste PC.</t>
+
+    <!-- ============ AJUDA · VÍDEO TUTORIAL (ajuda_video_c.lua) ============ -->
+    <t id="ajudav.titulo">AJUDA  ·  VÍDEO TUTORIAL</t>
+    <t id="ajudav.capitulos">CAPÍTULOS</t>
+    <t id="ajudav.cap_arena">Arena &amp; Gerenciador de Stunts</t>
+    <t id="ajudav.cap_criar">Criando &amp; Editando Stunts</t>
+    <t id="ajudav.cap_sync">Sync &amp; Teleportes</t>
+    <t id="ajudav.copiar_link">COPIAR LINK DO VÍDEO</t>
+    <t id="ajudav.comandos">COMANDOS</t>
+    <t id="ajudav.voltar">VOLTAR AO VÍDEO</t>
+    <t id="ajudav.links">LINKS</t>
+    <t id="ajudav.link_copiado">#ff9900[Ajuda] #ffffffLink do {nome} copiado para a área de transferência.</t>
+    <t id="ajudav.carregando">Carregando vídeo...</t>
+    <t id="ajudav.bloqueado">O player de vídeo precisa que o YouTube seja liberado no MTA. Clique abaixo para autorizar.</t>
+    <t id="ajudav.autorizar">AUTORIZAR PLAYER</t>
+    <t id="ajudav.erro_browser">O navegador do MTA está desativado (Configurações &gt; Navegador Web).</t>
+    <t id="ajudav.erro_carregar">Não foi possível carregar o vídeo. Confira a conexão e autorize o player.</t>
+    <t id="ajudav.sem_video">Nenhum vídeo tutorial configurado ainda (HELP_VIDEO_URL no topo do ajuda_video_c.lua).</t>
+    <t id="ajudav.dica">Clique num capítulo para pular para aquele momento do vídeo. Mouse e roda do mouse funcionam dentro do player.</t>
+    <t id="ajudav.cmd_titulo">AJUDA  ·  COMANDOS &amp; ATALHOS</t>
+    <t id="ajudav.cmd_texto">
+        <l>--- MENUS &amp; TECLAS ---</l>
+        <l>Alt+F2 ou /stunts: abre/fecha o Gerenciador da Arena de Stunts.</l>
+        <l>F2: abre/fecha o mapa da arena (roda: zoom, arrastar: mover, casinha azul: ir para a CV Zone).</l>
+        <l>F11: mapa nativo do GTA.</l>
+        <l>Lista do Gerenciador: setas cima/baixo movem a seleção; duplo clique ou Enter teleporta (equipe); clique direito: observações do stunt (equipe).</l>
+        <l>Esc: fecha esta ajuda ou a janela de observação.</l>
+        <l>--- COMANDOS DO JOGADOR ---</l>
+        <l>/mvs [id ou nome]: destaca em laranja os stunts de um veículo (/mvs any, /mvs off).</l>
+        <l>/mark [id ou nome]: rastreia um jogador no radar e no mapa (/mark off).</l>
+        <l>/blips: recria os blips dos stunts.  /blipsize [1-25]: tamanho dos blips.</l>
+        <l>/resetstunt [nome]: reseta o seu progresso num stunt.</l>
+        <l>/resetallstunts: reseta todos os seus stunts da arena ativa.</l>
+        <l>/resetstunts: recarrega o estado dos markers vindo do servidor.</l>
+        <l>/stuntarena: mostra a arena ativa.</l>
+        <l>--- COMANDOS DA EQUIPE / ADMIN ---</l>
+        <l>/resetstunt [nome] all: reseta um stunt para todos os jogadores (Admin).</l>
+        <l>/stuntarena [nome]: força o nome da arena em mapas sem [STUNTAGE] (/stuntarena off: automático).</l>
+        <l>/stuntdiag [nome]: mostra todas as cópias de um stunt no servidor e o que o banco tem.</l>
+        <l>/cvdiag: diagnóstico da CV Zone (por que o /cv está liberado ou não).</l>
+        <l>/atualizarstunt: verifica o GitHub e atualiza o resource (Admin).</l>
+        <l>--- DICAS ---</l>
+        <l>Crie os stunts no Map Editor, salve o mapa como [STUNTAGE]Nome e clique em SINCRONIZAR MAPA no Gerenciador.</l>
+        <l>Configurações &amp; Dificuldades: tetos de valor ($), modo do resource, APARÊNCIA, fonte, som da UI e reset do progresso.</l>
+    </t>
     <t id="cfg.reset_btn">RESETAR MEU PROGRESSO</t>
     <t id="cfg.reset_confirmar">CONFIRMAR RESET?</t>
     <t id="cfg.reset_info">Apaga apenas os seus stunts completos nesta arena (o status da equipe e os outros jogadores não mudam).</t>

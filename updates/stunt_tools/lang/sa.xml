@@ -1,0 +1,817 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  stunt_tools - اللغة: العربية
+  ترجمة lang/en.xml (المرجع). أي مفتاح ناقص هنا يُعرض بالإنجليزية.
+  لا تغيّر أي id="...". احتفظ بالرموز {nome} و{id} و{n}... وبالألوان #RRGGBB.
+  الخطوط التي لا تدعم العربية تُستبدل تلقائيًا بخط Tajawal.
+-->
+<lang code="SA" name="العربية (Saudi Arabic)">
+
+    <!-- ============ عام (ui_c.lua) ============ -->
+    <t id="ui.pressione">اضغط...</t>
+    <t id="ui.idioma_hover">اللغة: {nome}  •  انقر للاختيار</t>
+
+    <t id="geral.boas_vindas">#FF9900[Stunt Tools] #AAAAAAتم التشغيل! اضغط #FFFFFFF7 #AAAAAAلفتح القائمة، و#FFFFFF{galeria} #AAAAAAلمعرض الإعادات، و#FFFFFF{freecam} #AAAAAAللكاميرا الحرة.</t>
+
+    <!-- ============ القائمة الرئيسية (F7) ============ -->
+    <t id="menu.titulo">STUNT TOOLS  ·  WARP &amp; TAS</t>
+    <t id="menu.col_id">ID</t>
+    <t id="menu.col_jogador">اللاعب</t>
+    <t id="menu.col_veiculo">المركبة</t>
+    <t id="status.coluna">الحالة</t>
+    <t id="status.offline">غير متصل</t>
+    <t id="status.afk">AFK</t>
+    <t id="status.afk_minimizado">AFK (مصغّر)</t>
+    <t id="status.afk_inativo">AFK (خامل)</t>
+    <t id="status.assistindo">يشاهد</t>
+    <t id="status.editando">يحرّر</t>
+    <t id="status.testando">يختبر</t>
+    <t id="status.jogando">يلعب</t>
+    <t id="menu.teleportar">انتقال</t>
+    <t id="menu.copiar_save">نسخ الحفظ</t>
+    <t id="menu.assistir">مشاهدة (WATCH)</t>
+    <t id="menu.ajuda">مساعدة</t>
+    <t id="menu.warp_aberto">نقطتي: مفتوحة</t>
+    <t id="menu.warp_fechado">نقطتي: مقفلة</t>
+    <t id="menu.binds">الإعدادات</t>
+    <t id="menu.cv_ativo">أمر /CV: تشغيل</t>
+    <t id="menu.cv_desativado">أمر /CV: إيقاف</t>
+    <t id="menu.replays">الإعادات</t>
+    <t id="menu.min_warp">نقطتي</t>
+    <t id="menu.min_aberto">مفتوحة</t>
+    <t id="menu.min_fechado">مقفلة</t>
+    <t id="menu.min_cv">أمر /CV</t>
+    <t id="menu.min_ativo">تشغيل</t>
+    <t id="menu.min_desativado">إيقاف</t>
+    <t id="menu.min_tip_teleportar">الانتقال إلى اللاعب المحدد</t>
+    <t id="menu.min_tip_replays">فتح معرض الإعادات</t>
+    <t id="menu.min_tip_copiar">نسخ حفظ اللاعب</t>
+    <t id="menu.min_tip_watch">مشاهدة اللاعب (Watch)</t>
+    <t id="menu.min_tip_config">الإعدادات والمفاتيح</t>
+    <t id="menu.min_tip_ajuda">مساعدة</t>
+    <t id="menu.min_tip_warp">فتح / قفل نقطتك</t>
+    <t id="menu.min_tip_cv">تفعيل / تعطيل أمر /cv الخاص بالقائمة</t>
+    <t id="menu.bloqueado">(مقفلة)</t>
+    <t id="menu.offline">[غير متصل]</t>
+    <t id="menu.dica_padrao">اختر لاعبًا من القائمة  •  F7 أو X للإغلاق</t>
+    <t id="menu.desc_teleportar">ينقلك أنت ومركبتك إلى اللاعب المحدد.</t>
+    <t id="menu.desc_copiar_save">ينسخ نقطة الحفظ الحالية للاعب المحدد إلى /lw الخاص بك.</t>
+    <t id="menu.desc_assistir">يشاهد اللاعب المحدد. Backspace أو /watch للخروج.</t>
+    <t id="menu.desc_ajuda">يفتح نافذة المساعدة: فيديو تعليمي وقائمة الأوامر والاختصارات والنصائح.</t>
+    <t id="menu.desc_warp">يحدد ما إذا كان بإمكان اللاعبين الآخرين الانتقال إليك أو نسخ حفظك.</t>
+    <t id="menu.desc_binds">يفتح لوحة تخصيص مفاتيح الاختصار و Auto-Tap.</t>
+    <t id="menu.desc_cv">يسمح أو يمنع تبديل المركبة السريع بالأمر /cv.</t>
+    <t id="menu.desc_replays">يفتح معرض الإعادات لمشاهدة الجولات أو التسابق ضد Ghost.</t>
+    <t id="menu.msg_binds_salvas">#00ff00[HUB] #ffffffتم حفظ المفاتيح بنجاح!</t>
+    <t id="menu.msg_selecione_jogador">#ff9900[Watch] #ffffffاختر لاعبًا من القائمة أولًا.</t>
+    <t id="menu.msg_cv_ativo">#00ff00[HUB] #ffffffتم تفعيل أمر /cv الخاص بالقائمة.</t>
+    <t id="menu.msg_cv_desativado">#ff0000[HUB] #ffffffتم تعطيل أمر /cv الخاص بالقائمة (أمر /cv الخاص بنمط اللعب يعمل وحده).</t>
+
+    <!-- ============ الإعدادات ============ -->
+    <t id="binds.titulo">الإعدادات</t>
+    <t id="binds.aparencia">المظهر: {tema}</t>
+    <t id="binds.fonte">الخط: {nome}</t>
+
+    <!-- ============ أيقونات الترويسة (ui_c.lua) ============ -->
+    <t id="ui.cab_ajuda">مساعدة: فيديو تعليمي</t>
+    <t id="ui.cab_som_on">أصوات الواجهة: تشغيل  •  انقر للكتم</t>
+    <t id="ui.cab_som_off">أصوات الواجهة: إيقاف  •  انقر للتفعيل</t>
+    <t id="ui.cab_config">الإعدادات</t>
+    <t id="ui.fechar">إغلاق</t>
+    <t id="ui.fechar_menu">إغلاق القائمة (F7)</t>
+
+    <!-- ============ المظهر (aparencia_c.lua) ============ -->
+    <t id="apar.titulo">المظهر</t>
+    <t id="apar.tema">السمة</t>
+    <t id="apar.fonte">خط القائمة</t>
+    <t id="apar.fundo">خلفية القائمة</t>
+    <t id="apar.escurecer">التعتيم</t>
+    <t id="apar.tema_carbon">Carbon Orange</t>
+    <t id="apar.tema_hibrido">Classic Dark</t>
+    <t id="apar.tema_moderno">عصري</t>
+    <t id="apar.tema_minimalista">بسيط</t>
+    <t id="apar.tema_classico">كلاسيكي</t>
+    <t id="apar.fonte_unicode">Unicode (النظام)</t>
+    <t id="apar.amostra">نص تجريبي: قفز السائق فوق المنحدر بسرعة  ·  0123456789</t>
+    <t id="apar.fonte_fallback">لغة {idioma} تحتاج إلى أبجدية أخرى: تستخدم القائمة خط {fonte} تلقائيًا.</t>
+    <t id="apar.fundo_solido">لون ثابت</t>
+    <t id="apar.fundo_gradiente">تدرّج</t>
+    <t id="apar.fundo_carbono">كربون</t>
+    <t id="apar.fundo_grade">شبكة</t>
+    <t id="apar.fundo_custom">مخصّص</t>
+    <t id="apar.carregar">تحميل</t>
+    <t id="apar.concluir">تم</t>
+    <t id="apar.custom_ok">تم تحميل الصورة المخصصة. الصق رابط PNG/JPG آخر وانقر تحميل لاستبدالها.</t>
+    <t id="apar.custom_falta">لا توجد صورة بعد: الصق رابط PNG/JPG وانقر تحميل (أو يضع الخادم custom_bg.png في مجلد المورد).</t>
+    <t id="apar.bg_baixando">جارٍ تنزيل الصورة...</t>
+    <t id="apar.bg_ok">تم تحميل صورة الخلفية!</t>
+    <t id="apar.bg_erro_url">رابط غير صالح: يجب أن يبدأ بـ http:// أو https://</t>
+    <t id="apar.bg_erro_rede">تعذّر تنزيل الصورة (تحقق من الرابط والاتصال).</t>
+    <t id="apar.bg_erro_formato">الملف ليس صورة PNG أو JPG.</t>
+    <t id="apar.bg_erro_disco">تعذّر حفظ الصورة على جهازك.</t>
+    <t id="apar.bg_erro_bloqueado">تم حظر التنزيل: لم يتم السماح بالموقع.</t>
+    <t id="apar.dica">تُطبَّق التغييرات فورًا على كل القوائم وتُحفظ على هذا الجهاز فقط.</t>
+
+    <!-- ============ المساعدة بالفيديو (ajuda_video_c.lua) ============ -->
+    <t id="ajudav.titulo">مساعدة  ·  فيديو تعليمي</t>
+    <t id="ajudav.capitulos">الفصول</t>
+    <t id="ajudav.cap_warps">الإعدادات والاختصارات والحفظ والانتقال</t>
+    <t id="ajudav.cap_ghost">الاختبار مع Ghost</t>
+    <t id="ajudav.cap_tas">إعادات TAS</t>
+    <t id="ajudav.cap_mp">أدوات اللعب الجماعي</t>
+    <t id="ajudav.copiar_link">نسخ رابط الفيديو</t>
+    <t id="ajudav.comandos">الأوامر</t>
+    <t id="ajudav.voltar">العودة إلى الفيديو</t>
+    <t id="ajudav.links">روابط</t>
+    <t id="ajudav.link_copiado">#ff9900[مساعدة] #ffffffتم نسخ رابط {nome} إلى الحافظة.</t>
+    <t id="ajudav.carregando">جارٍ تحميل الفيديو...</t>
+    <t id="ajudav.bloqueado">مشغّل الفيديو يحتاج إلى السماح بـ YouTube في MTA. انقر بالأسفل للسماح.</t>
+    <t id="ajudav.autorizar">السماح بالمشغّل</t>
+    <t id="ajudav.erro_browser">متصفح MTA معطّل (الإعدادات &gt; متصفح الويب).</t>
+    <t id="ajudav.erro_carregar">تعذّر تحميل الفيديو. تحقق من الاتصال واسمح بالمشغّل.</t>
+    <t id="ajudav.sem_video">لم يتم إعداد فيديو تعليمي بعد (HELP_VIDEO_URL في بداية ajuda_video_c.lua).</t>
+    <t id="ajudav.dica">انقر على فصل للانتقال إلى تلك اللحظة من الفيديو. الفأرة وعجلة التمرير تعملان داخل المشغّل.</t>
+
+    <t id="binds.save">حفظ (/sw)</t>
+    <t id="binds.warp">تحميل (/lw)</t>
+    <t id="binds.del">حذف (/dw)</t>
+    <t id="binds.priv">خاص (/privado)</t>
+    <t id="binds.autotap">Auto-Tap للدراجة</t>
+    <t id="binds.objinv">الأجسام المخفية</t>
+    <t id="binds.hideply">إخفاء اللاعبين</t>
+    <t id="binds.transply">لاعبون شفافون</t>
+    <t id="binds.replay">تسجيل إعادة</t>
+    <t id="binds.stopghost">إيقاف Ghost</t>
+    <t id="binds.galeria">فتح معرض الإعادات</t>
+    <t id="binds.freecam">كاميرا حرة + انتقال</t>
+    <t id="binds.reparar">إصلاح / قلب المركبة</t>
+    <t id="binds.nitro">تركيب / تعبئة النيترو</t>
+    <t id="binds.motor">تشغيل / إيقاف المحرك</t>
+    <t id="ferr.freecam_on">الكاميرا الحرة مفعّلة: WASD للحركة، SHIFT للتسريع، ALT للإبطاء. اضغط المفتاح مجددًا للانتقال إلى هنا.</t>
+    <t id="ferr.freecam_off">تم الانتقال إلى موضع الكاميرا.</t>
+    <t id="ferr.freecam_bloq">الكاميرا الحرة غير متاحة الآن (إعادة، /watch أو كاميرا المحرر).</t>
+    <t id="ferr.freecam_passageiro">الكاميرا الحرة غير متاحة كراكب.</t>
+    <t id="ferr.sem_veiculo">يجب أن تقود مركبة.</t>
+    <t id="ferr.reparado">تم إصلاح المركبة وتعديلها.</t>
+    <t id="ferr.nitro_ok">تم تركيب النيترو وتعبئته.</t>
+    <t id="ferr.nitro_nao">هذه المركبة لا تدعم النيترو.</t>
+    <t id="ferr.motor_on">المحرك يعمل.</t>
+    <t id="ferr.motor_off">المحرك متوقف.</t>
+    <t id="binds.escutando">... اضغط مفتاحًا ...</t>
+    <t id="binds.nenhuma">لا شيء</t>
+    <t id="binds.autotap_segurar">وضع AUTO-TAP: ضغط مستمر</t>
+    <t id="binds.autotap_alternar">وضع AUTO-TAP: تبديل</t>
+    <t id="binds.hud_on">عدّاد السرعة: تشغيل</t>
+    <t id="binds.hud_off">عدّاد السرعة: إيقاف</t>
+    <t id="binds.camlw_on">إعادة ضبط الكاميرا عند /LW: تشغيل</t>
+    <t id="binds.camlw_off">إعادة ضبط الكاميرا عند /LW: إيقاف</t>
+    <t id="binds.min_camlw">إعادة ضبط الكاميرا عند /LW</t>
+    <t id="binds.min_tip_camlw">تشغيل: عندما يُطلق /lw المركبة تعود الكاميرا خلفها</t>
+    <t id="binds.rastro_on">أثر Ghost ثلاثي الأبعاد: تشغيل</t>
+    <t id="binds.rastro_off">أثر Ghost ثلاثي الأبعاد: إيقاف</t>
+    <t id="binds.min_rastro">أثر Ghost ثلاثي الأبعاد</t>
+    <t id="binds.min_tip_rastro">تشغيل: يرسم Ghost خطًا ثلاثي الأبعاد بالمسار الدقيق الذي قطعه</t>
+    <t id="binds.som_on">صوت الواجهة: تشغيل</t>
+    <t id="binds.som_off">صوت الواجهة: إيقاف</t>
+    <t id="binds.min_somui">صوت الواجهة</t>
+    <t id="binds.min_tip_somui">تشغيل: مؤثرات صوت القائمة (فتح، إغلاق، تمرير، نقر، نجاح، تنبيه)</t>
+    <t id="binds.restaurar">استعادة الافتراضي</t>
+    <t id="binds.aplicar">تطبيق وحفظ المفاتيح</t>
+    <t id="binds.min_autotap">وضع AUTO-TAP</t>
+    <t id="binds.min_segurar">ضغط مستمر</t>
+    <t id="binds.min_alternar">تبديل</t>
+    <t id="binds.min_hud">عدّاد السرعة</t>
+    <t id="binds.min_ligado">تشغيل</t>
+    <t id="binds.min_desligado">إيقاف</t>
+    <t id="binds.min_tip_autotap">اضغط المفتاح باستمرار أو بدّل حالته</t>
+    <t id="binds.min_tip_hud">إظهار / إخفاء عدّاد السرعة</t>
+
+    <!-- ============ عدّاد السرعة (الدردشة) ============ -->
+    <t id="hud.msg_ativado">#00ff00[HUD] #ffffffتم تفعيل عدّاد السرعة.</t>
+    <t id="hud.msg_desativado">#ff0000[HUD] #ffffffتم تعطيل عدّاد السرعة.</t>
+    <t id="hud.msg_generico">#ff9900[HUD] #ffffffيعمل عدّاد/HUD عام: #ffff00{lista}#ffffff. تلقّى إشارة hideHud؛ إذا ظل متداخلًا، اطلب من مشرف إيقافه.</t>
+
+    <!-- ============ وضع المشاهدة (/watch) ============ -->
+    <t id="watch.assistindo">تشاهد:</t>
+    <t id="watch.espectadores">المشاهدون ({n}):</t>
+    <t id="watch.dica">[BACKSPACE] أو /watch للخروج  •  /copiarsave لنسخ حفظه</t>
+
+    <!-- ============ المساعدة ============ -->
+    <t id="ajuda.titulo">مساعدة  ·  الأوامر</t>
+    <t id="ajuda.entendi">فهمت</t>
+    <t id="ajuda.texto">
+        <l>--- الحفظ والنقاط ---</l>
+        <l>حفظ: /save أو /sw</l>
+        <l>تحميل: /warp أو /lw</l>
+        <l>حذف: /delwarp أو /dw</l>
+        <l/>
+        <l>--- خانات التدريب الثابتة (يتطلب تسجيل الدخول) ---</l>
+        <l>/sw 1 إلى /sw 5 -&gt; يحفظ الموضع والدوران والسرعة والمركبة في تلك الخانة.</l>
+        <l>/lw 1 إلى /lw 5 -&gt; يعيدك إلى الخانة. تُحفظ في حسابك حتى لو أُعيد تشغيل الخادم. /sw و /lw بدون رقم يعملان كالمعتاد.</l>
+        <l/>
+        <l>خاص: /privado</l>
+        <l/>
+        <l>المركبات: /cv و /del و /gm</l>
+        <l/>
+        <l>في وضع اللعب (البُعد 0) لا يحفظ /sw إلا والمركبة متوقفة (حتى 5 كم/س) وملامسة للأرض. يمكن للطاقم (Admin / SuperModerator / Moderator) الحفظ بحرية.</l>
+        <l/>
+        <l>--- وضع المشاهدة (/watch) ---</l>
+        <l>/watch [المعرّف أو جزء من الاسم] -&gt; يشاهد اللاعب (الكاميرا تتبعه). أو عبر زر مشاهدة (WATCH) في F7 مع تحديد اللاعب في القائمة.</l>
+        <l>Backspace أو /watch (بدون شيء) -&gt; يخرج ويعيدك بالضبط إلى مكانك وفي نفس المركبة. أثناء المشاهدة تكون مركونًا (مجمّدًا، مخفيًا وبلا تصادم).</l>
+        <l>/copiarsave -&gt; أثناء المشاهدة ينسخ حفظ اللاعب الذي تشاهده (أو /copiarsave [المعرّف أو الاسم] في أي وقت).</l>
+        <l>يحترم إعداد «نقطتي: مقفلة» للاعب. في وضع اللعب يجب أن تكون متوقفًا (حتى 3 كم/س) وعلى الأرض لبدء المشاهدة (الطاقم بلا قيود).</l>
+        <l/>
+        <l>--- عدّاد السرعة (/stanthud) ---</l>
+        <l>عدّاد سرعة اختياري في الزاوية السفلية اليمنى: كم/س، MPH، الغيار/الدوران وشحنة النيترو. يبدأ مطفأً؛ فعّله بـ /stanthud أو من الإعدادات &gt; عدّاد السرعة (يُحفظ اختيارك). عند تفعيله يخفي عناصر HUD الأصلية في GTA حتى لا تتداخل.</l>
+        <l/>
+        <l>--- الطقس / الوقت (في لعبتك فقط) ---</l>
+        <l>/timeset [الساعة]  -&gt; يضبط الساعة (0-23). مع الدقائق: /timeset 17:30</l>
+        <l>/w [المعرّف]  -&gt; يغيّر الطقس (0-255). مثال: /w 1</l>
+        <l/>
+        <l>الساعة مجمّدة (الافتراضي 12:00): السماء والظلال لا تتغير بين المحاولات، مثالي لتسجيل المقاطع. الوقت/الطقس المختار لا يؤثر على اللاعبين الآخرين.</l>
+        <l/>
+        <l>--- مؤثرات التدريب / التسجيل (في لعبتك فقط) ---</l>
+        <l>[I] الأجسام المخفية -&gt; تبديل: يُظهر المنحدرات والجدران والمنصات المخفية في الخريطة بشكل شبه شفاف. عند الإيقاف تعود مخفية. إن لم يظهر شيء، استخدم /objdebug قرب الجسم لمعرفة كيف تخفيه الخريطة.</l>
+        <l/>
+        <l>[O] إخفاء اللاعبين -&gt; يختفي اللاعبون الآخرون ومركباتهم من شاشتك (بلا صوت محرك أو دخان أو أضواء أو نيترو أو ظل أو اسم)، مثالي لتسجيل مقاطع نظيفة.</l>
+        <l/>
+        <l>[K] لاعبون شفافون -&gt; يصبح اللاعبون والمركبات الأخرى أشباحًا شبه شفافة (دون رؤية داخل السيارة عبر الهيكل)، مثالي للتدريب الجماعي دون حجب المسار.</l>
+        <l/>
+        <l>O و K يحل أحدهما محل الآخر: تفعيل أحدهما يطفئ الآخر. الضغط على نفس المفتاح مجددًا يعيد كل شيء لطبيعته. لا تتأثر أنت ومركبتك أبدًا. تُغيَّر المفاتيح من الإعدادات ولا تعمل مع الدردشة أو المؤشر مفتوحين.</l>
+        <l/>
+        <l>--- الإعادة المجزّأة ---</l>
+        <l>[F10] تسجيل إعادة -&gt; أثناء قيادة مركبة يبدأ تسجيل مدخلاتك. كل حفظ (/sw) يصبح نقطة تفتيش؛ وكل تحميل (/lw) يمحو المحاولة الفاشلة ويرجع التسجيل إلى الحفظ بلا انقطاع: في النهاية تبقى الجولة النظيفة فقط.</l>
+        <l>اضغط F10 مجددًا للإنهاء: أعطها اسمًا واختر حفظ محلي (.CSV) أو حفظ ونشر في المعرض (يراه كل الطاقم) أو تجاهل.</l>
+        <l/>
+        <l>--- المعرض والمشغّل (/replays أو زر الإعادات أو مفتاح F4) ---</l>
+        <l>[F4] فتح معرض الإعادات -&gt; يفتح/يغلق المعرض مباشرة دون المرور بـ F7 (ويغلق قائمة F7 إن كانت مفتوحة). يُغيَّر المفتاح من الإعدادات &gt; فتح معرض الإعادات ولا يعمل مع الدردشة أو وحدة التحكم أو حقل نص نشط.</l>
+        <l>صفِّ حسب إعاداتي (محلية) أو المعرض العام، وابحث بالاسم/المنشئ/المركبة واستخدم مشاهدة (أو نقرًا مزدوجًا) أو نشر أو حذف.</l>
+        <l>في المشغّل: المسافة = تشغيل/إيقاف مؤقت، الأسهم = -3ث/+3ث، انقر على الشريط للانتقال، أزرار 0.1x إلى 4x، LOOP، K = كاميرا تتبّع/FLYCAM، H = إخفاء الواجهة، ESC أو Backspace = خروج.</l>
+        <l>تتبّع: كاميرا GTA الأصلية تتبع سيارة الإعادة (لا تخترق المنحدرات). أخفِ الواجهة (H) للتدوير بالفأرة؛ V يغيّر المسافة.</l>
+        <l>FLYCAM: WASD للحركة، Q/E نزول/صعود، Shift سريع، Ctrl بطيء، العجلة تغيّر السرعة. مع إخفاء الواجهة، تدير الفأرة الكاميرا دون الضغط على زر.</l>
+        <l>يطبّق المشغّل وقت التسجيل وطقسه ويعيد إعداداتك عند الخروج.</l>
+        <l/>
+        <l>--- وضع Ghost (السباق ضد إعادة) ---</l>
+        <l>في المعرض اختر وضع Ghost وانقر تسابق ضد (GHOST): تواصل القيادة بينما تكرر سيارة شفافة الجولة على المسار.</l>
+        <l>مزامنة مع النقطة + تكرار: يُعاد تشغيل الشبح عند كل تحميل (/lw)، فتنطلقان معًا.</l>
+        <l>تكرار مستمر فقط: يجري الشبح بلا توقف متجاهلًا التحميلات.</l>
+        <l>مقطع A-B: حدّد A و B في مشغّل الإعادة (مفتاح L / زر A-B)، اخرج منه وابدأ Ghost لنفس الإعادة: يتكرر داخل A-B فقط ويبدأ دائمًا من A (والمزامنة تبدأ من A).</l>
+        <l>أثر ثلاثي الأبعاد: يرسم Ghost مساره الدقيق كخط ثلاثي الأبعاد (يُفعَّل في المعرض أو في F7 &gt; الإعدادات).</l>
+        <l>للإيقاف: مفتاح L (قابل للتغيير في الإعدادات &gt; إيقاف Ghost) أو /stopghost أو إيقاف GHOST في المعرض.</l>
+    </t>
+
+    <!-- ============ معرض الإعادات ============ -->
+    <t id="galeria.titulo">معرض الإعادات</t>
+    <t id="galeria.lbl_categoria">الفئة</t>
+    <t id="galeria.lbl_pesquisar">بحث</t>
+    <t id="galeria.lbl_criador">المنشئ</t>
+    <t id="galeria.lbl_ordenar">ترتيب حسب</t>
+    <t id="galeria.lbl_ghost">وضع Ghost</t>
+    <t id="galeria.cat_todos">الكل</t>
+    <t id="galeria.cat_local">إعاداتي (محلية .csv)</t>
+    <t id="galeria.cat_geral">المعرض العام (الخادم)</t>
+    <t id="galeria.cat_rascunhos">المسودات (TAS)</t>
+    <t id="galeria.cat_publicados">محلية (منشورة مسبقًا)</t>
+    <t id="galeria.todos_criadores">كل المنشئين</t>
+    <t id="galeria.ordem_recentes">الأحدث</t>
+    <t id="galeria.ordem_antigos">الأقدم</t>
+    <t id="galeria.ordem_maior">الأطول</t>
+    <t id="galeria.ordem_menor">الأقصر</t>
+    <t id="galeria.ordem_nome">الاسم (أ-ي)</t>
+    <t id="galeria.ghost_sync">مزامنة مع النقطة + تكرار</t>
+    <t id="galeria.ghost_loop">تكرار مستمر فقط</t>
+    <t id="galeria.col_nome">اسم الإعادة</t>
+    <t id="galeria.col_criador">المنشئ</t>
+    <t id="galeria.col_veiculo">المركبة</t>
+    <t id="galeria.col_duracao">المدة</t>
+    <t id="galeria.col_tipo">النوع</t>
+    <t id="galeria.col_origem">المصدر</t>
+    <t id="galeria.tipo_1take">1-Take</t>
+    <t id="galeria.tipo_tas_1">TAS (1)</t>
+    <t id="galeria.tipo_tas_n">TAS ({n})</t>
+    <t id="galeria.origem_local">محلي</t>
+    <t id="galeria.origem_local_pub">محلي (منشور #{id})</t>
+    <t id="galeria.sufixo_rascunho">(مسودة)</t>
+    <t id="confirma.titulo">اسم مكرر</t>
+    <t id="confirma.duplicado">توجد إعادة باسم '{nome}' بالفعل. هل تريد الحفظ باسم '{novo}' على أي حال؟</t>
+    <t id="confirma.sim">نعم</t>
+    <t id="confirma.nao">لا</t>
+    <t id="galeria.origem_rascunho">مسودة (TAS)</t>
+    <t id="galeria.origem_sessoes">· {n} جلسة</t>
+    <t id="galeria.origem_geral">عام #{id}</t>
+    <t id="galeria.origem_meu">(لي)</t>
+    <t id="galeria.correr_ghost">تسابق ضد (GHOST)</t>
+    <t id="galeria.gravar_fila">● تسجيل القائمة</t>
+    <t id="galeria.ghost_fila">تسجيل القائمة (وضع السينما)</t>
+    <t id="player.galeria">المعرض (F4)</t>
+    <t id="player.fila_on">القائمة: تشغيل</t>
+    <t id="player.fila_off">القائمة: إيقاف</t>
+    <t id="rmsg.fila_concluida">#00ff00اكتمل تسجيل القائمة!</t>
+    <t id="galeria.parar_ghost">إيقاف GHOST</t>
+    <t id="galeria.rastro_on">الأثر ثلاثي الأبعاد: تشغيل</t>
+    <t id="galeria.rastro_off">الأثر ثلاثي الأبعاد: إيقاف</t>
+    <t id="galeria.min_tip_rastro_on">أثر Ghost ثلاثي الأبعاد: تشغيل (انقر للإيقاف)</t>
+    <t id="galeria.min_tip_rastro_off">أثر Ghost ثلاثي الأبعاد: إيقاف (انقر للتشغيل)</t>
+    <t id="galeria.assistir">مشاهدة الإعادة</t>
+    <t id="galeria.publicar">نشر في المعرض</t>
+    <t id="galeria.continuar">متابعة التسجيل</t>
+    <t id="galeria.clonar">نسخ إلى مسودة</t>
+    <t id="galeria.juntar">دمج الإعادات</t>
+    <t id="galeria.deletar">حذف</t>
+    <t id="galeria.confirmar_delete">تأكيد الحذف؟</t>
+    <t id="galeria.atualizar">تحديث القائمة</t>
+    <t id="galeria.renomear">إعادة تسمية</t>
+    <t id="galeria.exportar">تصدير .CSV</t>
+    <t id="galeria.fechar">إغلاق</t>
+    <t id="galeria.copiar_dica">انسخ مسار مجلد الإعادات لفتحه في Windows (Win+R + Ctrl+V)</t>
+    <t id="galeria.min_assistir">مشاهدة</t>
+    <t id="galeria.min_continuar">متابعة</t>
+    <t id="galeria.min_tip_assistir">مشاهدة الإعادة (نقر مزدوج على القائمة)</t>
+    <t id="galeria.min_tip_continuar">متابعة التسجيل من هذه الإعادة</t>
+    <t id="galeria.min_tip_ghost">التسابق ضد Ghost</t>
+    <t id="galeria.min_tip_fila">تسجيل القائمة (وضع السينما)</t>
+    <t id="galeria.min_tip_clonar">نسخ إلى مسودة</t>
+    <t id="galeria.min_tip_juntar">دمج الإعادات</t>
+    <t id="galeria.min_tip_publicar">النشر في المعرض العام</t>
+    <t id="galeria.min_tip_renomear">إعادة تسمية</t>
+    <t id="galeria.min_tip_exportar">تصدير .csv</t>
+    <t id="galeria.min_tip_copiar">نسخ مسار مجلد الإعادات</t>
+    <t id="galeria.min_tip_atualizar">تحديث القائمة</t>
+    <t id="galeria.min_tip_deletar">حذف</t>
+    <t id="galeria.min_tip_confirmar_delete">انقر مجددًا للتأكيد</t>
+    <t id="galeria.min_tip_fechar">إغلاق</t>
+    <t id="galeria.msg_copiado">تم نسخ مسار المجلد! اضغط Win+R ثم Ctrl+V في Windows لفتحه.</t>
+    <t id="galeria.msg_pasta">#aaaaaaالمجلد: #ffffff{pasta}</t>
+    <t id="galeria.st_copiado">تم نسخ مسار مجلد الإعادات (Win+R + Ctrl+V).</t>
+    <t id="galeria.st_copiar_falhou">تعذّر النسخ إلى الحافظة.</t>
+    <t id="galeria.st_exportado">تم التصدير: {arquivo}</t>
+    <t id="galeria.st_falha_exportar">فشل التصدير: {erro}</t>
+    <t id="galeria.msg_exportado">#ff3333[Replay] #00ff00تم التصدير: #ffffff{arquivo}</t>
+    <t id="galeria.msg_no_pc">#aaaaaaعلى جهازك: #ffffff{caminho}</t>
+    <t id="galeria.st_contagem">{total} إعادة  ({locais} محلية، {rascunhos} مسودات، {geral} في المعرض العام)</t>
+    <t id="galeria.st_selecione">اختر إعادة من القائمة.</t>
+    <t id="galeria.st_nao_encontrado">الملف غير موجود: {arquivo}</t>
+    <t id="galeria.st_aguarde_download">انتظر انتهاء التنزيل الحالي.</t>
+    <t id="galeria.st_baixando">جارٍ تنزيل الإعادة #{id} من المعرض العام...</t>
+    <t id="galeria.st_falha_download">فشل التنزيل: {erro}</t>
+    <t id="galeria.st_rascunho_nao_publica">لا يمكن نشر المسودات: تابعها واحفظها كإعادة نهائية.</t>
+    <t id="galeria.st_ja_na_geral">هذه الإعادة موجودة بالفعل في المعرض العام.</t>
+    <t id="galeria.st_ja_publicado">هذه الإعادة منشورة بالفعل (#{id}).</t>
+    <t id="galeria.st_enviando">جارٍ الرفع إلى المعرض العام...</t>
+    <t id="galeria.st_so_criador_deletar">فقط المنشئ أو مشرف يمكنه حذف هذه الإعادة.</t>
+    <t id="galeria.st_confirmar_delete">انقر حذف مجددًا للتأكيد: {nome}</t>
+    <t id="galeria.st_local_deletado">تم حذف الإعادة المحلية: {nome}</t>
+    <t id="galeria.st_deletando">جارٍ الحذف من المعرض العام...</t>
+    <t id="galeria.st_deletado_geral">تم حذف الإعادة #{id} من المعرض العام.</t>
+    <t id="galeria.st_nao_deletar">تعذّر الحذف: {erro}</t>
+    <t id="galeria.st_selecione_rascunho">اختر مسودة (الفئة: المسودات (TAS)).</t>
+    <t id="galeria.st_nao_continuar">تعذّرت المتابعة: {erro}</t>
+    <t id="galeria.st_so_local_clonar">اختر إعادة نهائية محلية (الفئة: إعاداتي) لنسخها.</t>
+    <t id="galeria.st_nao_clonar">تعذّر النسخ: {erro}</t>
+    <t id="galeria.st_clonado">تم نسخ "{nome}" إلى مسودة: {arquivo} (بقيت الإعادة النهائية كما هي).</t>
+    <t id="galeria.st_so_criador_renomear">فقط المنشئ أو مدير يمكنه إعادة تسمية هذه الإعادة.</t>
+    <t id="galeria.st_renomeando">جارٍ إعادة تسمية الإعادة #{id} في المعرض العام...</t>
+    <t id="galeria.st_renomeado_local">أُعيدت التسمية إلى: {nome}  ({arquivo})</t>
+    <t id="galeria.st_renomeado_geral">أُعيدت تسمية الإعادة #{id} إلى: {nome}</t>
+    <t id="galeria.st_nao_renomear">تعذّرت إعادة التسمية: {erro}</t>
+    <t id="galeria.st_nao_juntar">تعذّر الدمج: {erro}</t>
+    <t id="galeria.st_juntado">تم دمج الإعادات: {nome} ({arquivo})، مسافة الوصلة {dist} م. بقيت الأصلية كما هي.</t>
+
+    <!-- ============ إعادة التسمية ============ -->
+    <t id="renomear.titulo">إعادة تسمية الإعادة</t>
+    <t id="renomear.dica">الاسم الجديد (تُحذف الرموز \ / : * ? " &lt; &gt; |)</t>
+    <t id="renomear.confirmar">تأكيد</t>
+    <t id="renomear.cancelar">إلغاء</t>
+    <t id="galeria.excluir_titulo">حذف الإعادة</t>
+    <t id="galeria.excluir_pergunta">حذف "{nome}"؟</t>
+    <t id="galeria.excluir_sim">نعم (Enter)</t>
+    <t id="galeria.excluir_nao">لا (ESC)</t>
+    <t id="renomear.invalido">أدخل اسمًا صالحًا.</t>
+
+    <!-- ============ دمج الإعادات ============ -->
+    <t id="juntar.titulo">دمج الإعادات</t>
+    <t id="juntar.parte1">الجزء 1 (البداية): {nome}  ({dur})</t>
+    <t id="juntar.lbl_parte2">اختر الجزء 2 (التكملة):</t>
+    <t id="juntar.lbl_nome">اسم الإعادة الجديدة:</t>
+    <t id="juntar.confirmar">دمج</t>
+    <t id="juntar.cancelar">إلغاء</t>
+    <t id="juntar.sem_candidatos">لا توجد إعادة أخرى متاحة لتكون الجزء 2.</t>
+    <t id="juntar.selecione_p2">اختر إعادة الجزء 2 من القائمة.</t>
+    <t id="juntar.nome_invalido">أدخل اسمًا صالحًا للإعادة الجديدة.</t>
+    <t id="juntar.baixando">جارٍ تنزيل الجزء 2 (الإعادة #{id}) من المعرض العام...</t>
+    <t id="juntar.p1">الجزء 1</t>
+    <t id="juntar.p2">الجزء 2</t>
+
+    <!-- ============ التسجيل (HUD "REC") ============ -->
+    <t id="rec.gravando">جارٍ تسجيل المدخلات</t>
+    <t id="rec.pausado">التسجيل متوقف مؤقتًا</t>
+    <t id="rec.rascunho_pronto">تم تحميل المسودة: اضغط الوقود (أو /lw) للمتابعة</t>
+    <t id="rec.rascunho_carregando">جارٍ تحميل المسودة...</t>
+    <t id="rec.inputs">المدخلات: {n}</t>
+    <t id="rec.tempo">الوقت: {t}</t>
+    <t id="rec.checkpoint">نقطة تفتيش {n}  {t}</t>
+    <t id="rec.rewind">إرجاع -{n} إطار  -&gt;  {t}</t>
+    <t id="rec.continuando">متابعة  {t}</t>
+    <t id="selo.um_take">1-Take</t>
+    <t id="selo.tas_1">TAS (نقطة واحدة)</t>
+    <t id="selo.tas_n">TAS ({n} نقاط)</t>
+
+    <!-- ============ حفظ الإعادة ============ -->
+    <t id="salvar.titulo">حفظ الإعادة</t>
+    <t id="salvar.nome">اسم الإعادة</t>
+    <t id="salvar.selo">الشارة: {selo}</t>
+    <t id="salvar.corte">المسودة: قص عند نقطة التفتيش {n} ({t})</t>
+    <t id="salvar.indisponivel">المسودة غير متاحة (لا يوجد /sw في السيارة)</t>
+    <t id="salvar.final">حفظ الإعادة النهائية</t>
+    <t id="salvar.publicar">حفظ النهائية ونشرها</t>
+    <t id="salvar.rascunho">حفظ مسودة (المتابعة لاحقًا)</t>
+    <t id="salvar.atualizar_rascunho">تحديث المسودة "{nome}"</t>
+    <t id="salvar.novo_rascunho">حفظ كمسودة جديدة</t>
+    <t id="salvar.aviso_mesmo_nome">نفس اسم المسودة الأساسية: سيتم تحديثها. غيّر الاسم لإنشاء مسودة أخرى.</t>
+    <t id="salvar.aviso_nome_novo">اسم مختلف: ستصبح مسودة جديدة؛ وتبقى الأساسية "{nome}" كما هي.</t>
+    <t id="salvar.aviso_copia">تكملة لـ "{nome}": الحفظ ينشئ ملفات جديدة؛ ويبقى الأصل كما هو.</t>
+    <t id="salvar.descartar">تجاهل</t>
+
+    <!-- ============ مشغّل الإعادات ============ -->
+    <t id="player.dica_suave">تتبّع سلس (افتراضي)  |  V: تتبّع GTA (غطاء المحرك/سينمائي...)  |  زر الكاميرا: كل الأوضاع  |  H: إخفاء الواجهة للتدوير بالفأرة  |  K: كاميرا حرة  |  المسافة: تشغيل/إيقاف  |  الأسهم: -3ث/+3ث  |  Shift+الأسهم: الحفظ  |  L: تكرار A-B</t>
+    <t id="player.dica_follow">تتبّع GTA (كاميرا أصلية)  |  V: المنظر (غطاء/قريب/عادي/بعيد/سينمائي)  |  زر الكاميرا: كل الأوضاع  |  H: إخفاء الواجهة للتدوير بالفأرة  |  K: كاميرا حرة  |  المسافة: تشغيل/إيقاف  |  الأسهم: -3ث/+3ث  |  Shift+الأسهم: الحفظ  |  L: تكرار A-B</t>
+    <t id="player.dica_fly">WASD: حركة  |  Q/E: نزول/صعود  |  Shift: سريع  |  Ctrl: بطيء  |  العجلة: تكبير العدسة (FOV)  |  الزر الأيمن + الفأرة: النظر  |  K: تتبّع السيارة</t>
+    <t id="player.dica_orbital">كاميرا مدارية  |  الزر الأيمن + الفأرة (أو واجهة مخفية): تدوير 360°  |  العجلة: تقريب/إبعاد (2 إلى 35 م)  |  K: كاميرا حرة  |  المسافة: تشغيل/إيقاف  |  الأسهم: -3ث/+3ث</t>
+    <t id="player.orbital">مداري (تكبير)</t>
+    <t id="player.vista_capo">غطاء المحرك (منظور أول)</t>
+    <t id="player.vista_perto">قريب</t>
+    <t id="player.vista_media">عادي</t>
+    <t id="player.vista_longe">بعيد</t>
+    <t id="player.vista_cine">سينمائي</t>
+    <t id="player.vista_aviso">المنظر: {modo}</t>
+    <t id="player.cam_ind_follow">تتبّع GTA · V: {modo}</t>
+    <t id="player.cam_ind_suave">تتبّع (سلس) · V: تتبّع GTA</t>
+    <t id="player.cam_ind_orbital">مداري · {m} م</t>
+    <t id="player.cam_ind_fly">كاميرا حرة · FOV {fov}°</t>
+    <t id="player.sair">خروج (ESC)</t>
+    <t id="player.continuar_daqui">المتابعة من هنا</t>
+    <t id="player.corte_dica">محرر القص: قص الأطراف واحذف المقاطع</t>
+    <t id="player.prev_dica">الإعادة السابقة في القائمة  ([  أو  PageUp)</t>
+    <t id="player.next_dica">الإعادة التالية في القائمة  (]  أو  PageDown)</t>
+    <t id="player.prev_vazio">أول إعادة في القائمة</t>
+    <t id="player.next_vazio">آخر إعادة في القائمة</t>
+    <t id="rmsg.playlist_carregando">#ffaa00جارٍ تحميل الإعادة {n}/{total}...</t>
+    <t id="rmsg.playlist_aguarde">#ffaa00انتظر: يتم تنزيل/تحميل إعادة أخرى.</t>
+    <t id="rmsg.playlist_erro">#ff0000تعذّر فتح الإعادة من القائمة: {erro}</t>
+    <t id="player.corte_inicio">[ البداية</t>
+    <t id="player.corte_fim">النهاية ]</t>
+    <t id="player.corte_salvar">تطبيق القص</t>
+    <t id="player.corte_cancelar">إلغاء</t>
+    <t id="player.corte_faixa">القص: {ini} → {fim}  ·  {n} مقطع محذوف  ·  النهائي {dur}ث</t>
+    <t id="player.corte_trecho">+ مقطع</t>
+    <t id="player.corte_trecho_dica">ينشئ مقطعًا للحذف عند مؤشر التشغيل: اسحب المقابض الحمراء (نقر أيمن على المقطع: إزالة)</t>
+    <t id="player.corte_bloco_hover">مقطع محذوف: {a} → {b}  ·  اسحب الحواف  ·  نقر أيمن: إزالة</t>
+    <t id="player.corte_alca_hover">اسحب لضبط القص</t>
+    <t id="player.aviso_trecho_fora">ضع مؤشر التشغيل بين بداية القص ونهايته</t>
+    <t id="player.aviso_trecho_existe">يوجد مقطع محذوف هنا بالفعل</t>
+    <t id="player.aviso_trecho_curto">لا توجد مساحة لمقطع هنا</t>
+    <t id="player.aviso_trecho_removido">تم التراجع عن مقطع القص</t>
+    <t id="player.cam_aviso">الكاميرا: {modo}</t>
+    <t id="player.ocultar">إخفاء الواجهة (H)</t>
+    <t id="player.follow">تتبّع</t>
+    <t id="player.follow_gta">تتبّع GTA (V)</t>
+    <t id="player.flycam">كاميرا حرة (K)</t>
+    <t id="player.loop">LOOP</t>
+    <t id="player.ab">A-B</t>
+    <t id="player.ab_a">A-...</t>
+    <t id="player.ab_dica">تكرار A-B (L): الأولى تحدد A  |  الثانية تحدد B وتبدأ التكرار  |  الثالثة تمسح</t>
+    <t id="player.min_fila">القائمة</t>
+    <t id="player.min_tip_vel">السرعة: انقر للاختيار (الأيمن: رجوع)</t>
+    <t id="player.min_tip_ab">تكرار A-B (L): حدد A، حدد B، امسح</t>
+    <t id="player.min_tip_loop">تكرار مستمر</t>
+    <t id="player.min_tip_fila">تسجيل قائمة مستمرة</t>
+    <t id="player.min_tip_ocultar">إخفاء الواجهة (H)</t>
+    <t id="player.min_tip_sair">الخروج من الإعادة (ESC)</t>
+    <t id="player.min_tip_play">تشغيل / إيقاف مؤقت (المسافة)</t>
+    <t id="player.min_tip_cam">الكاميرا: {modo}  (نقر: اختيار | الأيمن: السابقة)</t>
+    <t id="player.corte_tip_aplicar">تطبيق القص: حفظ نسخة _cut (يبقى الأصل كما هو)</t>
+    <t id="player.corte_tip_cancelar">إلغاء القص</t>
+    <t id="player.saves_titulo">نقاط حفظ الإعادة ({n})</t>
+    <t id="player.saves_item">حفظ #{n} · {t}</t>
+    <t id="player.saves_tip_ir">الانتقال إلى هذا الحفظ</t>
+    <t id="player.saves_tip_copiar">نسخ هذا الحفظ إلى /sw · /lw الخاص بك</t>
+    <t id="player.saves_fechar">إغلاق قائمة الحفظ</t>
+    <t id="player.min_tip_galeria">معرض الإعادات (F4)</t>
+    <t id="player.min_tip_cont">المتابعة من هنا: تسجيل TAS من هذه النقطة</t>
+    <t id="player.min_aj_titulo">اختصارات لوحة المفاتيح</t>
+    <t id="player.min_aj_fixar">انقر ? للتثبيت</t>
+    <t id="player.min_aj_soltar">انقر ? للإغلاق</t>
+    <t id="player.min_aj_geral">التشغيل</t>
+    <t id="player.min_aj_follow">كاميرا التتبّع</t>
+    <t id="player.min_aj_orbital">الكاميرا المدارية</t>
+    <t id="player.min_aj_fly">الكاميرا الحرة</t>
+    <t id="player.min_aj_space_k">المسافة</t>
+    <t id="player.min_aj_space">تشغيل / إيقاف مؤقت</t>
+    <t id="player.min_aj_setas_k">الأسهم</t>
+    <t id="player.min_aj_setas">رجوع / تقدم 3 ث</t>
+    <t id="player.min_aj_shift_k">Shift + الأسهم</t>
+    <t id="player.min_aj_shift">الحفظ السابق / التالي (/dw /lw)</t>
+    <t id="player.min_aj_l_k">L</t>
+    <t id="player.min_aj_l">تكرار A-B (حدد A، حدد B، امسح)</t>
+    <t id="player.min_aj_lista_k">[ ]  PgUp PgDn</t>
+    <t id="player.min_aj_lista">الإعادة السابقة / التالية في القائمة</t>
+    <t id="player.min_aj_h_k">H</t>
+    <t id="player.min_aj_h">إخفاء / إظهار الواجهة</t>
+    <t id="player.min_aj_k_k">K</t>
+    <t id="player.min_aj_k">تبديل الكاميرا الحرة</t>
+    <t id="player.min_aj_esc_k">ESC</t>
+    <t id="player.min_aj_esc">الخروج من الإعادة</t>
+    <t id="player.min_aj_v_k">V</t>
+    <t id="player.min_aj_v">تتبّع GTA: غطاء / قريب / عادي / بعيد / سينمائي</t>
+    <t id="player.min_aj_girar_follow_k">H + الفأرة</t>
+    <t id="player.min_aj_girar_follow">أخفِ الواجهة ودوّر بالفأرة</t>
+    <t id="player.min_aj_girar_orbital_k">الأيمن + الفأرة</t>
+    <t id="player.min_aj_girar_orbital">تدوير 360° (أو مع واجهة مخفية)</t>
+    <t id="player.min_aj_zoom_orbital_k">العجلة</t>
+    <t id="player.min_aj_zoom_orbital">تقريب / إبعاد (2 إلى 35 م)</t>
+    <t id="player.min_aj_wasd_k">WASD</t>
+    <t id="player.min_aj_wasd">حركة</t>
+    <t id="player.min_aj_qe_k">Q / E</t>
+    <t id="player.min_aj_qe">نزول / صعود</t>
+    <t id="player.min_aj_vel_fly_k">Shift / Ctrl</t>
+    <t id="player.min_aj_vel_fly">سريع / بطيء</t>
+    <t id="player.min_aj_fov_fly_k">العجلة</t>
+    <t id="player.min_aj_fov_fly">تكبير العدسة (FOV)</t>
+    <t id="player.min_aj_olhar_fly_k">الأيمن + الفأرة</t>
+    <t id="player.min_aj_olhar_fly">النظر حولك</t>
+    <t id="player.aviso_ab_a">النقطة A عند {t}  -  اضغط L مجددًا لتحديد B</t>
+    <t id="player.aviso_ab_on">تكرار A-B نشط: {a} → {b}</t>
+    <t id="player.aviso_ab_off">تكرار A-B متوقف</t>
+    <t id="player.aviso_ab_curto">المقطع قصير جدًا: تقدّم قليلًا قبل تحديد B</t>
+    <t id="player.aviso_save">حفظ {n}/{total}  ({t})</t>
+    <t id="player.aviso_sem_saves">هذه الإعادة لا تحتوي على نقاط حفظ في الخط الزمني</t>
+    <t id="player.aviso_primeiro_save">لا يوجد حفظ قبل هذه النقطة</t>
+    <t id="player.aviso_ultimo_save">لا يوجد حفظ بعد هذه النقطة</t>
+    <t id="player.marcador">حفظ #{n} ({t})</t>
+    <t id="player.cont_exato">من اللحظة الدقيقة</t>
+    <t id="player.cont_save">من آخر حفظ (#{n} - {t})</t>
+
+    <!-- ============ بطاقة Ghost ============ -->
+    <t id="ghost.modo_sync">مزامنة مع النقطة</t>
+    <t id="ghost.modo_loop">تكرار</t>
+    <t id="ghost.trecho_ab">A-B {a} → {b}</t>
+    <t id="ghost.sair_tecla">اضغط {tecla} أو /stopghost للخروج</t>
+    <t id="ghost.sair">/stopghost للخروج</t>
+    <t id="ghost.aguardando">بانتظار أن تضغط الوقود...</t>
+
+    <t id="menu.a_pe">سيرًا على الأقدام</t>
+
+    <!-- ============ رسائل الإعادة (العميل) ============ -->
+    <t id="rmsg.limite_tempo">#ffaa00تم بلوغ حد 30 دقيقة: انتهى التسجيل.</t>
+    <t id="rmsg.precisa_veiculo">#ff0000يجب أن تقود مركبة لبدء التسجيل.</t>
+    <t id="rmsg.gravando">#00ff00جارٍ التسجيل! #ffffffالحفظ (/sw) = نقطة تفتيش، التحميل (/lw) = تجاهل المحاولة. اضغط المفتاح مجددًا للإنهاء.</t>
+    <t id="rmsg.vazia">تسجيل فارغ: لا شيء للحفظ.</t>
+    <t id="rmsg.movidos">#aaaaaaتم نقل {n} إعادة قديمة إلى replays/finais/.</t>
+    <t id="rmsg.erro_criar_arquivo">#ff0000تعذّر إنشاء الملف {arquivo}</t>
+    <t id="rmsg.salvo">#00ff00تم الحفظ: #ffffff{arquivo} #aaaaaa({frames} إطار، {kb} ك.ب، {selo})</t>
+    <t id="rmsg.rascunho_salvo">#00ff00تم حفظ المسودة: #ffffff{arquivo} #aaaaaa({frames} إطار، {kb} ك.ب، {selo})</t>
+    <t id="rmsg.recuperado">#ffaa00انقطع تسجيل سابق: أصبحت النسخة الاحتياطية المسودة #ffffff{nome} #ffaa00(/replays &gt; المسودات (TAS)).</t>
+    <t id="rmsg.aguarde_envio">#ffaa00انتظر انتهاء الرفع السابق.</t>
+    <t id="rmsg.grande_demais">#ff0000الإعادة كبيرة جدًا للنشر (الحد 16 م.ب). تم حفظها محليًا فقط.</t>
+    <t id="rmsg.enviando">جارٍ الرفع إلى المعرض العام... #aaaaaa({kb} ك.ب)</t>
+    <t id="rmsg.publicado">#00ff00تم النشر في المعرض العام! #aaaaaa(ID {id})</t>
+    <t id="rmsg.falha_publicar">#ff0000فشل النشر: #ffffff{erro}</t>
+    <t id="rmsg.digite_nome">#ff0000أدخل اسمًا للإعادة.</t>
+    <t id="rmsg.base_continua">#aaaaaaتبقى المسودة الأساسية #ffffff{nome} #aaaaaaفي المعرض (المسودات (TAS)) لتسجيل حركات أخرى.</t>
+    <t id="rmsg.novo_rascunho">#aaaaaaتم إنشاء مسودة جديدة؛ وبقيت المسودة الأساسية #ffffff{nome} #aaaaaaكما هي.</t>
+    <t id="rmsg.frames_fora">#aaaaaaتم استبعاد {n} إطار بعد آخر نقطة تفتيش.</t>
+    <t id="rmsg.como_continuar">للمتابعة: #ffff00/replays#ffffff &gt; الفئة #ffff00المسودات (TAS)#ffffff &gt; متابعة التسجيل.</t>
+    <t id="rmsg.descartada">تم تجاهل التسجيل.</t>
+    <t id="rmsg.confirmar_fechar">#ffaa00انقر ✕ مجددًا لتجاهل التسجيل (أو احفظه أولًا).</t>
+    <t id="rmsg.finalizada">انتهى التسجيل: {frames} إطار، {tempo}، {checkpoints} نقاط تفتيش، {selo}.</t>
+    <t id="rmsg.erro_continuar">#ff0000تعذّرت متابعة المسودة: #ffffff{erro}</t>
+    <t id="rmsg.continuar_daqui">#00ff00تم قص الإعادة عند #ffffff{t}#00ff00: تم تجاهل كل ما بعدها. هذه النقطة هي نقطة التفتيش #{n} (/lw يعود إليها؛ تم الإبقاء على {saves} حفظ سابق، و /dw يرجع خلالها).</t>
+    <t id="rmsg.continuar_save">#00ff00المتابعة من #ffffffالحفظ #{n}#00ff00 ({t}): تم تجاهل كل ما بعده. تم تحميل {saves} حفظ في الخط الزمني (/lw يعود إليه، و /dw يرجع إلى السابقة).</t>
+    <t id="rmsg.cont_sem_save">#ffaa00لا يوجد حفظ قبل هذه النقطة: المتابعة من اللحظة الدقيقة.</t>
+    <t id="rmsg.nav_save">#ff9900حفظ #{n}#ffffff/{total} #aaaaaa({t})</t>
+    <t id="rmsg.nav_sem_saves">#aaaaaaهذه الإعادة لا تحتوي على نقاط حفظ مميزة في الخط الزمني.</t>
+    <t id="rmsg.nav_primeiro">#aaaaaaلا يوجد حفظ قبل هذه النقطة (/lw ينتقل إلى التالي).</t>
+    <t id="rmsg.nav_ultimo">#aaaaaaلا يوجد حفظ بعد هذه النقطة (/dw يعود إلى السابق).</t>
+    <t id="rmsg.tas_lw">#aaaaaa/lw (TAS): العودة إلى نقطة التفتيش #ffffff{cp}#aaaaaa ({t}). تم قص الإطارات بعدها.</t>
+    <t id="rmsg.tas_dw">#aaaaaa/dw (TAS): تم التراجع عن آخر نقطة تفتيش. العودة إلى نقطة التفتيش #ffffff{cp}#aaaaaa ({t})، وقص الإطارات اللاحقة.</t>
+    <t id="rmsg.tas_dw_primeiro">#ffaa00/dw (TAS): أنت بالفعل عند أول نقطة تفتيش في هذا التسجيل؛ العودة إليها.</t>
+    <t id="rmsg.tas_cp_inicio">البداية</t>
+    <t id="rmsg.tas_cp_sem_estado">تم حفظ نقطة التفتيش هذه سيرًا على الأقدام: لا يمكن استعادتها أثناء التسجيل.</t>
+    <t id="rmsg.corte_salvo">#00ff00تم حفظ القص كإعادة نهائية: #ffffff{arquivo} #aaaaaa({ini} → {fim}، {n} مقطع محذوف، {dur}ث). بقي الأصل كما هو.</t>
+    <t id="rmsg.corte_invalido">يجب أن تكون بداية القص قبل نهايته.</t>
+    <t id="rmsg.corte_curto">يجب ألا يقل المقطع المقصوص عن ثانية واحدة.</t>
+    <t id="rmsg.corte_erro">تعذّرت كتابة الإعادة المقصوصة.</t>
+    <t id="rmsg.juntar_ok">#00ff00تم دمج الإعادات: #ffffff{nome} #aaaaaa(الجزء 1 مقصوص عند {corte}، {descartados} إطار مستبعد، الوصلة عند {dist} م، الإجمالي {dur}ث، {saves} حفظ). بقيت الأصلية كما هي.</t>
+    <t id="rmsg.juntar_distante">تنبيه: أقرب نقطة بين الجزأين تبعد {dist} م. قد يبدو الانتقال (~250 م.ث) كأنه انتقال فوري.</t>
+    <t id="rmsg.tas_repita">#ffaa00كان التسجيل قد انتهى بالفعل: استخدم الأمر مجددًا.</t>
+    <t id="rmsg.continuando">#00ff00متابعة #ffffff{nome} #aaaaaa({frames} إطار، {tempo}، الجلسة {sessao}، {selo})</t>
+    <t id="rmsg.continuando_copia">#aaaaaaلن تتغير الإعادة الأصلية: الحفظ ينشئ مسودة/إعادة جديدة.</t>
+    <t id="rmsg.retomada_ultimo_frame">#aaaaaaلا توجد نقطة استئناف في الملف: المتابعة من #ffffffآخر إطار#aaaaaa مسجّل.</t>
+    <t id="rmsg.pronto_checkpoint">#00ff00جاهز عند نقطة التفتيش! #ffffffاضغط الوقود لمتابعة التسجيل (أو /lw لإعادة النقطة).</t>
+    <t id="rmsg.camera_recusada">#ff0000رفض MTA توجيه الكاميرا الأصلية إلى سيارة الشبح؛ تبقى FLYCAM.</t>
+    <t id="rmsg.servidor_nao_respondeu">#ff0000لم يستجب الخادم؛ تم إلغاء الإعادة.</t>
+    <t id="rmsg.preparando">جارٍ تحضير الإعادة...</t>
+    <t id="rmsg.camera_flycam">#ffaa00تعذّر على الكاميرا الأصلية تتبّع الإعادة؛ البدء في FLYCAM.</t>
+    <t id="rmsg.assistindo">تشاهد: #ffff00{nome} #aaaaaa(ESC أو Backspace للخروج)</t>
+    <t id="rmsg.encerrado">تم إغلاق الإعادة.</t>
+    <t id="rmsg.integridade">تم إلغاء التشغيل: اكتُشف تغيير خارجي في المركبة.</t>
+    <t id="rmsg.erro_carro_visivel">تعذّر إنشاء السيارة المرئية للإعادة.</t>
+    <t id="rmsg.servidor_sem_veiculo">تعذّر على الخادم إنشاء مركبة الإعادة.</t>
+    <t id="rmsg.erro_entrar_veiculo">تعذّر الدخول إلى مركبة الإعادة.</t>
+    <t id="rmsg.ja_aberto">#ffaa00توجد إعادة مفتوحة بالفعل.</t>
+    <t id="rmsg.finalize_antes_assistir">#ffaa00أنهِ التسجيل (F10) قبل مشاهدة إعادة.</t>
+    <t id="rmsg.invalido">#ff0000إعادة فارغة أو غير صالحة.</t>
+    <t id="rmsg.carregando">جارٍ تحميل الإعادة...</t>
+    <t id="rmsg.erro_ler">#ff0000خطأ في قراءة الإعادة: {erro}</t>
+    <t id="rmsg.poucos_frames">#ff0000الإعادة لا تحتوي على إطارات كافية.</t>
+    <t id="rmsg.ghost_desligado">تم إيقاف Ghost.</t>
+    <t id="rmsg.feche_replay_ghost">#ffaa00أغلق الإعادة المفتوحة قبل التسابق ضد شبح.</t>
+    <t id="rmsg.ghost_ainda_carregando">#ffaa00ما زال الشبح قيد التحميل.</t>
+    <t id="rmsg.carregando_ghost">جارٍ تحميل الشبح...</t>
+    <t id="rmsg.ghost_cancelado">#ffaa00تم فتح إعادة: أُلغي الشبح.</t>
+    <t id="rmsg.erro_carro_ghost">#ff0000تعذّر إنشاء سيارة الشبح.</t>
+    <t id="rmsg.gravando_sem_tp">#ffaa00جارٍ التسجيل (F10): لا انتقال تلقائي إلى البداية (سيُفسد التسجيل).</t>
+    <t id="rmsg.ghost_ativo">#00ff00الشبح نشط: #ffffff{nome} #aaaaaa({modo}، /stopghost للإيقاف)</t>
+    <t id="rmsg.ghost_modo_sync">يُعاد عند كل تحميل</t>
+    <t id="rmsg.ghost_modo_loop">تكرار مستمر</t>
+    <t id="rmsg.ghost_trecho_ab">#8fd3ffمقطع A-B {a} → {b} (محدد في مشغّل الإعادة)</t>
+    <t id="rmsg.nenhum_ghost">#ffaa00لا يوجد شبح نشط.</t>
+    <t id="rmsg.radar_uso">#ffaa00استخدمه أثناء تشغيل إعادة.</t>
+    <t id="radar.linha">rz الإعادة {rz} | سيارة الصوت {som} ({estado}) | السيارة المرئية {visivel} | أنت {voce} | بالداخل: {dentro} | الكاميرا: {camera}</t>
+    <t id="radar.congelado">مجمّدة</t>
+    <t id="radar.solto">حرّة</t>
+    <t id="radar.carro_visivel">السيارة المرئية</t>
+    <t id="radar.carro_som">سيارة الصوت</t>
+    <t id="radar.voce">أنت</t>
+    <t id="radar.matriz">مصفوفة (flycam)</t>
+
+    <!-- أسباب الأخطاء (بلا رموز ألوان) -->
+    <t id="rerro.cp_nenhum">أنشئ نقطة تفتيش واحدة على الأقل (/sw) أثناء التسجيل لحفظ مسودة.</t>
+    <t id="rerro.cp_fora_veiculo">آخر نقطة تفتيش أُنشئت خارج مركبة: لا يمكن المتابعة.</t>
+    <t id="rerro.cp_poucos_frames">آخر نقطة تفتيش لا تحتوي على إطارات كافية.</t>
+    <t id="rerro.vazio">إعادة فارغة</t>
+    <t id="rerro.criar">تعذّر إنشاء {arquivo}</t>
+    <t id="rerro.nome_vazio">اسم فارغ</t>
+    <t id="rerro.arquivo_invalido">ملف غير صالح</t>
+    <t id="rerro.aguarde_envio">انتظر انتهاء الرفع إلى المعرض العام</t>
+    <t id="rerro.nao_encontrado">الملف غير موجود</t>
+    <t id="rerro.cabecalho">ترويسة الإعادة غير معروفة</t>
+    <t id="rerro.gravar">تعذّرت كتابة {arquivo}</t>
+    <t id="rerro.finalize_gravacao">أنهِ التسجيل الحالي (F10) قبل متابعة مسودة.</t>
+    <t id="rerro.decida_janela">قرّر أولًا بشأن التسجيل السابق في نافذة حفظ الإعادة.</t>
+    <t id="rerro.feche_replay">أغلق الإعادة المفتوحة أولًا.</t>
+    <t id="rerro.nao_encontrado_arquivo">الملف غير موجود: {arquivo}</t>
+    <t id="rerro.sem_estado">الملف لا يحتوي على حالة استئناف (ليس مسودة صالحة).</t>
+    <t id="rerro.poucos_frames">المسودة لا تحتوي على إطارات كافية.</t>
+    <t id="rerro.teleporte">لم يصل الانتقال من الخادم.</t>
+    <t id="rerro.juntar_poucos">{parte} لا يحتوي على إطارات صالحة كافية.</t>
+
+    <!-- ============ رسائل الخادم ============ -->
+    <t id="srv.cv_uso">#ff0000[خطأ] #ffffffالاستخدام: /cv [الاسم أو ID]</t>
+    <t id="srv.cv_invalido">#ff0000[خطأ] #ffffffمركبة غير صالحة.</t>
+    <t id="srv.cv_erro_criar">#ff0000[خطأ] #ffffffتعذّر إنشاء المركبة.</t>
+    <t id="srv.cv_pronto">#00ff00[Stunt] #ffffff{veiculo} جاهزة!</t>
+    <t id="srv.del_removido">#00ff00[Stunt] #ffffffتمت إزالة المركبة!</t>
+    <t id="srv.del_sem_veiculo">#ff0000[خطأ] #ffffffأنت لست في مركبة.</t>
+    <t id="srv.erro_veiculo_save">#ff0000[خطأ] #ffffffتعذّر إنشاء مركبة الحفظ.</t>
+    <t id="srv.save_pare">#ff0000[حفظ] #ffffffأوقف المركبة تمامًا على الأرض قبل حفظ الموضع!</t>
+    <t id="srv.save_ok">#00ff00[Stunt] #ffffffتم الحفظ! الخانة: #ffff00{n}/5</t>
+    <t id="srv.sem_save">#ff0000[خطأ] #ffffffليس لديك حفظ نشط.</t>
+    <t id="srv.del_ultimo">#00ff00[Stunt] #ffffffتم حذف آخر حفظ! المتبقي: #ffff00{n}/5</t>
+    <t id="srv.del_save">#00ff00[Stunt] #ffffffتم حذف الحفظ!</t>
+    <t id="srv.historico_vazio">#ff0000[خطأ] #ffffffالسجل فارغ.</t>
+    <t id="srv.warp_aberto">#ffffff[Stunt] نقطتك الآن: #00ff00مفتوحة</t>
+    <t id="srv.warp_fechado">#ffffff[Stunt] نقطتك الآن: #ff0000مقفلة</t>
+    <t id="srv.save_nao_encontrado">#ff0000[خطأ] #ffffffالحفظ غير موجود.</t>
+    <t id="srv.jogador_sem_save">#ff9900[تنبيه] #ffffff{nome} ليس لديه حفظ (/sw) بعد. استخدم مشاهدة لتتبّعه.</t>
+    <t id="srv.save_privado">#ff0000[خطأ] #ffffffجعل هذا اللاعب حفظه خاصًا.</t>
+    <t id="srv.save_proprio">#ff0000[خطأ] #ffffffهذا حفظك بالفعل.</t>
+    <t id="srv.save_copiado">#00ff00[Stunt] #ffffffتم نسخ حفظ #ffff00{nome}#ffffff إلى خانتك!</t>
+    <t id="srv.slot_uso_sw">استخدم /sw (حفظ عادي) أو /sw 1 إلى /sw {max}.</t>
+    <t id="srv.slot_uso_lw">استخدم /lw (حفظ عادي) أو /lw 1 إلى /lw {max}.</t>
+    <t id="srv.slot_login_sw">سجّل الدخول إلى حسابك لاستخدام الخانات الثابتة (/sw 1..{max}).</t>
+    <t id="srv.slot_login_lw">سجّل الدخول إلى حسابك لاستخدام الخانات الثابتة (/lw 1..{max}).</t>
+    <t id="srv.slot_login">سجّل الدخول إلى حسابك لاستخدام الخانات الثابتة.</t>
+    <t id="srv.slot_vazio">الخانة {slot} فارغة. احفظ فيها بـ /sw {slot}.</t>
+    <t id="srv.tas_slot_bloqueado">أثناء تسجيل إعادة استخدم /lw (بدون رقم): الخانات ستخرجك من الخط الزمني.</t>
+    <t id="srv.slot_salvo">#00ff00[Stunt] #ffffffتم الحفظ في الخانة الثابتة #ffff00{slot}#ffffff (دائم). استخدم #ffff00/lw {slot}</t>
+    <t id="srv.prefixo_erro">#ff0000[خطأ]</t>
+    <t id="srv.busca_vazia">أدخل معرّف اللاعب أو جزءًا من اسمه.</t>
+    <t id="srv.busca_varios">تم العثور على أكثر من لاعب ({nomes}). كن أكثر تحديدًا أو استخدم المعرّف.</t>
+    <t id="srv.busca_nenhum">لا يوجد لاعب متصل يطابق "{termo}".</t>
+    <t id="srv.copiarsave_uso">#ff0000[خطأ] #ffffffاستخدم /copiarsave [المعرّف أو الاسم] (أو بدون شيء أثناء المشاهدة بـ /watch).</t>
+    <t id="srv.watch_saia_antes_tp">#ff9900[Watch] #ffffffاخرج من وضع المشاهدة (/watch أو Backspace) قبل الانتقال.</t>
+    <t id="srv.watch_saiu">خرجت من وضع المشاهدة.</t>
+    <t id="srv.watch_uso">استخدم #ffff00/watch [المعرّف أو الاسم]#ffffff لمشاهدة لاعب.</t>
+    <t id="srv.watch_offline">هذا اللاعب غير متصل.</t>
+    <t id="srv.watch_nao_encontrado">اللاعب غير موجود.</t>
+    <t id="srv.watch_si_mesmo">لا يمكنك مشاهدة نفسك.</t>
+    <t id="srv.watch_ja_assistindo">أنت تشاهد #ffff00{nome}#ffffff بالفعل.</t>
+    <t id="srv.watch_morto">يجب أن تكون حيًا لاستخدام /watch.</t>
+    <t id="srv.watch_saia_replay">اخرج من الإعادة قبل مشاهدة لاعب.</t>
+    <t id="srv.watch_alvo_replay">{nome} يشاهد إعادة الآن.</t>
+    <t id="srv.watch_alvo_assistindo">{nome} يشاهد لاعبًا آخر الآن.</t>
+    <t id="srv.watch_alvo_privado">نقطة {nome} #ff0000مقفلة#ffffff: لا يمكن المشاهدة.</t>
+    <t id="srv.watch_pare">أوقف مركبتك تمامًا قبل مشاهدة لاعب آخر!</t>
+    <t id="srv.watch_inicio">تشاهد #ffff00{nome}#ffffff. #aaaaaa[Backspace] أو /watch للخروج • /copiarsave ينسخ حفظه.</t>
+    <t id="srv.watch_fim_saiu">غادر اللاعب الذي كنت تشاهده الخادم.</t>
+    <t id="srv.watch_fim_assistindo">بدأ {nome} مشاهدة لاعب آخر.</t>
+    <t id="srv.watch_fim_replay">بدأ {nome} مشاهدة إعادة.</t>
+    <t id="srv.watch_fim_privado">جعل {nome} نقطته خاصة.</t>
+    <t id="srv.watch_cmd_bloqueado">الأمر محظور في وضع المشاهدة. استخدم #ffff00/watch#ffffff أو #ffff00Backspace#ffffff للخروج.</t>
+    <t id="srv.ghost_largada">#00ff00[Ghost] #ffffffأنت عند خط البداية. استخدم #ffff00/lw#ffffff للعودة إلى هنا في كل محاولة.</t>
+    <t id="srv.rascunho_largada">#ff3333[Replay] #ffffffتم تحميل المسودة عند آخر نقطة تفتيش. #ffff00اضغط الوقود#ffffff لمتابعة التسجيل.</t>
+    <t id="srv.pub_anuncio">#ff3333[Replay] #ffffffنشر {criador} الإعادة #ffff00{nome} #ffffffفي المعرض العام.</t>
+    <t id="srv.pub_indisponivel">المعرض غير متاح على الخادم</t>
+    <t id="srv.pub_dados_invalidos">بيانات غير صالحة</t>
+    <t id="srv.pub_tamanho">حجم غير صالح</t>
+    <t id="srv.pub_formato">تنسيق إعادة غير صالح</t>
+    <t id="srv.pub_rascunho">لا يمكن نشر المسودات</t>
+    <t id="srv.pub_cooldown">انتظر بضع ثوانٍ قبل نشر إعادة أخرى</t>
+    <t id="srv.pub_erro_arquivo">خطأ في إنشاء الملف على الخادم</t>
+    <t id="srv.erro_banco">خطأ في الكتابة إلى قاعدة البيانات</t>
+    <t id="srv.replay_nao_encontrado">الإعادة غير موجودة</t>
+    <t id="srv.replay_nao_encontrado_servidor">الإعادة غير موجودة على الخادم</t>
+    <t id="srv.so_criador_deletar">فقط المنشئ أو مشرف يمكنه حذفها</t>
+    <t id="srv.so_criador_renomear">فقط المنشئ أو مدير يمكنه إعادة تسميتها</t>
+    <t id="srv.ren_aguarde">انتظر لحظة</t>
+    <t id="srv.ren_nome_vazio">اسم فارغ</t>
+    <t id="srv.ren_erro_ler">خطأ في قراءة الملف على الخادم</t>
+    <t id="srv.ren_erro_gravar">خطأ في كتابة الملف على الخادم</t>
+    <t id="srv.replay_cmd_bloqueado">#ff8800[Replay] #ffffffالأمر محظور أثناء مشاهدة إعادة.</t>
+    <t id="srv.sync_so_equipe">#ff3333[Replay] #ffffffفقط الطاقم يمكنه استخدام /replaysync.</t>
+    <t id="srv.sync_nao_encontrado">#ff0000الملف غير موجود: #ffffff{arquivo}</t>
+    <t id="srv.sync_ja_existe">#ffaa00هذا الملف موجود بالفعل في المعرض (#{id}).</t>
+    <t id="srv.sync_importado">#00ff00تم الاستيراد برقم #{id}: #ffffff{arquivo}</t>
+    <t id="srv.sync_falha">#ff0000تعذّر الاستيراد: #ffffff{erro}</t>
+    <t id="srv.sync_ok">#00ff00تمت المزامنة: #ffffff{importados} مستورد، {removidos} محذوف، {migrados} منقول.</t>
+    <t id="srv.sync_sem_listagem">#ffaa00(هذا الخادم لا يستطيع سرد المجلدات: استخدم /replaysync &lt;ملف.csv&gt;.)</t>
+    <t id="srv.imp_tamanho">فارغ أو كبير جدًا</t>
+    <t id="srv.imp_formato">ليس ملف CSV من المسجّل</t>
+    <t id="srv.imp_rascunho">إنه مسودة (TAS)</t>
+    <t id="srv.replay_saves_restaurados">#ff3333[Replay] #ffffffتمت استعادة نقاط حفظك الشخصية (/sw) من قبل الإعادة.</t>
+    <t id="srv.editor_saindo">#ff9900[Editor] #ffffffأنت في كاميرا التحرير: جارٍ التبديل إلى وضع الاختبار قبل المتابعة...</t>
+    <t id="editor.saindo">أنت في كاميرا التحرير: جارٍ التبديل إلى وضع الاختبار قبل المتابعة...</t>
+    <t id="editor.feche_janela">أغلق نافذة المحرر المفتوحة (Browse.../Properties) واضغط F6 للعودة إلى وضع الاختبار.</t>
+    <t id="srv.fixdim_sem_permissao">فقط الطاقم (Admin / SuperModerator / Moderator) يمكنه استخدام /fixdim.</t>
+    <t id="srv.fixdim_ok">عاد #ffff00{nome}#ffffff إلى البُعد #ffff00{dim}#ffffff (انتهت المشاهدة/الإعادة).</t>
+    <t id="srv.fixdim_alvo">صحّح أحد الطاقم بُعدك: أنت الآن في #ffff00{dim}#ffffff.</t>
+    <t id="srv.fixdim_watch">أنهى الطاقم وضع المشاهدة (/fixdim).</t>
+    <t id="srv.fixdim_replay">أنهى الطاقم الإعادة (/fixdim).</t>
+
+    <!-- ===== لوحة المدير: إعدادات الحفظ/النقاط ===== -->
+    <t id="cfgwarp.titulo">إعدادات SAVE/WARP</t>
+    <t id="cfgwarp.btn">ADM</t>
+    <t id="cfgwarp.tip">إعدادات Save/Warp (المدير)</t>
+    <t id="cfgwarp.desc_abrir">يفتح لوحة المدير: اضبط /sw و /lw مباشرة لكل اللاعبين.</t>
+    <t id="cfgwarp.dica_padrao">مرّر فوق خيار لمعرفة وظيفته.</t>
+    <t id="cfgwarp.on">تشغيل</t>
+    <t id="cfgwarp.off">إيقاف</t>
+    <t id="cfgwarp.salvar">حفظ الإعدادات</t>
+    <t id="cfgwarp.restaurar">استعادة الافتراضي</t>
+    <t id="cfgwarp.d_salvar">يكتب config_warp.json ويطبّقه الآن على كل اللاعبين المتصلين.</t>
+    <t id="cfgwarp.d_restaurar">يعيد كل شيء إلى الافتراضي (400 م.ث، السرعة تشغيل، بلا مهلة، 20 حفظ...) ويطبّقه فورًا.</t>
+    <t id="cfgwarp.l_assentamentoMs">زمن استقرار /lw (م.ث)</t>
+    <t id="cfgwarp.l_cooldownLw">مهلة /lw (ث)</t>
+    <t id="cfgwarp.l_maxSaves">أقصى حفظ لكل لاعب</t>
+    <t id="cfgwarp.l_salvarVelocidade">استعادة السرعة</t>
+    <t id="cfgwarp.l_permitirCopiar">السماح بنسخ النقاط</t>
+    <t id="cfgwarp.l_permitirAr">السماح بـ /sw في الهواء</t>
+    <t id="cfgwarp.l_repararLw">الإصلاح عند /lw</t>
+    <t id="cfgwarp.d_assentamentoMs">0 إلى 1500 م.ث (الافتراضي 400): زمن الثبات في النقطة قبل إطلاق المركبة وتطبيق السرعة. 0 = تُطلق في نفس الإطار.</t>
+    <t id="cfgwarp.d_cooldownLw">0 إلى 10 ث (الافتراضي 0): أقل فاصل بين أمري /lw من نفس اللاعب. 0 = بلا حد.</t>
+    <t id="cfgwarp.d_maxSaves">1 إلى 50 (الافتراضي 20): عدد /sw التي يحتفظ بها كل لاعب في سجله (/dw يرجع واحدًا تلو الآخر).</t>
+    <t id="cfgwarp.d_salvarVelocidade">تشغيل: يعيد /lw السرعة الخطية والزاوية المحفوظة. إيقاف: الموضع والدوران فقط، متوقفًا.</t>
+    <t id="cfgwarp.d_permitirCopiar">تشغيل: يفعّل زر نسخ الحفظ في F7 و /copiarsave (/cwarp). إيقاف: محظور على الجميع.</t>
+    <t id="cfgwarp.d_permitirAr">تشغيل: الحفظ يعمل في أي مكان. إيقاف: لا يمكن الحفظ إلا والمركبة ملامسة للأرض (لا يتأثر الطاقم).</t>
+    <t id="cfgwarp.d_repararLw">تشغيل: يصلح /lw المركبة إن كانت متضررة. إيقاف: يترك الهيكل كما هو.</t>
+    <t id="cfgwarp.l_editorVoltaPonto">المحرر (F6): العودة إلى المكان السابق</t>
+    <t id="cfgwarp.d_editorVoltaPonto">تشغيل: عند الخروج من المحرر (F6) يعود اللاعب والمركبة إلى حيث كانا قبل التحرير. إيقاف: ينتقلان إلى مكان كاميرا المحرر (مثل freecam H).</t>
+    <t id="toast.save">تم الحفظ! الخانة: #ff9900{n}/{max}</t>
+    <t id="toast.del">تم حذف آخر حفظ! المتبقي: #ff9900{n}/{max}</t>
+    <t id="toast.copy">تم نسخ حفظ الإعادة إلى /lw الخاص بك! الخانة: #ff9900{n}/{max}</t>
+    <t id="cfgwarp.msg_cooldown">#ff0000انتظر #ffffff{s}ث #ff0000قبل استخدام /lw مجددًا.</t>
+    <t id="srv.cfgwarp_sem_permissao">#ff0000لا صلاحية: فقط المدراء يمكنهم تغيير إعدادات Save/Warp.</t>
+    <t id="srv.cfgwarp_salvo">#00ff00تم حفظ إعدادات Save/Warp وتطبيقها على كل اللاعبين.</t>
+    <t id="srv.cfgwarp_restaurado">#00ff00تمت استعادة إعدادات Save/Warp الافتراضية وتطبيقها على كل اللاعبين.</t>
+    <t id="srv.cfgwarp_cooldown">#ff0000انتظر #ffffff{s}ث #ff0000قبل استخدام /lw مجددًا.</t>
+    <t id="srv.cfgwarp_copia_off">#ff0000نسخ النقاط معطّل على هذا الخادم.</t>
+    <t id="srv.cfgwarp_save_ar">#ff0000على هذا الخادم لا يمكنك الحفظ إلا والمركبة على الأرض (ليست في الهواء أو تسقط).</t>
+
+    <!-- ============ التحديث التلقائي (updater_s.lua) ============ -->
+    <t id="upd.selo_nova">يتوفر إصدار جديد</t>
+    <t id="upd.nova_disponivel">#FF9900[{nome}] #FFFFFFيتوفر إصدار جديد: #FFCC00v{nova} #AAAAAA(المثبّت: v{atual})</t>
+    <t id="upd.changelog">#AAAAAAالتغييرات: #FFFFFF{texto}</t>
+    <t id="upd.como_atualizar">#AAAAAAاستخدم #FFFFFF/{cmd} #AAAAAAللتحديث أو نزّله يدويًا من #8FD3FF{url}</t>
+    <t id="upd.sem_admin">#FF6969فقط المدراء (ACL Admin) يمكنهم التحديث.</t>
+    <t id="upd.ocupado">#FFAA00يوجد فحص/تحديث قيد التنفيذ بالفعل.</t>
+    <t id="upd.atualizado">#00FF00لديك بالفعل أحدث إصدار (v{atual}).</t>
+    <t id="upd.falha_checar">#FFAA00تعذّر الوصول إلى GitHub الآن (لا إنترنت، أو GitHub متوقف، أو تنقص صلاحية function.fetchRemote).</t>
+    <t id="upd.manifesto_invalido">#FF6969بيان الإصدار غير صالح. لم يتغير شيء.</t>
+    <t id="upd.baixando">#8FD3FFجارٍ تنزيل v{nova} ({n} ملفات)...</t>
+    <t id="upd.erro_download">#FF6969فشل تنزيل {arquivo}. لم يتغير شيء.</t>
+    <t id="upd.erro_backup">#FF6969تعذّر إنشاء النسخة الاحتياطية. لم يتغير شيء.</t>
+    <t id="upd.erro_gravar">#FF6969فشلت كتابة {arquivo}. تمت استعادة النسخة الاحتياطية.</t>
+    <t id="upd.sucesso">#00FF00[{nome}] تم التحديث إلى v{nova}! النسخة الاحتياطية في {pasta}. جارٍ إعادة تشغيل المورد...</t>
+    <t id="upd.reinicie">#FFAA00أعد التشغيل يدويًا بـ /restart {recurso}.</t>
+</lang>

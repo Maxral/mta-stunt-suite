@@ -1,0 +1,816 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  stunt_tools - IDIOMA: Español
+  Traducción de lang/en.xml (referencia). Las claves que falten aquí usan el texto en inglés.
+  No cambies ningún id="...". Mantén los marcadores {nome}, {id}, {n}... y los colores #RRGGBB.
+-->
+<lang code="ES" name="Español">
+
+    <!-- ============ GENERAL (ui_c.lua) ============ -->
+    <t id="ui.pressione">PULSA...</t>
+    <t id="ui.idioma_hover">Idioma: {nome}  •  clic para elegir</t>
+
+    <t id="geral.boas_vindas">#FF9900[Stunt Tools] #AAAAAA¡Iniciado! Pulsa #FFFFFFF7 #AAAAAApara abrir el Hub, #FFFFFF{galeria} #AAAAAApara la Galería de Replays y #FFFFFF{freecam} #AAAAAApara la Freecam.</t>
+
+    <!-- ============ MENÚ PRINCIPAL (F7) ============ -->
+    <t id="menu.titulo">STUNT TOOLS  ·  WARP &amp; TAS</t>
+    <t id="menu.col_id">ID</t>
+    <t id="menu.col_jogador">Jugador</t>
+    <t id="menu.col_veiculo">Vehículo</t>
+    <t id="status.coluna">Estado</t>
+    <t id="status.offline">Desconectado</t>
+    <t id="status.afk">AFK</t>
+    <t id="status.afk_minimizado">AFK (Minimizado)</t>
+    <t id="status.afk_inativo">AFK (Inactivo)</t>
+    <t id="status.assistindo">Observando</t>
+    <t id="status.editando">Editando</t>
+    <t id="status.testando">Probando</t>
+    <t id="status.jogando">Jugando</t>
+    <t id="menu.teleportar">TELETRANSPORTAR</t>
+    <t id="menu.copiar_save">COPIAR SAVE</t>
+    <t id="menu.assistir">OBSERVAR (WATCH)</t>
+    <t id="menu.ajuda">AYUDA</t>
+    <t id="menu.warp_aberto">MI WARP: ABIERTO</t>
+    <t id="menu.warp_fechado">MI WARP: CERRADO</t>
+    <t id="menu.binds">CONFIGURACIÓN</t>
+    <t id="menu.cv_ativo">COMANDO /CV: ON</t>
+    <t id="menu.cv_desativado">COMANDO /CV: OFF</t>
+    <t id="menu.replays">REPLAYS</t>
+    <t id="menu.min_warp">MI WARP</t>
+    <t id="menu.min_aberto">ABIERTO</t>
+    <t id="menu.min_fechado">CERRADO</t>
+    <t id="menu.min_cv">COMANDO /CV</t>
+    <t id="menu.min_ativo">ON</t>
+    <t id="menu.min_desativado">OFF</t>
+    <t id="menu.min_tip_teleportar">Teletransportarse al jugador seleccionado</t>
+    <t id="menu.min_tip_replays">Abrir la Galería de Replays</t>
+    <t id="menu.min_tip_copiar">Copiar el save del jugador</t>
+    <t id="menu.min_tip_watch">Observar al jugador (Watch)</t>
+    <t id="menu.min_tip_config">Configuración y teclas</t>
+    <t id="menu.min_tip_ajuda">Ayuda</t>
+    <t id="menu.min_tip_warp">Abrir / cerrar tu warp</t>
+    <t id="menu.min_tip_cv">Activar / desactivar el /cv del hub</t>
+    <t id="menu.bloqueado">(Cerrado)</t>
+    <t id="menu.offline">[desconectado]</t>
+    <t id="menu.dica_padrao">Selecciona un jugador en la lista  •  F7 o X para cerrar</t>
+    <t id="menu.desc_teleportar">Te teletransporta a ti y a tu vehículo hasta el jugador seleccionado.</t>
+    <t id="menu.desc_copiar_save">Copia el punto de save actual del jugador seleccionado a tu /lw.</t>
+    <t id="menu.desc_assistir">Observa al jugador seleccionado. Backspace o /watch para salir.</t>
+    <t id="menu.desc_ajuda">Abre la ventana de ayuda: vídeo tutorial y la lista de comandos, atajos y consejos.</t>
+    <t id="menu.desc_warp">Define si otros jugadores pueden teletransportarse a ti o copiar tu save.</t>
+    <t id="menu.desc_binds">Abre el panel para personalizar tus teclas y el Auto-Tap.</t>
+    <t id="menu.desc_cv">Activa o bloquea el cambio rápido de vehículo con el comando /cv.</t>
+    <t id="menu.desc_replays">Abre la Galería de Replays para ver recorridos o competir contra un Ghost.</t>
+    <t id="menu.msg_binds_salvas">#00ff00[HUB] #ffffff¡Teclas guardadas correctamente!</t>
+    <t id="menu.msg_selecione_jogador">#ff9900[Watch] #ffffffPrimero selecciona un jugador en la lista.</t>
+    <t id="menu.msg_cv_ativo">#00ff00[HUB] #ffffffComando /cv del hub ACTIVADO.</t>
+    <t id="menu.msg_cv_desativado">#ff0000[HUB] #ffffffComando /cv del hub DESACTIVADO (el /cv del gamemode responde por su cuenta).</t>
+
+    <!-- ============ CONFIGURACIÓN ============ -->
+    <t id="binds.titulo">CONFIGURACIÓN</t>
+    <t id="binds.aparencia">APARIENCIA: {tema}</t>
+    <t id="binds.fonte">FUENTE: {nome}</t>
+
+    <!-- ============ ICONOS DE LA CABECERA (ui_c.lua) ============ -->
+    <t id="ui.cab_ajuda">Ayuda: vídeo tutorial</t>
+    <t id="ui.cab_som_on">Sonidos de la interfaz: ON  •  clic para silenciar</t>
+    <t id="ui.cab_som_off">Sonidos de la interfaz: OFF  •  clic para activar</t>
+    <t id="ui.cab_config">Configuración</t>
+    <t id="ui.fechar">Cerrar</t>
+    <t id="ui.fechar_menu">Cerrar menú (F7)</t>
+
+    <!-- ============ APARIENCIA (aparencia_c.lua) ============ -->
+    <t id="apar.titulo">APARIENCIA</t>
+    <t id="apar.tema">TEMA</t>
+    <t id="apar.fonte">FUENTE DEL MENÚ</t>
+    <t id="apar.fundo">FONDO DEL MENÚ</t>
+    <t id="apar.escurecer">Oscurecer</t>
+    <t id="apar.tema_carbon">Carbon Orange</t>
+    <t id="apar.tema_hibrido">Classic Dark</t>
+    <t id="apar.tema_moderno">Moderno</t>
+    <t id="apar.tema_minimalista">Minimalista</t>
+    <t id="apar.tema_classico">Clásico</t>
+    <t id="apar.fonte_unicode">Unicode (sistema)</t>
+    <t id="apar.amostra">El veloz murciélago hindú comía feliz cardillo y kiwi  ·  0123456789</t>
+    <t id="apar.fonte_fallback">{idioma} necesita otro alfabeto: el menú usa {fonte} automáticamente.</t>
+    <t id="apar.fundo_solido">Sólido</t>
+    <t id="apar.fundo_gradiente">Degradado</t>
+    <t id="apar.fundo_carbono">Carbon</t>
+    <t id="apar.fundo_grade">Cuadrícula</t>
+    <t id="apar.fundo_custom">Personalizado</t>
+    <t id="apar.carregar">CARGAR</t>
+    <t id="apar.concluir">LISTO</t>
+    <t id="apar.custom_ok">Imagen personalizada cargada. Pega otra URL PNG/JPG y pulsa CARGAR para cambiarla.</t>
+    <t id="apar.custom_falta">Aún no hay imagen: pega una URL PNG/JPG y pulsa CARGAR (o el servidor pone custom_bg.png en la carpeta del resource).</t>
+    <t id="apar.bg_baixando">Descargando imagen...</t>
+    <t id="apar.bg_ok">¡Imagen de fondo cargada!</t>
+    <t id="apar.bg_erro_url">URL no válida: debe empezar por http:// o https://</t>
+    <t id="apar.bg_erro_rede">No se pudo descargar la imagen (revisa el enlace y tu conexión).</t>
+    <t id="apar.bg_erro_formato">El archivo no es una imagen PNG o JPG.</t>
+    <t id="apar.bg_erro_disco">No se pudo guardar la imagen en tu PC.</t>
+    <t id="apar.bg_erro_bloqueado">Descarga bloqueada: el sitio no fue autorizado.</t>
+    <t id="apar.dica">Los cambios se aplican al instante en todos los menús y solo se guardan en este PC.</t>
+
+    <!-- ============ AYUDA CON VÍDEO (ajuda_video_c.lua) ============ -->
+    <t id="ajudav.titulo">AYUDA  ·  VÍDEO TUTORIAL</t>
+    <t id="ajudav.capitulos">CAPÍTULOS</t>
+    <t id="ajudav.cap_warps">Configs, Binds, Save y Warp</t>
+    <t id="ajudav.cap_ghost">Prueba con Ghost</t>
+    <t id="ajudav.cap_tas">Replays TAS</t>
+    <t id="ajudav.cap_mp">Utilidades Multijugador</t>
+    <t id="ajudav.copiar_link">COPIAR ENLACE DEL VÍDEO</t>
+    <t id="ajudav.comandos">COMANDOS</t>
+    <t id="ajudav.voltar">VOLVER AL VÍDEO</t>
+    <t id="ajudav.links">ENLACES</t>
+    <t id="ajudav.link_copiado">#ff9900[Ayuda] #ffffffEnlace de {nome} copiado al portapapeles.</t>
+    <t id="ajudav.carregando">Cargando vídeo...</t>
+    <t id="ajudav.bloqueado">El reproductor de vídeo necesita que YouTube esté permitido en MTA. Pulsa abajo para autorizarlo.</t>
+    <t id="ajudav.autorizar">AUTORIZAR REPRODUCTOR</t>
+    <t id="ajudav.erro_browser">El navegador de MTA está desactivado (Ajustes &gt; Navegador web).</t>
+    <t id="ajudav.erro_carregar">No se pudo cargar el vídeo. Revisa tu conexión y autoriza el reproductor.</t>
+    <t id="ajudav.sem_video">Aún no hay vídeo tutorial configurado (HELP_VIDEO_URL al inicio de ajuda_video_c.lua).</t>
+    <t id="ajudav.dica">Haz clic en un capítulo para saltar a ese momento del vídeo. El ratón y la rueda funcionan dentro del reproductor.</t>
+
+    <t id="binds.save">Guardar (/sw)</t>
+    <t id="binds.warp">Cargar (/lw)</t>
+    <t id="binds.del">Borrar (/dw)</t>
+    <t id="binds.priv">Privado (/privado)</t>
+    <t id="binds.autotap">Auto-Tap de moto</t>
+    <t id="binds.objinv">Objetos invisibles</t>
+    <t id="binds.hideply">Ocultar jugadores</t>
+    <t id="binds.transply">Jugadores transparentes</t>
+    <t id="binds.replay">Grabar replay</t>
+    <t id="binds.stopghost">Detener Ghost</t>
+    <t id="binds.galeria">Abrir Galería de Replays</t>
+    <t id="binds.freecam">Freecam + Teletransporte</t>
+    <t id="binds.reparar">Reparar / Enderezar vehículo</t>
+    <t id="binds.nitro">Instalar / Recargar nitro</t>
+    <t id="binds.motor">Motor encendido / apagado</t>
+    <t id="ferr.freecam_on">Freecam activa: WASD mueve, SHIFT acelera, ALT frena. Pulsa la tecla otra vez para teletransportarte aquí.</t>
+    <t id="ferr.freecam_off">Teletransportado a la posición de la cámara.</t>
+    <t id="ferr.freecam_bloq">Freecam no disponible ahora (replay, /watch o cámara del editor).</t>
+    <t id="ferr.freecam_passageiro">Freecam no disponible como pasajero.</t>
+    <t id="ferr.sem_veiculo">Debes estar conduciendo un vehículo.</t>
+    <t id="ferr.reparado">Vehículo reparado y enderezado.</t>
+    <t id="ferr.nitro_ok">Nitro instalado y recargado.</t>
+    <t id="ferr.nitro_nao">Este vehículo no admite nitro.</t>
+    <t id="ferr.motor_on">Motor encendido.</t>
+    <t id="ferr.motor_off">Motor apagado.</t>
+    <t id="binds.escutando">... Pulsa una tecla ...</t>
+    <t id="binds.nenhuma">NINGUNA</t>
+    <t id="binds.autotap_segurar">MODO AUTO-TAP: MANTENER</t>
+    <t id="binds.autotap_alternar">MODO AUTO-TAP: ALTERNAR</t>
+    <t id="binds.hud_on">HUD VELOCÍMETRO: ON</t>
+    <t id="binds.hud_off">HUD VELOCÍMETRO: OFF</t>
+    <t id="binds.camlw_on">REAJUSTE DE CÁMARA EN /LW: ON</t>
+    <t id="binds.camlw_off">REAJUSTE DE CÁMARA EN /LW: OFF</t>
+    <t id="binds.min_camlw">REAJUSTE DE CÁMARA EN /LW</t>
+    <t id="binds.min_tip_camlw">ON: cuando /lw suelta el vehículo la cámara vuelve detrás de él</t>
+    <t id="binds.rastro_on">RASTRO 3D DEL GHOST: ON</t>
+    <t id="binds.rastro_off">RASTRO 3D DEL GHOST: OFF</t>
+    <t id="binds.min_rastro">RASTRO 3D DEL GHOST</t>
+    <t id="binds.min_tip_rastro">ON: el Ghost dibuja una línea 3D con el recorrido exacto que hizo</t>
+    <t id="binds.som_on">SONIDO UI: ON</t>
+    <t id="binds.som_off">SONIDO UI: OFF</t>
+    <t id="binds.min_somui">SONIDO UI</t>
+    <t id="binds.min_tip_somui">ON: efectos de sonido del menú (abrir, cerrar, hover, clic, éxito, alerta)</t>
+    <t id="binds.restaurar">RESTAURAR VALORES</t>
+    <t id="binds.aplicar">APLICAR Y GUARDAR TECLAS</t>
+    <t id="binds.min_autotap">MODO AUTO-TAP</t>
+    <t id="binds.min_segurar">MANTENER</t>
+    <t id="binds.min_alternar">ALTERNAR</t>
+    <t id="binds.min_hud">HUD VELOCÍMETRO</t>
+    <t id="binds.min_ligado">ON</t>
+    <t id="binds.min_desligado">OFF</t>
+    <t id="binds.min_tip_autotap">Mantener la tecla o alternarla</t>
+    <t id="binds.min_tip_hud">Mostrar / ocultar el velocímetro</t>
+
+    <!-- ============ HUD VELOCÍMETRO (chat) ============ -->
+    <t id="hud.msg_ativado">#00ff00[HUD] #ffffffVelocímetro del hub ACTIVADO.</t>
+    <t id="hud.msg_desativado">#ff0000[HUD] #ffffffVelocímetro del hub DESACTIVADO.</t>
+    <t id="hud.msg_generico">#ff9900[HUD] #ffffffHUD/velocímetro genérico en ejecución: #ffff00{lista}#ffffff. Recibió la señal hideHud; si aún se superpone, pide a un admin que lo detenga.</t>
+
+    <!-- ============ MODO ESPECTADOR (/watch) ============ -->
+    <t id="watch.assistindo">OBSERVANDO:</t>
+    <t id="watch.espectadores">ESPECTADORES ({n}):</t>
+    <t id="watch.dica">[BACKSPACE] o /watch para salir  •  /copiarsave para copiar su save</t>
+
+    <!-- ============ AYUDA ============ -->
+    <t id="ajuda.titulo">AYUDA  ·  COMANDOS</t>
+    <t id="ajuda.entendi">ENTENDIDO</t>
+    <t id="ajuda.texto">
+        <l>--- SAVES Y WARPS ---</l>
+        <l>GUARDAR: /save o /sw</l>
+        <l>CARGAR: /warp o /lw</l>
+        <l>BORRAR: /delwarp o /dw</l>
+        <l/>
+        <l>--- RANURAS FIJAS DE ENTRENAMIENTO (requiere iniciar sesión) ---</l>
+        <l>/sw 1 a /sw 5 -&gt; guarda posición, rotación, velocidad y vehículo en esa ranura.</l>
+        <l>/lw 1 a /lw 5 -&gt; vuelve a la ranura. Se guardan en tu cuenta, aunque el servidor se reinicie. /sw y /lw sin número funcionan como siempre.</l>
+        <l/>
+        <l>PRIVADO: /privado</l>
+        <l/>
+        <l>VEHÍCULOS: /cv, /del, /gm</l>
+        <l/>
+        <l>En el Modo Juego (dimensión 0) /sw solo guarda con el vehículo PARADO (hasta 5 km/h) y tocando el suelo. El staff (Admin / SuperModerator / Moderator) puede guardar libremente.</l>
+        <l/>
+        <l>--- MODO ESPECTADOR (/watch) ---</l>
+        <l>/watch [id o parte del nombre] -&gt; observa al jugador (la cámara lo sigue). También con el botón OBSERVAR (WATCH) del F7, con el jugador seleccionado en la lista.</l>
+        <l>Backspace o /watch (sin nada) -&gt; sale y te devuelve exactamente donde estabas, en el mismo vehículo. Mientras observas quedas aparcado (congelado, invisible y sin colisión).</l>
+        <l>/copiarsave -&gt; mientras observas, copia el save del jugador que estás viendo (o /copiarsave [id o nombre] en cualquier momento).</l>
+        <l>Respeta el MI WARP: CERRADO del jugador. En el Modo Juego debes estar parado (hasta 3 km/h) y en el suelo para empezar a observar (el staff no tiene esos límites).</l>
+        <l/>
+        <l>--- HUD VELOCÍMETRO (/stanthud) ---</l>
+        <l>Velocímetro opcional en la esquina inferior derecha: KM/H, MPH, marcha/RPM y carga de nitro. Empieza en OFF; actívalo con /stanthud o en CONFIGURACIÓN &gt; HUD VELOCÍMETRO (tu elección se guarda). Activo, oculta los elementos nativos del HUD de GTA para que no se superpongan.</l>
+        <l/>
+        <l>--- CLIMA / HORA (solo en tu juego) ---</l>
+        <l>/timeset [hora]  -&gt; cambia la hora (0-23). Con minutos: /timeset 17:30</l>
+        <l>/w [id]  -&gt; cambia el clima (0-255). Ej.: /w 1</l>
+        <l/>
+        <l>El reloj está CONGELADO (por defecto 12:00): el cielo y las sombras no cambian entre intentos, ideal para grabar clips. La hora/clima elegidos no afectan a otros jugadores.</l>
+        <l/>
+        <l>--- VISUALES DE ENTRENAMIENTO / GRABACIÓN (solo en tu juego) ---</l>
+        <l>[I] Objetos invisibles -&gt; alterna: muestra rampas, paredes y plataformas invisibles del mapa semitransparentes. Al desactivar, vuelven a ser invisibles. Si no aparece nada, usa /objdebug cerca del objeto para ver cómo lo oculta el mapa.</l>
+        <l/>
+        <l>[O] Ocultar jugadores -&gt; los otros jugadores y sus vehículos DESAPARECEN de tu pantalla (sin sonido de motor, humo, luces, nitro, sombra ni nombre), ideal para grabar clips limpios.</l>
+        <l/>
+        <l>[K] Jugadores transparentes -&gt; los otros jugadores y vehículos se vuelven FANTASMAS semitransparentes (sin ver el interior del coche a través de la carrocería), ideal para entrenar en grupo sin tapar la pista.</l>
+        <l/>
+        <l>O y K se sustituyen: activar uno desactiva el otro. Pulsar la misma tecla otra vez devuelve todo a la normalidad. Tú y tu vehículo nunca se ven afectados. Las teclas se cambian en CONFIGURACIÓN y no funcionan con el chat o el cursor abiertos.</l>
+        <l/>
+        <l>--- REPLAY SEGMENTADO ---</l>
+        <l>[F10] Grabar replay -&gt; conduciendo un vehículo, empieza a grabar tus controles. Cada SAVE (/sw) se vuelve un checkpoint; cada WARP (/lw) borra el intento fallido y rebobina la grabación hasta el save, sin cortes: al final solo queda el recorrido limpio.</l>
+        <l>Pulsa F10 otra vez para terminar: ponle un nombre y elige GUARDAR LOCAL (.CSV), GUARDAR Y PUBLICAR EN LA GALERÍA (todo el staff puede verlo) o DESCARTAR.</l>
+        <l/>
+        <l>--- GALERÍA Y REPRODUCTOR (/replays, el botón REPLAYS o la tecla F4) ---</l>
+        <l>[F4] Abrir Galería de Replays -&gt; abre/cierra la galería directamente, sin pasar por el F7 (cierra el menú F7 si está abierto). La tecla se cambia en CONFIGURACIÓN &gt; Abrir Galería de Replays y no funciona con el chat, la consola o un campo de texto activos.</l>
+        <l>Filtra por Mis Replays (local) o Galería Pública, busca por nombre/creador/vehículo y usa VER (o doble clic), PUBLICAR o BORRAR.</l>
+        <l>En el reproductor: Espacio = reproducir/pausa, Flechas = -3s/+3s, clic en la barra para saltar, botones 0.1x a 4x, LOOP, K = cámara SEGUIR/FLYCAM, H = ocultar la interfaz, ESC o Backspace = salir.</l>
+        <l>SEGUIR: cámara nativa de GTA siguiendo el coche del replay (no atraviesa rampas). Oculta la UI (H) para girar con el ratón; V cambia la distancia.</l>
+        <l>FLYCAM: WASD mueve, Q/E baja/sube, Shift rápido, Ctrl lento, la rueda cambia la velocidad. Con la interfaz oculta, el ratón gira la cámara sin mantener ningún botón.</l>
+        <l>El reproductor aplica la hora y el clima de la grabación y restaura los tuyos al salir.</l>
+        <l/>
+        <l>--- MODO GHOST (competir contra un replay) ---</l>
+        <l>En la galería, elige el Modo Ghost y pulsa COMPETIR CONTRA (GHOST): sigues conduciendo mientras un coche translúcido repite el recorrido en la pista.</l>
+        <l>Sincronizar con Warp + Loop: el ghost reinicia en cada warp (/lw), así salís juntos.</l>
+        <l>Solo Loop continuo: el ghost corre sin parar, ignorando los warps.</l>
+        <l>Tramo A-B: marca A y B en el reproductor de replay (tecla L / botón A-B), sal de él e inicia el Ghost de ese mismo replay: se repite solo dentro de A-B, siempre reiniciando en A (y la Sincronización empieza en A).</l>
+        <l>Rastro 3D: el Ghost dibuja su recorrido exacto como una línea 3D (actívalo en la galería o en F7 &gt; Configuración).</l>
+        <l>Para detenerlo: tecla L (configurable en CONFIGURACIÓN &gt; Detener Ghost), /stopghost o DETENER GHOST en la galería.</l>
+    </t>
+
+    <!-- ============ GALERÍA DE REPLAYS ============ -->
+    <t id="galeria.titulo">GALERÍA DE REPLAYS</t>
+    <t id="galeria.lbl_categoria">Categoría</t>
+    <t id="galeria.lbl_pesquisar">Buscar</t>
+    <t id="galeria.lbl_criador">Creador</t>
+    <t id="galeria.lbl_ordenar">Ordenar por</t>
+    <t id="galeria.lbl_ghost">Modo Ghost</t>
+    <t id="galeria.cat_todos">Todos</t>
+    <t id="galeria.cat_local">Mis Replays (Local .csv)</t>
+    <t id="galeria.cat_geral">Galería Pública (Servidor)</t>
+    <t id="galeria.cat_rascunhos">Borradores (TAS)</t>
+    <t id="galeria.cat_publicados">Locales (Ya publicados)</t>
+    <t id="galeria.todos_criadores">Todos los creadores</t>
+    <t id="galeria.ordem_recentes">Más recientes</t>
+    <t id="galeria.ordem_antigos">Más antiguos</t>
+    <t id="galeria.ordem_maior">Más largos</t>
+    <t id="galeria.ordem_menor">Más cortos</t>
+    <t id="galeria.ordem_nome">Nombre (A-Z)</t>
+    <t id="galeria.ghost_sync">Sincronizar con Warp + Loop</t>
+    <t id="galeria.ghost_loop">Solo Loop continuo</t>
+    <t id="galeria.col_nome">Nombre del replay</t>
+    <t id="galeria.col_criador">Creador</t>
+    <t id="galeria.col_veiculo">Vehículo</t>
+    <t id="galeria.col_duracao">Duración</t>
+    <t id="galeria.col_tipo">Tipo</t>
+    <t id="galeria.col_origem">Origen</t>
+    <t id="galeria.tipo_1take">1-Take</t>
+    <t id="galeria.tipo_tas_1">TAS (1)</t>
+    <t id="galeria.tipo_tas_n">TAS ({n})</t>
+    <t id="galeria.origem_local">Local</t>
+    <t id="galeria.origem_local_pub">Local (publicado #{id})</t>
+    <t id="galeria.sufixo_rascunho">(Borrador)</t>
+    <t id="confirma.titulo">NOMBRE DUPLICADO</t>
+    <t id="confirma.duplicado">Ya existe un replay llamado '{nome}'. ¿Guardar de todos modos como '{novo}'?</t>
+    <t id="confirma.sim">SÍ</t>
+    <t id="confirma.nao">NO</t>
+    <t id="galeria.origem_rascunho">Borrador (TAS)</t>
+    <t id="galeria.origem_sessoes">· {n} ses.</t>
+    <t id="galeria.origem_geral">Pública #{id}</t>
+    <t id="galeria.origem_meu">(mío)</t>
+    <t id="galeria.correr_ghost">COMPETIR CONTRA (GHOST)</t>
+    <t id="galeria.gravar_fila">● GRABAR COLA</t>
+    <t id="galeria.ghost_fila">Grabar cola (Modo Cine)</t>
+    <t id="player.galeria">GALERÍA (F4)</t>
+    <t id="player.fila_on">COLA: ON</t>
+    <t id="player.fila_off">COLA: OFF</t>
+    <t id="rmsg.fila_concluida">#00ff00¡Grabación de la cola terminada!</t>
+    <t id="galeria.parar_ghost">DETENER GHOST</t>
+    <t id="galeria.rastro_on">RASTRO 3D: ON</t>
+    <t id="galeria.rastro_off">RASTRO 3D: OFF</t>
+    <t id="galeria.min_tip_rastro_on">Rastro 3D del Ghost: ON (clic para apagar)</t>
+    <t id="galeria.min_tip_rastro_off">Rastro 3D del Ghost: OFF (clic para encender)</t>
+    <t id="galeria.assistir">VER REPLAY</t>
+    <t id="galeria.publicar">PUBLICAR EN LA GALERÍA</t>
+    <t id="galeria.continuar">CONTINUAR GRABACIÓN</t>
+    <t id="galeria.clonar">CLONAR A BORRADOR</t>
+    <t id="galeria.juntar">UNIR REPLAYS</t>
+    <t id="galeria.deletar">BORRAR</t>
+    <t id="galeria.confirmar_delete">¿CONFIRMAR BORRADO?</t>
+    <t id="galeria.atualizar">ACTUALIZAR LISTA</t>
+    <t id="galeria.renomear">RENOMBRAR</t>
+    <t id="galeria.exportar">EXPORTAR .CSV</t>
+    <t id="galeria.fechar">CERRAR</t>
+    <t id="galeria.copiar_dica">Copia la ruta de la carpeta de replays para abrirla en Windows (Win+R + Ctrl+V)</t>
+    <t id="galeria.min_assistir">VER</t>
+    <t id="galeria.min_continuar">CONTINUAR</t>
+    <t id="galeria.min_tip_assistir">Ver replay (doble clic en la lista)</t>
+    <t id="galeria.min_tip_continuar">Continuar la grabación desde este replay</t>
+    <t id="galeria.min_tip_ghost">Competir contra el Ghost</t>
+    <t id="galeria.min_tip_fila">Grabar cola (Modo Cine)</t>
+    <t id="galeria.min_tip_clonar">Clonar a borrador</t>
+    <t id="galeria.min_tip_juntar">Unir replays</t>
+    <t id="galeria.min_tip_publicar">Publicar en la Galería Pública</t>
+    <t id="galeria.min_tip_renomear">Renombrar</t>
+    <t id="galeria.min_tip_exportar">Exportar .csv</t>
+    <t id="galeria.min_tip_copiar">Copiar la ruta de la carpeta de replays</t>
+    <t id="galeria.min_tip_atualizar">Actualizar lista</t>
+    <t id="galeria.min_tip_deletar">Borrar</t>
+    <t id="galeria.min_tip_confirmar_delete">Haz clic de nuevo para confirmar</t>
+    <t id="galeria.min_tip_fechar">Cerrar</t>
+    <t id="galeria.msg_copiado">¡Ruta de la carpeta copiada! Pulsa Win+R y Ctrl+V en Windows para abrirla.</t>
+    <t id="galeria.msg_pasta">#aaaaaaCarpeta: #ffffff{pasta}</t>
+    <t id="galeria.st_copiado">Ruta de la carpeta de replays copiada (Win+R + Ctrl+V).</t>
+    <t id="galeria.st_copiar_falhou">No se pudo copiar al portapapeles.</t>
+    <t id="galeria.st_exportado">Exportado: {arquivo}</t>
+    <t id="galeria.st_falha_exportar">Fallo al exportar: {erro}</t>
+    <t id="galeria.msg_exportado">#ff3333[Replay] #00ff00Exportado: #ffffff{arquivo}</t>
+    <t id="galeria.msg_no_pc">#aaaaaaEn tu PC: #ffffff{caminho}</t>
+    <t id="galeria.st_contagem">{total} replays  ({locais} locales, {rascunhos} borradores, {geral} en la Galería Pública)</t>
+    <t id="galeria.st_selecione">Selecciona un replay en la lista.</t>
+    <t id="galeria.st_nao_encontrado">Archivo no encontrado: {arquivo}</t>
+    <t id="galeria.st_aguarde_download">Espera a que termine la descarga actual.</t>
+    <t id="galeria.st_baixando">Descargando el replay #{id} de la Galería Pública...</t>
+    <t id="galeria.st_falha_download">Fallo en la descarga: {erro}</t>
+    <t id="galeria.st_rascunho_nao_publica">Los borradores no se pueden publicar: continúalo y guárdalo como REPLAY FINAL.</t>
+    <t id="galeria.st_ja_na_geral">Este replay ya está en la Galería Pública.</t>
+    <t id="galeria.st_ja_publicado">Este replay ya fue publicado (#{id}).</t>
+    <t id="galeria.st_enviando">Enviando a la Galería Pública...</t>
+    <t id="galeria.st_so_criador_deletar">Solo el creador o un moderador puede borrar este replay.</t>
+    <t id="galeria.st_confirmar_delete">Pulsa BORRAR otra vez para confirmar: {nome}</t>
+    <t id="galeria.st_local_deletado">Replay local borrado: {nome}</t>
+    <t id="galeria.st_deletando">Borrando de la Galería Pública...</t>
+    <t id="galeria.st_deletado_geral">Replay #{id} borrado de la Galería Pública.</t>
+    <t id="galeria.st_nao_deletar">No se pudo borrar: {erro}</t>
+    <t id="galeria.st_selecione_rascunho">Selecciona un borrador (Categoría: Borradores (TAS)).</t>
+    <t id="galeria.st_nao_continuar">No se pudo continuar: {erro}</t>
+    <t id="galeria.st_so_local_clonar">Selecciona un replay final local (Categoría: Mis Replays) para clonar.</t>
+    <t id="galeria.st_nao_clonar">No se pudo clonar: {erro}</t>
+    <t id="galeria.st_clonado">"{nome}" clonado a borrador: {arquivo} (el replay final quedó intacto).</t>
+    <t id="galeria.st_so_criador_renomear">Solo el creador o un admin puede renombrar este replay.</t>
+    <t id="galeria.st_renomeando">Renombrando el replay #{id} en la Galería Pública...</t>
+    <t id="galeria.st_renomeado_local">Renombrado a: {nome}  ({arquivo})</t>
+    <t id="galeria.st_renomeado_geral">Replay #{id} renombrado a: {nome}</t>
+    <t id="galeria.st_nao_renomear">No se pudo renombrar: {erro}</t>
+    <t id="galeria.st_nao_juntar">No se pudo unir: {erro}</t>
+    <t id="galeria.st_juntado">Replays unidos: {nome} ({arquivo}), distancia de la unión {dist} m. Los originales quedaron intactos.</t>
+
+    <!-- ============ RENOMBRAR REPLAY ============ -->
+    <t id="renomear.titulo">RENOMBRAR REPLAY</t>
+    <t id="renomear.dica">Nuevo nombre (se eliminan los caracteres \ / : * ? " &lt; &gt; |)</t>
+    <t id="renomear.confirmar">CONFIRMAR</t>
+    <t id="renomear.cancelar">CANCELAR</t>
+    <t id="galeria.excluir_titulo">BORRAR REPLAY</t>
+    <t id="galeria.excluir_pergunta">¿Borrar "{nome}"?</t>
+    <t id="galeria.excluir_sim">SÍ (Enter)</t>
+    <t id="galeria.excluir_nao">NO (ESC)</t>
+    <t id="renomear.invalido">Escribe un nombre válido.</t>
+
+    <!-- ============ UNIR REPLAYS ============ -->
+    <t id="juntar.titulo">UNIR REPLAYS</t>
+    <t id="juntar.parte1">Parte 1 (inicio): {nome}  ({dur})</t>
+    <t id="juntar.lbl_parte2">Elige la Parte 2 (continuación):</t>
+    <t id="juntar.lbl_nome">Nombre del nuevo replay:</t>
+    <t id="juntar.confirmar">UNIR</t>
+    <t id="juntar.cancelar">CANCELAR</t>
+    <t id="juntar.sem_candidatos">No hay otro replay disponible para ser la Parte 2.</t>
+    <t id="juntar.selecione_p2">Selecciona el replay de la Parte 2 en la lista.</t>
+    <t id="juntar.nome_invalido">Escribe un nombre válido para el nuevo replay.</t>
+    <t id="juntar.baixando">Descargando la Parte 2 (replay #{id}) de la Galería Pública...</t>
+    <t id="juntar.p1">Parte 1</t>
+    <t id="juntar.p2">Parte 2</t>
+
+    <!-- ============ GRABACIÓN (HUD "REC") ============ -->
+    <t id="rec.gravando">Grabando controles</t>
+    <t id="rec.pausado">Grabación en pausa</t>
+    <t id="rec.rascunho_pronto">Borrador cargado: ACELERA (o /lw) para continuar</t>
+    <t id="rec.rascunho_carregando">Cargando borrador...</t>
+    <t id="rec.inputs">Controles: {n}</t>
+    <t id="rec.tempo">Tiempo: {t}</t>
+    <t id="rec.checkpoint">CHECKPOINT {n}  {t}</t>
+    <t id="rec.rewind">REBOBINAR -{n} frames  -&gt;  {t}</t>
+    <t id="rec.continuando">CONTINUANDO  {t}</t>
+    <t id="selo.um_take">1-Take</t>
+    <t id="selo.tas_1">TAS (1 warp)</t>
+    <t id="selo.tas_n">TAS ({n} warps)</t>
+
+    <!-- ============ GUARDAR REPLAY ============ -->
+    <t id="salvar.titulo">GUARDAR REPLAY</t>
+    <t id="salvar.nome">Nombre del replay</t>
+    <t id="salvar.selo">Sello: {selo}</t>
+    <t id="salvar.corte">Borrador: corte en el checkpoint {n} ({t})</t>
+    <t id="salvar.indisponivel">Borrador no disponible (no hay /sw en el coche)</t>
+    <t id="salvar.final">GUARDAR REPLAY FINAL</t>
+    <t id="salvar.publicar">GUARDAR FINAL Y PUBLICAR</t>
+    <t id="salvar.rascunho">GUARDAR BORRADOR (CONTINUAR DESPUÉS)</t>
+    <t id="salvar.atualizar_rascunho">ACTUALIZAR BORRADOR "{nome}"</t>
+    <t id="salvar.novo_rascunho">GUARDAR COMO NUEVO BORRADOR</t>
+    <t id="salvar.aviso_mesmo_nome">Mismo nombre que el borrador base: se ACTUALIZARÁ. Cambia el nombre para crear otro.</t>
+    <t id="salvar.aviso_nome_novo">Nombre distinto: será un borrador NUEVO; el base "{nome}" queda intacto.</t>
+    <t id="salvar.aviso_copia">Continuación de "{nome}": al guardar se crean archivos NUEVOS; el original queda intacto.</t>
+    <t id="salvar.descartar">DESCARTAR</t>
+
+    <!-- ============ REPRODUCTOR DE REPLAY ============ -->
+    <t id="player.dica_suave">SEGUIR suave (por defecto)  |  V: SEGUIR GTA (capó/cinemática...)  |  Botón de cámara: todos los modos  |  H: ocultar UI para girar con el ratón  |  K: cámara libre  |  Espacio: reproducir/pausa  |  Flechas: -3s/+3s  |  Shift+Flechas: saves  |  L: loop A-B</t>
+    <t id="player.dica_follow">SEGUIR GTA (cámara nativa)  |  V: vista (capó/cerca/normal/lejos/cinemática)  |  Botón de cámara: todos los modos  |  H: ocultar UI para girar con el ratón  |  K: cámara libre  |  Espacio: reproducir/pausa  |  Flechas: -3s/+3s  |  Shift+Flechas: saves  |  L: loop A-B</t>
+    <t id="player.dica_fly">WASD: mover  |  Q/E: bajar/subir  |  Shift: rápido  |  Ctrl: lento  |  Rueda: zoom de lente (FOV)  |  Botón derecho + ratón: mirar  |  K: seguir el coche</t>
+    <t id="player.dica_orbital">Cámara orbital  |  Botón derecho + ratón (o UI oculta): girar 360°  |  Rueda: acercar/alejar (2 a 35 m)  |  K: cámara libre  |  Espacio: reproducir/pausa  |  Flechas: -3s/+3s</t>
+    <t id="player.orbital">ORBITAL (ZOOM)</t>
+    <t id="player.vista_capo">Capó (1ª persona)</t>
+    <t id="player.vista_perto">Cerca</t>
+    <t id="player.vista_media">Normal</t>
+    <t id="player.vista_longe">Lejos</t>
+    <t id="player.vista_cine">Cinemática</t>
+    <t id="player.vista_aviso">Vista: {modo}</t>
+    <t id="player.cam_ind_follow">SEGUIR GTA · V: {modo}</t>
+    <t id="player.cam_ind_suave">SEGUIR (suave) · V: SEGUIR GTA</t>
+    <t id="player.cam_ind_orbital">ORBITAL · {m} m</t>
+    <t id="player.cam_ind_fly">CÁMARA LIBRE · FOV {fov}°</t>
+    <t id="player.sair">SALIR (ESC)</t>
+    <t id="player.continuar_daqui">CONTINUAR DESDE AQUÍ</t>
+    <t id="player.corte_dica">Editor de cortes: recorta los extremos y elimina tramos</t>
+    <t id="player.prev_dica">Replay anterior de la lista  ([  o  RePág)</t>
+    <t id="player.next_dica">Siguiente replay de la lista  (]  o  AvPág)</t>
+    <t id="player.prev_vazio">Primer replay de la lista</t>
+    <t id="player.next_vazio">Último replay de la lista</t>
+    <t id="rmsg.playlist_carregando">#ffaa00Cargando replay {n}/{total}...</t>
+    <t id="rmsg.playlist_aguarde">#ffaa00Espera: otro replay se está descargando/cargando.</t>
+    <t id="rmsg.playlist_erro">#ff0000No se pudo abrir el replay de la lista: {erro}</t>
+    <t id="player.corte_inicio">[ INICIO</t>
+    <t id="player.corte_fim">FIN ]</t>
+    <t id="player.corte_salvar">APLICAR CORTE</t>
+    <t id="player.corte_cancelar">CANCELAR</t>
+    <t id="player.corte_faixa">Corte: {ini} → {fim}  ·  {n} tramo(s) eliminado(s)  ·  final {dur}s</t>
+    <t id="player.corte_trecho">+ TRAMO</t>
+    <t id="player.corte_trecho_dica">Crea un tramo a eliminar en el cabezal: arrastra las asas rojas (clic derecho en el tramo: quitar)</t>
+    <t id="player.corte_bloco_hover">Tramo eliminado: {a} → {b}  ·  arrastra los bordes  ·  clic derecho: quitar</t>
+    <t id="player.corte_alca_hover">Arrastra para ajustar el corte</t>
+    <t id="player.aviso_trecho_fora">Coloca el cabezal entre el INICIO y el FIN del corte</t>
+    <t id="player.aviso_trecho_existe">Ya hay un tramo eliminado aquí</t>
+    <t id="player.aviso_trecho_curto">No hay espacio para un tramo aquí</t>
+    <t id="player.aviso_trecho_removido">Tramo de corte deshecho</t>
+    <t id="player.cam_aviso">Cámara: {modo}</t>
+    <t id="player.ocultar">OCULTAR UI (H)</t>
+    <t id="player.follow">SEGUIR</t>
+    <t id="player.follow_gta">SEGUIR GTA (V)</t>
+    <t id="player.flycam">CÁMARA LIBRE (K)</t>
+    <t id="player.loop">LOOP</t>
+    <t id="player.ab">A-B</t>
+    <t id="player.ab_a">A-...</t>
+    <t id="player.ab_dica">Loop A-B (L): 1º marca A  |  2º marca B e inicia el loop  |  3º borra</t>
+    <t id="player.min_fila">COLA</t>
+    <t id="player.min_tip_vel">Velocidad: clic para elegir (Derecho: retroceder)</t>
+    <t id="player.min_tip_ab">Loop A-B (L): marca A, marca B, borra</t>
+    <t id="player.min_tip_loop">Loop continuo</t>
+    <t id="player.min_tip_fila">Grabar cola continua</t>
+    <t id="player.min_tip_ocultar">Ocultar UI (H)</t>
+    <t id="player.min_tip_sair">Salir del replay (ESC)</t>
+    <t id="player.min_tip_play">Reproducir / pausa (Espacio)</t>
+    <t id="player.min_tip_cam">Cámara: {modo}  (Clic: elegir | Derecho: anterior)</t>
+    <t id="player.corte_tip_aplicar">Aplicar corte: guarda una copia _cut (el original queda intacto)</t>
+    <t id="player.corte_tip_cancelar">Cancelar el corte</t>
+    <t id="player.saves_titulo">SAVES DEL REPLAY ({n})</t>
+    <t id="player.saves_item">Save #{n} · {t}</t>
+    <t id="player.saves_tip_ir">Saltar a este save</t>
+    <t id="player.saves_tip_copiar">Copiar este save a tu /sw · /lw</t>
+    <t id="player.saves_fechar">Cerrar la lista de saves</t>
+    <t id="player.min_tip_galeria">Galería de replays (F4)</t>
+    <t id="player.min_tip_cont">Continuar desde aquí: grabar TAS desde este punto</t>
+    <t id="player.min_aj_titulo">ATAJOS DE TECLADO</t>
+    <t id="player.min_aj_fixar">clic en ? para fijar</t>
+    <t id="player.min_aj_soltar">clic en ? para cerrar</t>
+    <t id="player.min_aj_geral">REPRODUCCIÓN</t>
+    <t id="player.min_aj_follow">CÁMARA SEGUIR</t>
+    <t id="player.min_aj_orbital">CÁMARA ORBITAL</t>
+    <t id="player.min_aj_fly">CÁMARA LIBRE</t>
+    <t id="player.min_aj_space_k">Espacio</t>
+    <t id="player.min_aj_space">Reproducir / pausa</t>
+    <t id="player.min_aj_setas_k">Flechas</t>
+    <t id="player.min_aj_setas">Retroceder / avanzar 3 s</t>
+    <t id="player.min_aj_shift_k">Shift + Flechas</t>
+    <t id="player.min_aj_shift">Save anterior / siguiente (/dw /lw)</t>
+    <t id="player.min_aj_l_k">L</t>
+    <t id="player.min_aj_l">Loop A-B (marca A, marca B, borra)</t>
+    <t id="player.min_aj_lista_k">[ ]  RePág AvPág</t>
+    <t id="player.min_aj_lista">Replay anterior / siguiente de la lista</t>
+    <t id="player.min_aj_h_k">H</t>
+    <t id="player.min_aj_h">Ocultar / mostrar la UI</t>
+    <t id="player.min_aj_k_k">K</t>
+    <t id="player.min_aj_k">Alternar cámara libre</t>
+    <t id="player.min_aj_esc_k">ESC</t>
+    <t id="player.min_aj_esc">Salir del replay</t>
+    <t id="player.min_aj_v_k">V</t>
+    <t id="player.min_aj_v">SEGUIR GTA: capó / cerca / normal / lejos / cinemática</t>
+    <t id="player.min_aj_girar_follow_k">H + ratón</t>
+    <t id="player.min_aj_girar_follow">Oculta la UI y gira con el ratón</t>
+    <t id="player.min_aj_girar_orbital_k">Derecho + ratón</t>
+    <t id="player.min_aj_girar_orbital">Girar 360° (o con la UI oculta)</t>
+    <t id="player.min_aj_zoom_orbital_k">Rueda</t>
+    <t id="player.min_aj_zoom_orbital">Acercar / alejar (2 a 35 m)</t>
+    <t id="player.min_aj_wasd_k">WASD</t>
+    <t id="player.min_aj_wasd">Mover</t>
+    <t id="player.min_aj_qe_k">Q / E</t>
+    <t id="player.min_aj_qe">Bajar / subir</t>
+    <t id="player.min_aj_vel_fly_k">Shift / Ctrl</t>
+    <t id="player.min_aj_vel_fly">Rápido / lento</t>
+    <t id="player.min_aj_fov_fly_k">Rueda</t>
+    <t id="player.min_aj_fov_fly">Zoom de lente (FOV)</t>
+    <t id="player.min_aj_olhar_fly_k">Derecho + ratón</t>
+    <t id="player.min_aj_olhar_fly">Mirar alrededor</t>
+    <t id="player.aviso_ab_a">Punto A en {t}  -  pulsa L otra vez para marcar B</t>
+    <t id="player.aviso_ab_on">Loop A-B activo: {a} → {b}</t>
+    <t id="player.aviso_ab_off">Loop A-B desactivado</t>
+    <t id="player.aviso_ab_curto">Tramo demasiado corto: avanza un poco antes de marcar B</t>
+    <t id="player.aviso_save">Save {n}/{total}  ({t})</t>
+    <t id="player.aviso_sem_saves">Este replay no tiene saves en la línea de tiempo</t>
+    <t id="player.aviso_primeiro_save">No hay save antes de este punto</t>
+    <t id="player.aviso_ultimo_save">No hay save después de este punto</t>
+    <t id="player.marcador">Save #{n} ({t})</t>
+    <t id="player.cont_exato">DESDE EL MOMENTO EXACTO</t>
+    <t id="player.cont_save">DESDE EL ÚLTIMO SAVE (#{n} - {t})</t>
+
+    <!-- ============ TARJETA DEL GHOST ============ -->
+    <t id="ghost.modo_sync">Sincronizar con Warp</t>
+    <t id="ghost.modo_loop">Loop</t>
+    <t id="ghost.trecho_ab">A-B {a} → {b}</t>
+    <t id="ghost.sair_tecla">Pulsa {tecla} o /stopghost para salir</t>
+    <t id="ghost.sair">/stopghost para salir</t>
+    <t id="ghost.aguardando">ESPERANDO A QUE ACELERES...</t>
+
+    <t id="menu.a_pe">A pie</t>
+
+    <!-- ============ MENSAJES DE REPLAY (client) ============ -->
+    <t id="rmsg.limite_tempo">#ffaa00Límite de 30 minutos alcanzado: grabación terminada.</t>
+    <t id="rmsg.precisa_veiculo">#ff0000Debes estar conduciendo un vehículo para empezar a grabar.</t>
+    <t id="rmsg.gravando">#00ff00¡Grabando! #ffffffSave (/sw) = checkpoint, Warp (/lw) = descarta el intento. Pulsa la tecla otra vez para terminar.</t>
+    <t id="rmsg.vazia">Grabación vacía: nada que guardar.</t>
+    <t id="rmsg.movidos">#aaaaaa{n} replay(s) antiguo(s) movido(s) a replays/finais/.</t>
+    <t id="rmsg.erro_criar_arquivo">#ff0000No se pudo crear el archivo {arquivo}</t>
+    <t id="rmsg.salvo">#00ff00Guardado: #ffffff{arquivo} #aaaaaa({frames} frames, {kb} KB, {selo})</t>
+    <t id="rmsg.rascunho_salvo">#00ff00Borrador guardado: #ffffff{arquivo} #aaaaaa({frames} frames, {kb} KB, {selo})</t>
+    <t id="rmsg.recuperado">#ffaa00Se interrumpió una grabación anterior: la copia de seguridad se convirtió en el borrador #ffffff{nome} #ffaa00(/replays &gt; Borradores (TAS)).</t>
+    <t id="rmsg.aguarde_envio">#ffaa00Espera a que termine el envío anterior.</t>
+    <t id="rmsg.grande_demais">#ff0000Replay demasiado grande para publicar (máx. 16 MB). Solo se guardó localmente.</t>
+    <t id="rmsg.enviando">Enviando a la Galería Pública... #aaaaaa({kb} KB)</t>
+    <t id="rmsg.publicado">#00ff00¡Publicado en la Galería Pública! #aaaaaa(ID {id})</t>
+    <t id="rmsg.falha_publicar">#ff0000Fallo al publicar: #ffffff{erro}</t>
+    <t id="rmsg.digite_nome">#ff0000Escribe un nombre para el replay.</t>
+    <t id="rmsg.base_continua">#aaaaaaEl borrador base #ffffff{nome} #aaaaaasigue en la Galería (Borradores (TAS)) para grabar otros stunts.</t>
+    <t id="rmsg.novo_rascunho">#aaaaaaNuevo borrador creado; el borrador base #ffffff{nome} #aaaaaaquedó intacto.</t>
+    <t id="rmsg.frames_fora">#aaaaaa{n} frames tras el último checkpoint quedaron fuera.</t>
+    <t id="rmsg.como_continuar">Para continuar: #ffff00/replays#ffffff &gt; Categoría #ffff00Borradores (TAS)#ffffff &gt; CONTINUAR GRABACIÓN.</t>
+    <t id="rmsg.descartada">Grabación descartada.</t>
+    <t id="rmsg.confirmar_fechar">#ffaa00Pulsa ✕ otra vez para DESCARTAR la grabación (o guárdala antes).</t>
+    <t id="rmsg.finalizada">Grabación terminada: {frames} frames, {tempo}, {checkpoints} checkpoints, {selo}.</t>
+    <t id="rmsg.erro_continuar">#ff0000No se pudo continuar el borrador: #ffffff{erro}</t>
+    <t id="rmsg.continuar_daqui">#00ff00Replay cortado en #ffffff{t}#00ff00: todo lo posterior se descartó. Este punto es el checkpoint #{n} (/lw vuelve a él; {saves} save(s) anterior(es) conservado(s), /dw retrocede por ellos).</t>
+    <t id="rmsg.continuar_save">#00ff00Continuando desde #ffffffSave #{n}#00ff00 ({t}): todo lo posterior se descartó. {saves} save(s) cargado(s) en la línea de tiempo (/lw vuelve a él, /dw retrocede por los anteriores).</t>
+    <t id="rmsg.cont_sem_save">#ffaa00No hay save antes de este punto: continuando desde el momento exacto.</t>
+    <t id="rmsg.nav_save">#ff9900Save #{n}#ffffff/{total} #aaaaaa({t})</t>
+    <t id="rmsg.nav_sem_saves">#aaaaaaEste replay no tiene saves marcados en la línea de tiempo.</t>
+    <t id="rmsg.nav_primeiro">#aaaaaaNo hay save antes de este punto (/lw va al siguiente).</t>
+    <t id="rmsg.nav_ultimo">#aaaaaaNo hay save después de este punto (/dw vuelve al anterior).</t>
+    <t id="rmsg.tas_lw">#aaaaaa/lw (TAS): de vuelta al checkpoint #ffffff{cp}#aaaaaa ({t}). Los frames posteriores se cortaron.</t>
+    <t id="rmsg.tas_dw">#aaaaaa/dw (TAS): último checkpoint deshecho. De vuelta al checkpoint #ffffff{cp}#aaaaaa ({t}), frames posteriores cortados.</t>
+    <t id="rmsg.tas_dw_primeiro">#ffaa00/dw (TAS): ya estás en el primer checkpoint de esta grabación; volviendo a él.</t>
+    <t id="rmsg.tas_cp_inicio">inicio</t>
+    <t id="rmsg.tas_cp_sem_estado">Ese checkpoint se guardó a pie: no se puede restaurar durante la grabación.</t>
+    <t id="rmsg.corte_salvo">#00ff00Corte guardado como replay final: #ffffff{arquivo} #aaaaaa({ini} → {fim}, {n} tramo(s) eliminado(s), {dur}s). El original quedó intacto.</t>
+    <t id="rmsg.corte_invalido">El INICIO del corte debe estar antes del FIN.</t>
+    <t id="rmsg.corte_curto">El clip cortado debe durar al menos 1 segundo.</t>
+    <t id="rmsg.corte_erro">No se pudo escribir el replay cortado.</t>
+    <t id="rmsg.juntar_ok">#00ff00Replays unidos: #ffffff{nome} #aaaaaa(Parte 1 cortada en {corte}, {descartados} frames descartados, unión a {dist} m, total {dur}s, {saves} saves). Los originales quedaron intactos.</t>
+    <t id="rmsg.juntar_distante">Aviso: el punto más cercano entre las partes está a {dist} m. La transición de ~250 ms puede parecer un teletransporte.</t>
+    <t id="rmsg.tas_repita">#ffaa00La grabación ya había terminado: usa el comando otra vez.</t>
+    <t id="rmsg.continuando">#00ff00Continuando #ffffff{nome} #aaaaaa({frames} frames, {tempo}, sesión {sessao}, {selo})</t>
+    <t id="rmsg.continuando_copia">#aaaaaaEl replay original no se modificará: al guardar se crea un borrador/replay NUEVO.</t>
+    <t id="rmsg.retomada_ultimo_frame">#aaaaaaNo hay checkpoint de reanudación en el archivo: continuando desde el #ffffffúltimo frame#aaaaaa grabado.</t>
+    <t id="rmsg.pronto_checkpoint">#00ff00¡Listo en el checkpoint! #ffffffAcelera para seguir grabando (o /lw para repetir el warp).</t>
+    <t id="rmsg.camera_recusada">#ff0000MTA se negó a apuntar la cámara nativa al coche ghost; se mantiene la FLYCAM.</t>
+    <t id="rmsg.servidor_nao_respondeu">#ff0000El servidor no respondió; replay cancelado.</t>
+    <t id="rmsg.preparando">Preparando el replay...</t>
+    <t id="rmsg.camera_flycam">#ffaa00La cámara nativa no pudo seguir el replay; empezando en FLYCAM.</t>
+    <t id="rmsg.assistindo">Viendo: #ffff00{nome} #aaaaaa(ESC o Backspace para salir)</t>
+    <t id="rmsg.encerrado">Replay cerrado.</t>
+    <t id="rmsg.integridade">Reproducción cancelada: se detectó un cambio externo del vehículo.</t>
+    <t id="rmsg.erro_carro_visivel">No se pudo crear el coche visible del replay.</t>
+    <t id="rmsg.servidor_sem_veiculo">El servidor no pudo crear el vehículo del replay.</t>
+    <t id="rmsg.erro_entrar_veiculo">No se pudo entrar en el vehículo del replay.</t>
+    <t id="rmsg.ja_aberto">#ffaa00Ya hay un replay abierto.</t>
+    <t id="rmsg.finalize_antes_assistir">#ffaa00Termina la grabación (F10) antes de ver un replay.</t>
+    <t id="rmsg.invalido">#ff0000Replay vacío o no válido.</t>
+    <t id="rmsg.carregando">Cargando replay...</t>
+    <t id="rmsg.erro_ler">#ff0000Error al leer el replay: {erro}</t>
+    <t id="rmsg.poucos_frames">#ff0000El replay no tiene suficientes frames.</t>
+    <t id="rmsg.ghost_desligado">Ghost desactivado.</t>
+    <t id="rmsg.feche_replay_ghost">#ffaa00Cierra el replay abierto antes de competir contra un ghost.</t>
+    <t id="rmsg.ghost_ainda_carregando">#ffaa00El ghost aún se está cargando.</t>
+    <t id="rmsg.carregando_ghost">Cargando ghost...</t>
+    <t id="rmsg.ghost_cancelado">#ffaa00Se abrió un replay: ghost cancelado.</t>
+    <t id="rmsg.erro_carro_ghost">#ff0000No se pudo crear el coche ghost.</t>
+    <t id="rmsg.gravando_sem_tp">#ffaa00Grabando (F10): sin teletransporte automático a la salida (arruinaría la grabación).</t>
+    <t id="rmsg.ghost_ativo">#00ff00Ghost activo: #ffffff{nome} #aaaaaa({modo}, /stopghost para detenerlo)</t>
+    <t id="rmsg.ghost_modo_sync">reinicia en cada warp</t>
+    <t id="rmsg.ghost_modo_loop">loop continuo</t>
+    <t id="rmsg.ghost_trecho_ab">#8fd3ffTramo A-B {a} → {b} (marcado en el reproductor de replay)</t>
+    <t id="rmsg.nenhum_ghost">#ffaa00No hay ningún ghost activo.</t>
+    <t id="rmsg.radar_uso">#ffaa00Úsalo mientras se reproduce un replay.</t>
+    <t id="radar.linha">rz replay {rz} | coche de sonido {som} ({estado}) | coche visible {visivel} | tú {voce} | dentro: {dentro} | cámara: {camera}</t>
+    <t id="radar.congelado">CONGELADO</t>
+    <t id="radar.solto">libre</t>
+    <t id="radar.carro_visivel">coche visible</t>
+    <t id="radar.carro_som">coche de sonido</t>
+    <t id="radar.voce">tú</t>
+    <t id="radar.matriz">matriz (flycam)</t>
+
+    <!-- Motivos de error (sin códigos de color) -->
+    <t id="rerro.cp_nenhum">Haz al menos un checkpoint (/sw) durante la grabación para guardar un borrador.</t>
+    <t id="rerro.cp_fora_veiculo">El último checkpoint se hizo fuera de un vehículo: no se puede continuar.</t>
+    <t id="rerro.cp_poucos_frames">El último checkpoint no tiene suficientes frames.</t>
+    <t id="rerro.vazio">replay vacío</t>
+    <t id="rerro.criar">no se pudo crear {arquivo}</t>
+    <t id="rerro.nome_vazio">nombre vacío</t>
+    <t id="rerro.arquivo_invalido">archivo no válido</t>
+    <t id="rerro.aguarde_envio">espera a que termine el envío a la Galería Pública</t>
+    <t id="rerro.nao_encontrado">archivo no encontrado</t>
+    <t id="rerro.cabecalho">cabecera del replay no reconocida</t>
+    <t id="rerro.gravar">no se pudo escribir {arquivo}</t>
+    <t id="rerro.finalize_gravacao">termina la grabación actual (F10) antes de continuar un borrador.</t>
+    <t id="rerro.decida_janela">primero decide sobre la grabación anterior en la ventana GUARDAR REPLAY.</t>
+    <t id="rerro.feche_replay">cierra primero el replay abierto.</t>
+    <t id="rerro.nao_encontrado_arquivo">archivo no encontrado: {arquivo}</t>
+    <t id="rerro.sem_estado">el archivo no tiene estado de reanudación (no es un borrador válido).</t>
+    <t id="rerro.poucos_frames">el borrador no tiene suficientes frames.</t>
+    <t id="rerro.teleporte">el teletransporte no llegó desde el servidor.</t>
+    <t id="rerro.juntar_poucos">{parte} no tiene suficientes frames válidos.</t>
+
+    <!-- ============ MENSAJES DEL SERVIDOR ============ -->
+    <t id="srv.cv_uso">#ff0000[Error] #ffffffUso: /cv [Nombre o ID]</t>
+    <t id="srv.cv_invalido">#ff0000[Error] #ffffffVehículo no válido.</t>
+    <t id="srv.cv_erro_criar">#ff0000[Error] #ffffffNo se pudo crear el vehículo.</t>
+    <t id="srv.cv_pronto">#00ff00[Stunt] #ffffff¡{veiculo} listo!</t>
+    <t id="srv.del_removido">#00ff00[Stunt] #ffffff¡Vehículo eliminado!</t>
+    <t id="srv.del_sem_veiculo">#ff0000[Error] #ffffffNo estás en un vehículo.</t>
+    <t id="srv.erro_veiculo_save">#ff0000[Error] #ffffffNo se pudo crear el vehículo del save.</t>
+    <t id="srv.save_pare">#ff0000[Save] #ffffff¡Detén el vehículo por completo en el suelo antes de guardar la posición!</t>
+    <t id="srv.save_ok">#00ff00[Stunt] #ffffff¡Guardado! Ranura: #ffff00{n}/5</t>
+    <t id="srv.sem_save">#ff0000[Error] #ffffffNo tienes ningún save activo.</t>
+    <t id="srv.del_ultimo">#00ff00[Stunt] #ffffff¡Último save borrado! Quedan: #ffff00{n}/5</t>
+    <t id="srv.del_save">#00ff00[Stunt] #ffffff¡Save borrado!</t>
+    <t id="srv.historico_vazio">#ff0000[Error] #ffffffEl historial está vacío.</t>
+    <t id="srv.warp_aberto">#ffffff[Stunt] Tu warp ahora está: #00ff00ABIERTO</t>
+    <t id="srv.warp_fechado">#ffffff[Stunt] Tu warp ahora está: #ff0000CERRADO</t>
+    <t id="srv.save_nao_encontrado">#ff0000[Error] #ffffffSave no encontrado.</t>
+    <t id="srv.jogador_sem_save">#ff9900[Aviso] #ffffff{nome} aún no tiene save (/sw). Usa OBSERVAR para seguirlo.</t>
+    <t id="srv.save_privado">#ff0000[Error] #ffffffEste jugador hizo privado su save.</t>
+    <t id="srv.save_proprio">#ff0000[Error] #ffffffEse ya es tu save.</t>
+    <t id="srv.save_copiado">#00ff00[Stunt] #ffffff¡Save de #ffff00{nome}#ffffff copiado a tu ranura!</t>
+    <t id="srv.slot_uso_sw">Usa /sw (save normal) o /sw 1 a /sw {max}.</t>
+    <t id="srv.slot_uso_lw">Usa /lw (save normal) o /lw 1 a /lw {max}.</t>
+    <t id="srv.slot_login_sw">Inicia sesión en tu cuenta para usar las ranuras fijas (/sw 1..{max}).</t>
+    <t id="srv.slot_login_lw">Inicia sesión en tu cuenta para usar las ranuras fijas (/lw 1..{max}).</t>
+    <t id="srv.slot_login">Inicia sesión en tu cuenta para usar las ranuras fijas.</t>
+    <t id="srv.slot_vazio">La ranura {slot} está vacía. Guárdala con /sw {slot}.</t>
+    <t id="srv.tas_slot_bloqueado">Mientras grabas un replay, usa /lw (sin número): las ranuras te sacarían de la línea de tiempo.</t>
+    <t id="srv.slot_salvo">#00ff00[Stunt] #ffffffGuardado en la ranura fija #ffff00{slot}#ffffff (permanente). Usa #ffff00/lw {slot}</t>
+    <t id="srv.prefixo_erro">#ff0000[Error]</t>
+    <t id="srv.busca_vazia">Escribe el ID del jugador o parte de su nombre.</t>
+    <t id="srv.busca_varios">Se encontró más de un jugador ({nomes}). Sé más específico o usa el ID.</t>
+    <t id="srv.busca_nenhum">No se encontró ningún jugador conectado que coincida con "{termo}".</t>
+    <t id="srv.copiarsave_uso">#ff0000[Error] #ffffffUsa /copiarsave [id o nombre] (o sin nada mientras observas con /watch).</t>
+    <t id="srv.watch_saia_antes_tp">#ff9900[Watch] #ffffffSal del modo espectador (/watch o Backspace) antes de teletransportarte.</t>
+    <t id="srv.watch_saiu">Saliste del modo espectador.</t>
+    <t id="srv.watch_uso">Usa #ffff00/watch [id o nombre]#ffffff para observar a un jugador.</t>
+    <t id="srv.watch_offline">Ese jugador está desconectado.</t>
+    <t id="srv.watch_nao_encontrado">Jugador no encontrado.</t>
+    <t id="srv.watch_si_mesmo">No puedes observarte a ti mismo.</t>
+    <t id="srv.watch_ja_assistindo">Ya estás observando a #ffff00{nome}#ffffff.</t>
+    <t id="srv.watch_morto">Debes estar vivo para usar /watch.</t>
+    <t id="srv.watch_saia_replay">Sal del replay antes de observar a un jugador.</t>
+    <t id="srv.watch_alvo_replay">{nome} está viendo un replay ahora mismo.</t>
+    <t id="srv.watch_alvo_assistindo">{nome} está observando a otro jugador ahora mismo.</t>
+    <t id="srv.watch_alvo_privado">{nome} tiene su warp #ff0000CERRADO#ffffff: no se puede observar.</t>
+    <t id="srv.watch_pare">¡Detén tu vehículo por completo antes de observar a otro jugador!</t>
+    <t id="srv.watch_inicio">Observando a #ffff00{nome}#ffffff. #aaaaaa[Backspace] o /watch para salir • /copiarsave copia su save.</t>
+    <t id="srv.watch_fim_saiu">El jugador que observabas salió del servidor.</t>
+    <t id="srv.watch_fim_assistindo">{nome} empezó a observar a otro jugador.</t>
+    <t id="srv.watch_fim_replay">{nome} empezó a ver un replay.</t>
+    <t id="srv.watch_fim_privado">{nome} hizo PRIVADO su warp.</t>
+    <t id="srv.watch_cmd_bloqueado">Comando bloqueado en modo espectador. Usa #ffff00/watch#ffffff o #ffff00Backspace#ffffff para salir.</t>
+    <t id="srv.ghost_largada">#00ff00[Ghost] #ffffffEstás en la salida. Usa #ffff00/lw#ffffff para volver aquí en cada intento.</t>
+    <t id="srv.rascunho_largada">#ff3333[Replay] #ffffffBorrador cargado en el último checkpoint. #ffff00Acelera#ffffff para seguir grabando.</t>
+    <t id="srv.pub_anuncio">#ff3333[Replay] #ffffff{criador} publicó #ffff00{nome} #ffffffen la Galería Pública.</t>
+    <t id="srv.pub_indisponivel">galería no disponible en el servidor</t>
+    <t id="srv.pub_dados_invalidos">datos no válidos</t>
+    <t id="srv.pub_tamanho">tamaño no válido</t>
+    <t id="srv.pub_formato">formato de replay no válido</t>
+    <t id="srv.pub_rascunho">los borradores no se pueden publicar</t>
+    <t id="srv.pub_cooldown">espera unos segundos antes de publicar otro replay</t>
+    <t id="srv.pub_erro_arquivo">error al crear el archivo en el servidor</t>
+    <t id="srv.erro_banco">error de escritura en la base de datos</t>
+    <t id="srv.replay_nao_encontrado">replay no encontrado</t>
+    <t id="srv.replay_nao_encontrado_servidor">replay no encontrado en el servidor</t>
+    <t id="srv.so_criador_deletar">solo el creador o un moderador puede borrarlo</t>
+    <t id="srv.so_criador_renomear">solo el creador o un admin puede renombrarlo</t>
+    <t id="srv.ren_aguarde">espera un momento</t>
+    <t id="srv.ren_nome_vazio">nombre vacío</t>
+    <t id="srv.ren_erro_ler">error al leer el archivo en el servidor</t>
+    <t id="srv.ren_erro_gravar">error al escribir el archivo en el servidor</t>
+    <t id="srv.replay_cmd_bloqueado">#ff8800[Replay] #ffffffComando bloqueado mientras ves un replay.</t>
+    <t id="srv.sync_so_equipe">#ff3333[Replay] #ffffffSolo el staff puede usar /replaysync.</t>
+    <t id="srv.sync_nao_encontrado">#ff0000Archivo no encontrado: #ffffff{arquivo}</t>
+    <t id="srv.sync_ja_existe">#ffaa00Este archivo ya está en la Galería (#{id}).</t>
+    <t id="srv.sync_importado">#00ff00Importado como #{id}: #ffffff{arquivo}</t>
+    <t id="srv.sync_falha">#ff0000No se pudo importar: #ffffff{erro}</t>
+    <t id="srv.sync_ok">#00ff00Sincronizado: #ffffff{importados} importados, {removidos} eliminados, {migrados} migrados.</t>
+    <t id="srv.sync_sem_listagem">#ffaa00(Este servidor no puede listar carpetas: usa /replaysync &lt;archivo.csv&gt;.)</t>
+    <t id="srv.imp_tamanho">vacío o demasiado grande</t>
+    <t id="srv.imp_formato">no es un CSV del grabador</t>
+    <t id="srv.imp_rascunho">es un borrador (TAS)</t>
+    <t id="srv.replay_saves_restaurados">#ff3333[Replay] #ffffffTus saves personales (/sw) de antes del replay fueron restaurados.</t>
+    <t id="srv.editor_saindo">#ff9900[Editor] #ffffffEstás en la cámara de edición: pasando al modo de prueba antes de continuar...</t>
+    <t id="editor.saindo">Estás en la cámara de edición: pasando al modo de prueba antes de continuar...</t>
+    <t id="editor.feche_janela">Cierra la ventana abierta del editor (Browse.../Properties) y pulsa F6 para volver al modo de prueba.</t>
+    <t id="srv.fixdim_sem_permissao">Solo el staff (Admin / SuperModerator / Moderator) puede usar /fixdim.</t>
+    <t id="srv.fixdim_ok">#ffff00{nome}#ffffff ha vuelto a la dimensión #ffff00{dim}#ffffff (watch/replay terminado).</t>
+    <t id="srv.fixdim_alvo">Un miembro del staff corrigió tu dimensión: ahora estás en #ffff00{dim}#ffffff.</t>
+    <t id="srv.fixdim_watch">Modo espectador terminado por el staff (/fixdim).</t>
+    <t id="srv.fixdim_replay">Replay terminado por el staff (/fixdim).</t>
+
+    <!-- ===== PANEL ADMIN: AJUSTES DE SAVE/WARP ===== -->
+    <t id="cfgwarp.titulo">AJUSTES DE SAVE/WARP</t>
+    <t id="cfgwarp.btn">ADM</t>
+    <t id="cfgwarp.tip">Ajustes de Save/Warp (Admin)</t>
+    <t id="cfgwarp.desc_abrir">Abre el panel Admin: ajusta /sw y /lw en vivo para todos los jugadores.</t>
+    <t id="cfgwarp.dica_padrao">Pasa el ratón sobre una opción para ver qué hace.</t>
+    <t id="cfgwarp.on">ON</t>
+    <t id="cfgwarp.off">OFF</t>
+    <t id="cfgwarp.salvar">GUARDAR AJUSTES</t>
+    <t id="cfgwarp.restaurar">RESTAURAR VALORES</t>
+    <t id="cfgwarp.d_salvar">Escribe config_warp.json y lo aplica ya a todos los jugadores conectados.</t>
+    <t id="cfgwarp.d_restaurar">Vuelve todo a los valores por defecto (400 ms, velocidad ON, sin cooldown, 20 saves...) y lo aplica al instante.</t>
+    <t id="cfgwarp.l_assentamentoMs">Tiempo de asentamiento del /lw (ms)</t>
+    <t id="cfgwarp.l_cooldownLw">Cooldown del /lw (s)</t>
+    <t id="cfgwarp.l_maxSaves">Máx. saves por jugador</t>
+    <t id="cfgwarp.l_salvarVelocidade">Restaurar velocidad</t>
+    <t id="cfgwarp.l_permitirCopiar">Permitir copiar warps</t>
+    <t id="cfgwarp.l_permitirAr">Permitir /sw en el aire</t>
+    <t id="cfgwarp.l_repararLw">Reparar en el /lw</t>
+    <t id="cfgwarp.d_assentamentoMs">0 a 1500 ms (por defecto 400): tiempo inmóvil en el punto antes de soltar el vehículo y aplicar la velocidad. 0 = se suelta en el mismo frame.</t>
+    <t id="cfgwarp.d_cooldownLw">0 a 10 s (por defecto 0): intervalo mínimo entre dos /lw del mismo jugador. 0 = sin límite.</t>
+    <t id="cfgwarp.d_maxSaves">1 a 50 (por defecto 20): cuántos /sw guarda cada jugador en su historial (/dw retrocede uno a uno).</t>
+    <t id="cfgwarp.d_salvarVelocidade">ON: /lw devuelve la velocidad lineal y angular guardada. OFF: solo posición y rotación, parado.</t>
+    <t id="cfgwarp.d_permitirCopiar">ON: habilita el botón COPIAR SAVE del F7 y /copiarsave (/cwarp). OFF: bloqueado para todos.</t>
+    <t id="cfgwarp.d_permitirAr">ON: guardar funciona en cualquier lugar. OFF: los jugadores solo pueden guardar con el vehículo tocando el suelo (el staff no se ve afectado).</t>
+    <t id="cfgwarp.d_repararLw">ON: /lw repara el vehículo si está dañado. OFF: deja la carrocería como está.</t>
+    <t id="cfgwarp.l_editorVoltaPonto">Editor (F6): volver al punto anterior</t>
+    <t id="cfgwarp.d_editorVoltaPonto">ON: al salir del editor (F6) el jugador y el vehículo vuelven a donde estaban antes de editar. OFF: van a donde estaba la cámara del editor (estilo freecam H).</t>
+    <t id="toast.save">¡Guardado! Ranura: #ff9900{n}/{max}</t>
+    <t id="toast.del">¡Último save borrado! Quedan: #ff9900{n}/{max}</t>
+    <t id="toast.copy">¡Save del replay copiado a tu /lw! Ranura: #ff9900{n}/{max}</t>
+    <t id="cfgwarp.msg_cooldown">#ff0000Espera #ffffff{s}s #ff0000antes de usar /lw otra vez.</t>
+    <t id="srv.cfgwarp_sem_permissao">#ff0000Sin permiso: solo los Admins pueden cambiar los ajustes de Save/Warp.</t>
+    <t id="srv.cfgwarp_salvo">#00ff00Ajustes de Save/Warp guardados y aplicados a todos los jugadores.</t>
+    <t id="srv.cfgwarp_restaurado">#00ff00Ajustes de Save/Warp restaurados a los valores por defecto y aplicados a todos los jugadores.</t>
+    <t id="srv.cfgwarp_cooldown">#ff0000Espera #ffffff{s}s #ff0000antes de usar /lw otra vez.</t>
+    <t id="srv.cfgwarp_copia_off">#ff0000Copiar warps está desactivado en este servidor.</t>
+    <t id="srv.cfgwarp_save_ar">#ff0000En este servidor solo puedes guardar con el vehículo en el suelo (no en el aire ni cayendo).</t>
+
+    <!-- ============ AUTO-ACTUALIZACIÓN (updater_s.lua) ============ -->
+    <t id="upd.selo_nova">Nueva versión disponible</t>
+    <t id="upd.nova_disponivel">#FF9900[{nome}] #FFFFFFNueva versión disponible: #FFCC00v{nova} #AAAAAA(instalada: v{atual})</t>
+    <t id="upd.changelog">#AAAAAACambios: #FFFFFF{texto}</t>
+    <t id="upd.como_atualizar">#AAAAAAUsa #FFFFFF/{cmd} #AAAAAApara actualizar o descarga manualmente en #8FD3FF{url}</t>
+    <t id="upd.sem_admin">#FF6969Solo los Admins (ACL Admin) pueden actualizar.</t>
+    <t id="upd.ocupado">#FFAA00Ya hay una comprobación/actualización en curso.</t>
+    <t id="upd.atualizado">#00FF00Ya tienes la última versión (v{atual}).</t>
+    <t id="upd.falha_checar">#FFAA00No se pudo contactar con GitHub ahora (sin internet, GitHub caído o falta el permiso function.fetchRemote).</t>
+    <t id="upd.manifesto_invalido">#FF6969El manifiesto de versión no es válido. No se cambió nada.</t>
+    <t id="upd.baixando">#8FD3FFDescargando v{nova} ({n} archivos)...</t>
+    <t id="upd.erro_download">#FF6969Fallo al descargar {arquivo}. No se cambió nada.</t>
+    <t id="upd.erro_backup">#FF6969No se pudo crear la copia de seguridad. No se cambió nada.</t>
+    <t id="upd.erro_gravar">#FF6969Fallo al escribir {arquivo}. Se restauró la copia de seguridad.</t>
+    <t id="upd.sucesso">#00FF00[{nome}] ¡Actualizado a v{nova}! Copia de seguridad en {pasta}. Reiniciando el resource...</t>
+    <t id="upd.reinicie">#FFAA00Reinicia manualmente con /restart {recurso}.</t>
+</lang>

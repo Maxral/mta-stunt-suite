@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  stunt_system - ЯЗЫК: Русский
+  Перевод lang/en.xml (эталон). Отсутствующие здесь ключи берутся из английского.
+  Не меняйте id="...". Сохраняйте метки {nome}, {valor}, {n}... и цвета #RRGGBB.
+-->
+<lang code="RU" name="Русский">
+
+    <!-- ============ ОБЩЕЕ ============ -->
+    <t id="ui.idioma_hover">Язык: {nome}  •  нажмите, чтобы выбрать</t>
+    <t id="ui.fechar_janela">Закрыть окно</t>
+    <t id="ui.fechar_menu">Закрыть меню (Alt+F2 или /stunts)</t>
+    <t id="ui.fechar_nota">Закрыть окно (Esc)</t>
+    <t id="geral.iniciado">#00FF00* #FFFFFFСкрипт запущен</t>
+    <t id="geral.boas_vindas">#FF9900[Stunt System] #AAAAAAЗапущено! Нажмите #FFFFFFAlt+F2 #AAAAAA(или #FFFFFF/stunts#AAAAAA), чтобы открыть Менеджер арены, и #FFFFFFF2#AAAAAA, чтобы открыть Карту.</t>
+    <t id="veic.qualquer">Любой транспорт</t>
+    <t id="veic.qualquer_curto">Любой</t>
+
+    <!-- ============ МЕНЕДЖЕР АРЕНЫ (Alt+F2 / /stunts) ============ -->
+    <t id="menu.titulo">Менеджер стант-арены</t>
+    <t id="menu.barra">#FF9900АРЕНА: #FFFFFF{arena}  #FF9900|  Всего: #FFFFFF{total}  #FF9900|  Проверено: #FFFFFF{testados}  #FF9900|  На проверке: #FFFFFF{em_teste}  #FF9900|  Мои выполненные: #FFFFFF{completos}  #FF9900|  Всего денег: #FFFFFF${dinheiro}</t>
+    <t id="menu.sem_arena">Арена не загружена</t>
+
+    <t id="filtro.pesquisar">Поиск (название, транспорт...):</t>
+    <t id="filtro.tipo">Тип:</t>
+    <t id="filtro.status">Статус команды:</t>
+    <t id="filtro.dificuldade">Сложность:</t>
+    <t id="filtro.progresso">Мой прогресс:</t>
+    <t id="filtro.ordenar">Сортировка:</t>
+    <t id="filtro.limpar">Сбросить фильтры</t>
+    <t id="filtro.todos">Все</t>
+    <t id="filtro.todas">Все</t>
+    <t id="filtro.em_teste">На проверке</t>
+    <t id="filtro.testados">Проверенные</t>
+    <t id="filtro.pendentes">Невыполненные</t>
+    <t id="filtro.completos">Выполненные</t>
+    <t id="ord.nome_az">Название (А-Я)</t>
+    <t id="ord.nome_za">Название (Я-А)</t>
+    <t id="ord.maior">Дороже ($)</t>
+    <t id="ord.menor">Дешевле ($)</t>
+    <t id="ord.recentes">Сначала новые</t>
+    <t id="ord.antigos">Сначала старые</t>
+
+    <t id="tipo.touch">Касание</t>
+    <t id="tipo.3s">3 секунды</t>
+    <t id="tipo.challenge">Испытание</t>
+
+    <t id="col.nome">Название станта</t>
+    <t id="col.veiculo">Транспорт</t>
+    <t id="col.valor">Цена</t>
+    <t id="col.tipo">Тип</t>
+    <t id="col.status">Статус команды</t>
+    <t id="col.testado_por">Проверил</t>
+    <t id="col.progresso">Мой прогресс</t>
+    <t id="status.testado">ПРОВЕРЕН</t>
+    <t id="status.em_teste">НА ПРОВЕРКЕ</t>
+    <t id="prog.completo">Выполнен</t>
+    <t id="prog.pendente">Не выполнен</t>
+    <t id="menu.equipe_legado">Команда</t>
+    <t id="menu.vazio_filtros">Ни один стант не подходит под фильтры.</t>
+    <t id="menu.carregando">Загрузка стантов с сервера...</t>
+
+    <t id="menu.info_vazio">Выберите стант в списке.</t>
+    <t id="menu.info_selecionado">Выбрано: {nome}  •  {veiculo}  •  ${valor} ({dificuldade})  •  {tipo}</t>
+    <t id="menu.info_testado_por">Проверил: {nome}</t>
+    <t id="menu.info_conta">[аккаунт: {conta}]</t>
+
+    <t id="obs.rotulo">Заметка:</t>
+    <t id="obs.menu_adicionar">Добавить заметку</t>
+    <t id="obs.menu_editar">Изменить заметку</t>
+    <t id="obs.menu_remover">Удалить заметку</t>
+    <t id="obs.titulo">ЗАМЕТКА К СТАНТУ</t>
+    <t id="obs.stunt">Стант: {nome}</t>
+    <t id="obs.confirmar">Подтвердить</t>
+    <t id="obs.cancelar">Отмена</t>
+    <t id="obs.srv_salva">#FFFFFFЗаметка к станту #FF9900{nome} #FFFFFFсохранена.</t>
+    <t id="obs.srv_removida">#FFFFFFЗаметка к станту #FF9900{nome} #FFFFFFудалена.</t>
+    <t id="obs.srv_sem_perm">Нет прав: редактировать заметки может только команда.</t>
+
+    <t id="menu.btn_sync">СИНХРОНИЗИРОВАТЬ КАРТУ</t>
+    <t id="menu.btn_sync_confirmar">ПОДТВЕРДИТЬ SYNC? ({n}с)</t>
+    <t id="menu.btn_sync_remocao">ПОДТВЕРДИТЬ УДАЛЕНИЕ ({n})</t>
+    <t id="menu.btn_sync_remocao_nome">ПОДТВЕРДИТЬ УДАЛЕНИЕ</t>
+    <t id="menu.btn_status">ПРОВЕРЕН / НА ПРОВЕРКЕ</t>
+    <t id="menu.btn_testados">ПРОВЕРЕННЫЕ МАРКЕРЫ: {estado}</t>
+    <t id="menu.btn_pendente">ОТМЕТИТЬ НЕВЫПОЛНЕННЫМ</t>
+    <t id="menu.btn_config">НАСТРОЙКИ</t>
+
+    <t id="menu.rodape">Показано {n} из {total} стантов  •  /stunts или {tecla} закрыть  •  двойной клик телепортирует</t>
+    <t id="menu.dica_sync">Перезагружает станты из файла текущей карты и обновляет список.</t>
+    <t id="menu.dica_status">Переключает официальный статус выбранного станта: Проверен / На проверке (Команда).</t>
+    <t id="menu.dica_testados">Показывает или скрывает на карте маркеры стантов, уже проверенных командой.</t>
+    <t id="menu.dica_pendente">Возвращает ваш личный прогресс по этому станту в «Не выполнен», чтобы пройти его снова.</t>
+    <t id="menu.dica_config">Открывает боковую панель настроек сложности ($) и режима ресурса.</t>
+
+    <t id="menu.prefixo">[Панель]</t>
+    <t id="menu.msg_selecione">Сначала выберите стант.</t>
+    <t id="menu.msg_nao_completou">Вы ещё не выполнили этот стант.</t>
+    <t id="menu.msg_sem_perm_sync">Нет прав на синхронизацию карты.</t>
+    <t id="menu.msg_sincronizando">Синхронизация стантов карты с базой данных...</t>
+    <t id="menu.msg_remocao_confirmada">#FF4040Массовое удаление подтверждено. #FFFFFFСинхронизация...</t>
+    <t id="menu.msg_roxo">Проверенные маркеры фиолетовым: {estado}</t>
+
+    <!-- ============ СЛОЖНОСТЬ ============ -->
+    <t id="dif.1">Легко</t>
+    <t id="dif.2">Средне</t>
+    <t id="dif.3">Сложно</t>
+    <t id="dif.4">Очень сложно</t>
+    <t id="dif.5">Демонически</t>
+    <t id="dif.1_completo">Легко</t>
+    <t id="dif.2_completo">Средне</t>
+    <t id="dif.3_completo">Сложно</t>
+    <t id="dif.4_completo">Очень сложно</t>
+    <t id="dif.5_completo">Демонически</t>
+    <t id="dif.acima">выше ${valor}</t>
+
+    <!-- ============ НАСТРОЙКИ И СЛОЖНОСТЬ ============ -->
+    <t id="cfg.titulo">Настройки и сложность</t>
+    <t id="cfg.intro">Цвет названия станта в списке показывает его сложность по цене.</t>
+    <t id="cfg.col_dificuldade">Сложность</t>
+    <t id="cfg.col_faixa">Текущий диапазон</t>
+    <t id="cfg.col_teto">Предел ($)</t>
+    <t id="cfg.sem_teto">без предела</t>
+    <t id="cfg.dica">Пределы должны возрастать. Демонически = выше предела «Очень сложно».</t>
+    <t id="cfg.perm_editar">Вы можете менять пределы. После сохранения обновятся все игроки онлайн.</t>
+    <t id="cfg.perm_consulta">Только просмотр: менять диапазоны может только руководство.</t>
+    <t id="cfg.salvar">СОХРАНИТЬ НАСТРОЙКИ</t>
+    <t id="cfg.salvar_info">Сохраняет пределы сложности и обновляет всех игроков онлайн.</t>
+    <t id="cfg.modo_gamemode">РЕЖИМ: ПОЛНЫЙ ГЕЙММОД</t>
+    <t id="cfg.modo_criador">РЕЖИМ: СОЗДАТЕЛЬ (ПЛАГИН)</t>
+    <t id="cfg.modo_confirmar">ПОДТВЕРДИТЬ СМЕНУ РЕЖИМА?</t>
+    <t id="cfg.modo_info_gamemode">Реальные деньги, баланс аккаунта, РЕЙТИНГ на F2, спавн у педов и CV Zone для /cv включены.</t>
+    <t id="cfg.modo_info_criador">Плагин: только инструменты создания. Без денег, рейтинга, принудительного спавна и блокировки /cv.</t>
+    <t id="cfg.modo_so_admin">Только Admin может менять режим ресурса.</t>
+    <t id="cfg.aparencia">ВНЕШНИЙ ВИД: {tema}</t>
+    <t id="cfg.tema_info">Открывает ВНЕШНИЙ ВИД: тема, шрифт и фон меню с предпросмотром (также действует в stunt_tools).</t>
+    <t id="cfg.fonte">ШРИФТ: {nome}</t>
+    <t id="cfg.fonte_info">Нажмите, чтобы переключить шрифт меню (также действует в stunt_tools).</t>
+    <t id="cfg.som_on">ЗВУК UI: ВКЛ</t>
+    <t id="cfg.som_off">ЗВУК UI: ВЫКЛ</t>
+    <t id="cfg.som_info">Нажмите, чтобы включить/выключить звуки меню (также действует в stunt_tools и mmth).</t>
+
+    <!-- ============ ЗНАЧКИ ЗАГОЛОВКА ============ -->
+    <t id="ui.cab_ajuda">Помощь: видеоурок</t>
+    <t id="ui.cab_som_on">Звуки интерфейса: ВКЛ  •  нажмите, чтобы выключить</t>
+    <t id="ui.cab_som_off">Звуки интерфейса: ВЫКЛ  •  нажмите, чтобы включить</t>
+    <t id="ui.cab_config">Настройки</t>
+
+    <!-- ============ ВНЕШНИЙ ВИД ============ -->
+    <t id="apar.titulo">ВНЕШНИЙ ВИД</t>
+    <t id="apar.tema">ТЕМА</t>
+    <t id="apar.fonte">ШРИФТ МЕНЮ</t>
+    <t id="apar.fundo">ФОН МЕНЮ</t>
+    <t id="apar.escurecer">Затемнение</t>
+    <t id="apar.tema_carbon">Carbon Orange</t>
+    <t id="apar.tema_hibrido">Classic Dark</t>
+    <t id="apar.tema_moderno">Модерн</t>
+    <t id="apar.tema_minimalista">Минимализм</t>
+    <t id="apar.tema_classico">Классика</t>
+    <t id="apar.fonte_unicode">Unicode (системный)</t>
+    <t id="apar.amostra">Съешь же ещё этих мягких французских булок  ·  0123456789</t>
+    <t id="apar.fonte_fallback">Для языка {idioma} нужен другой алфавит: меню автоматически использует {fonte}.</t>
+    <t id="apar.fundo_solido">Сплошной</t>
+    <t id="apar.fundo_gradiente">Градиент</t>
+    <t id="apar.fundo_carbono">Карбон</t>
+    <t id="apar.fundo_grade">Сетка</t>
+    <t id="apar.fundo_custom">Свой</t>
+    <t id="apar.carregar">ЗАГРУЗИТЬ</t>
+    <t id="apar.concluir">ГОТОВО</t>
+    <t id="apar.custom_ok">Своё изображение загружено. Вставьте другую ссылку PNG/JPG и нажмите ЗАГРУЗИТЬ, чтобы заменить.</t>
+    <t id="apar.custom_falta">Изображения пока нет: вставьте ссылку PNG/JPG и нажмите ЗАГРУЗИТЬ (или сервер кладёт custom_bg.png в папку ресурса).</t>
+    <t id="apar.bg_baixando">Загрузка изображения...</t>
+    <t id="apar.bg_ok">Фоновое изображение загружено!</t>
+    <t id="apar.bg_erro_url">Неверная ссылка: она должна начинаться с http:// или https://</t>
+    <t id="apar.bg_erro_rede">Не удалось скачать изображение (проверьте ссылку и подключение).</t>
+    <t id="apar.bg_erro_formato">Файл не является изображением PNG или JPG.</t>
+    <t id="apar.bg_erro_disco">Не удалось сохранить изображение на ваш ПК.</t>
+    <t id="apar.bg_erro_bloqueado">Загрузка заблокирована: сайт не был разрешён.</t>
+    <t id="apar.dica">Изменения сразу применяются ко всем меню и сохраняются только на этом ПК.</t>
+
+    <!-- ============ ПОМОЩЬ · ВИДЕОУРОК ============ -->
+    <t id="ajudav.titulo">ПОМОЩЬ  ·  ВИДЕОУРОК</t>
+    <t id="ajudav.capitulos">ГЛАВЫ</t>
+    <t id="ajudav.cap_arena">Арена и Менеджер стантов</t>
+    <t id="ajudav.cap_criar">Создание и правка стантов</t>
+    <t id="ajudav.cap_sync">Sync и телепорты</t>
+    <t id="ajudav.copiar_link">КОПИРОВАТЬ ССЫЛКУ НА ВИДЕО</t>
+    <t id="ajudav.comandos">КОМАНДЫ</t>
+    <t id="ajudav.voltar">НАЗАД К ВИДЕО</t>
+    <t id="ajudav.links">ССЫЛКИ</t>
+    <t id="ajudav.link_copiado">#ff9900[Помощь] #ffffffСсылка на {nome} скопирована в буфер обмена.</t>
+    <t id="ajudav.carregando">Загрузка видео...</t>
+    <t id="ajudav.bloqueado">Видеоплееру нужно, чтобы YouTube был разрешён в MTA. Нажмите ниже, чтобы разрешить.</t>
+    <t id="ajudav.autorizar">РАЗРЕШИТЬ ПЛЕЕР</t>
+    <t id="ajudav.erro_browser">Веб-браузер MTA отключён (Настройки &gt; Веб-браузер).</t>
+    <t id="ajudav.erro_carregar">Не удалось загрузить видео. Проверьте подключение и разрешите плеер.</t>
+    <t id="ajudav.sem_video">Видеоурок ещё не настроен (HELP_VIDEO_URL в начале ajuda_video_c.lua).</t>
+    <t id="ajudav.dica">Нажмите на главу, чтобы перейти к этому моменту видео. Мышь и колесо работают внутри плеера.</t>
+    <t id="ajudav.cmd_titulo">ПОМОЩЬ  ·  КОМАНДЫ И КЛАВИШИ</t>
+    <t id="ajudav.cmd_texto">
+        <l>--- МЕНЮ И КЛАВИШИ ---</l>
+        <l>Alt+F2 или /stunts: открыть/закрыть Менеджер стант-арены.</l>
+        <l>F2: открыть/закрыть карту арены (колесо: масштаб, перетаскивание: сдвиг, синий домик: перейти в CV Zone).</l>
+        <l>F11: стандартная карта GTA.</l>
+        <l>Список Менеджера: стрелки вверх/вниз двигают выбор; двойной клик или Enter телепортирует (команда); правый клик: заметки к станту (команда).</l>
+        <l>Esc: закрывает эту помощь или окно заметки.</l>
+        <l>--- КОМАНДЫ ИГРОКА ---</l>
+        <l>/mvs [id или название]: подсвечивает оранжевым станты транспорта (/mvs any, /mvs off).</l>
+        <l>/mark [id или ник]: отслеживает игрока на радаре и карте (/mark off).</l>
+        <l>/blips: пересоздаёт метки стантов.  /blipsize [1-25]: размер меток.</l>
+        <l>/resetstunt [название]: сбрасывает ваш прогресс по одному станту.</l>
+        <l>/resetallstunts: сбрасывает все ваши станты активной арены.</l>
+        <l>/resetstunts: перезагружает состояние маркеров с сервера.</l>
+        <l>/stuntarena: показывает активную арену.</l>
+        <l>--- КОМАНДЫ КОМАНДЫ / АДМИНА ---</l>
+        <l>/resetstunt [название] all: сбрасывает стант для всех игроков (Admin).</l>
+        <l>/stuntarena [название]: задаёт имя арены для карт без [STUNTAGE] (/stuntarena off: автоматически).</l>
+        <l>/stuntdiag [название]: показывает все копии станта на сервере и данные в базе.</l>
+        <l>/cvdiag: диагностика CV Zone (почему /cv разрешён или нет).</l>
+        <l>/atualizarstunt: проверяет GitHub и обновляет ресурс (Admin).</l>
+        <l>--- СОВЕТЫ ---</l>
+        <l>Создайте станты в Map Editor, сохраните карту как [STUNTAGE]Имя и нажмите СИНХРОНИЗИРОВАТЬ КАРТУ в Менеджере.</l>
+        <l>Настройки и сложность: пределы цены ($), режим ресурса, ВНЕШНИЙ ВИД, шрифт, звук UI и сброс прогресса.</l>
+    </t>
+    <t id="cfg.reset_btn">СБРОСИТЬ МОЙ ПРОГРЕСС</t>
+    <t id="cfg.reset_confirmar">ПОДТВЕРДИТЬ СБРОС?</t>
+    <t id="cfg.reset_info">Удаляет только ваши выполненные станты на этой арене (статус команды и другие игроки не меняются).</t>
+    <t id="cfg.reset_nada">Вы ещё не выполнили ни одного станта на этой арене.</t>
+    <t id="cfg.reset_ok">Ваш прогресс на арене {arena} сброшен.</t>
+    <t id="cfg.msg_sem_perm">Нет прав на изменение диапазонов сложности.</t>
+    <t id="cfg.msg_teto_invalido">Неверный предел «{nome}»: используйте целое число больше нуля.</t>
+    <t id="cfg.msg_teto_crescente">Предел «{nome}» должен быть больше предела «{anterior}».</t>
+    <t id="cfg.srv_invalida">Неверные настройки сложности.</t>
+    <t id="cfg.srv_teto_invalido">Неверный предел «{nome}» (целое число от 1 до {max}).</t>
+    <t id="cfg.srv_aguarde">Подождите несколько секунд перед повторным сохранением.</t>
+    <t id="cfg.srv_salvas">Диапазоны сложности сохранены: #AAAAAA{resumo}</t>
+    <t id="modo.alterado">#FF9900[Stunts] #FFFFFFРежим ресурса изменён на {modo} #FFFFFF(игрок {nome}).</t>
+    <t id="modo.nome_gamemode">#00FF00ПОЛНЫЙ ГЕЙММОД</t>
+    <t id="modo.nome_criador">#FFA500СОЗДАТЕЛЬ (ПЛАГИН)</t>
+
+    <!-- ============ КАРТА (F2) ============ -->
+    <t id="mapa.barra">#FF9900АРЕНА: #FFFFFF{arena}     #FF9900СТАНТЫ АРЕНЫ: #FFFFFF{feitos}/{total}</t>
+    <t id="mapa.btn_veiculos">ТРАНСПОРТ</t>
+    <t id="mapa.btn_stunts">СТАНТЫ</t>
+    <t id="mapa.btn_ranking">РЕЙТИНГ</t>
+    <t id="mapa.toggle_marcados">Только отмеченные</t>
+    <t id="mapa.toggle_pulsante">Пульсация</t>
+    <t id="mapa.col_veiculo">Транспорт</t>
+    <t id="mapa.col_stunts">Станты</t>
+    <t id="mapa.col_feitos">Выполнено</t>
+    <t id="mapa.nenhum_carregado">Станты не загружены.</t>
+    <t id="mapa.col_id">ID</t>
+    <t id="mapa.col_nome">Название</t>
+    <t id="mapa.col_dinheiro">Деньги</t>
+    <t id="mapa.nenhum_encontrado">Стант не найден.</t>
+    <t id="mapa.tip_duplo_clique">(двойной клик: телепорт)</t>
+    <t id="mapa.tip_challenge">Испытание {n}с</t>
+    <t id="mapa.tip_completo">(выполнен)</t>
+    <t id="mapa.tip_cv_zone">CV Zone - нажмите, чтобы перейти</t>
+    <t id="mapa.rodape">F2 закрыть  •  Колесо: масштаб  •  Перетаскивание: сдвиг  •  Синий домик: перейти в CV Zone</t>
+    <t id="rank.aba_stunters">Лучшие стантеры</t>
+    <t id="rank.aba_recordistas">Лучшие рекордсмены</t>
+    <t id="rank.col_jogador">Игрок</t>
+    <t id="rank.col_completos">Выполнено</t>
+    <t id="rank.col_dinheiro">Деньги</t>
+    <t id="rank.col_records">Рекорды</t>
+    <t id="rank.carregando">Загрузка...</t>
+    <t id="rank.vazio_stunters">На этой арене пока никто не выполнил станты.</t>
+    <t id="rank.vazio_recordistas">На этой арене пока нет мировых рекордов.</t>
+
+    <!-- ============ CV ZONE ============ -->
+    <t id="zona.dentro">Вы находитесь в зоне транспорта</t>
+    <t id="cv.negado">/cv и /v можно использовать только внутри CV Zone арены (зелёный квадрат).</t>
+    <t id="cv.em_movimento">Полностью остановитесь, прежде чем менять или создавать транспорт!</t>
+    <t id="cv.jogador_invalido">Неверный игрок.</t>
+    <t id="cvdiag.conta">#00FFFF[CV diag] #FFFFFFАккаунт: {conta} | Группа команды: {grupo}</t>
+    <t id="cvdiag.zonas">#00FFFF[CV diag] #FFFFFFЗагружено зон: {n} | Вы: {x}, {y}, {z} (dim {dim}, int {int}) | В зоне: {dentro}</t>
+    <t id="cvdiag.zona">#00FFFF[CV diag] #AAAAAA  зона #{i}: центр {x}, {y}, {z} | сторона {lado} м | {info} | {estado}</t>
+    <t id="cvdiag.parado">#00FFFF[CV diag] #FFFFFFСтоит/на земле: {estado}{extra}</t>
+    <t id="cvdiag.permitido">#00FFFF[CV diag] #FFFFFF/cv разрешён сейчас: {estado}</t>
+    <t id="cvdiag.convidado">гость</t>
+    <t id="cvdiag.nenhum">нет</t>
+    <t id="cvdiag.sim">ДА</t>
+    <t id="cvdiag.nao">НЕТ</t>
+    <t id="cvdiag.dentro">ВНУТРИ</t>
+    <t id="cvdiag.so_dim0">(требуется только в dim 0)</t>
+    <t id="cvdiag.motivo_dim">измерение {a} != {b}</t>
+    <t id="cvdiag.motivo_int">интерьер {a} != {b}</t>
+    <t id="cvdiag.motivo_x">вне по X ({a} &gt; {b})</t>
+    <t id="cvdiag.motivo_y">вне по Y ({a} &gt; {b})</t>
+    <t id="cvdiag.motivo_altura">вне по высоте ({a} &gt; {b})</t>
+    <t id="cvdiag.motivo_movimento">в движении ({v})</t>
+    <t id="cvdiag.motivo_ar">в воздухе</t>
+
+    <!-- ============ МАРКЕРЫ (3D-текст) ============ -->
+    <t id="marker.challenge">Испытание</t>
+    <t id="marker.world_record">Мировой рекорд: {tempo}</t>
+    <t id="marker.nenhum">Нет</t>
+    <t id="marker.por">от:</t>
+    <t id="marker.3s">3 секунды</t>
+    <t id="marker.touch">Касание</t>
+
+    <!-- ============ СТАНТ / ИСПЫТАНИЕ (чат) ============ -->
+    <t id="stunt.concluido">#00FF00* #FFFFFFСтант #00FF00{nome} #FFFFFFвыполнен! #00FF00+${valor}</t>
+    <t id="stunt.veiculo_errado">#00FF00* #FFFFFFНЕВЕРНЫЙ ТРАНСПОРТ! НУЖЕН {veiculo}#FFFFFF!</t>
+    <t id="stunt.veiculo_terrestre">#FF0000наземный/водный транспорт (без самолётов/вертолётов)</t>
+    <t id="chal.iniciou">#00FF00* #FFFFFFИспытание #00FF00{nome} #FFFFFFначато! У вас #00FF00{n} #FFFFFFсекунд.</t>
+    <t id="chal.concluiu">#00FF00* #FFFFFFВы #00FF00прошли #FFFFFFиспытание за #00FF00{tempo}#FFFFFF!</t>
+    <t id="chal.falhou">#00FF00* #FFFFFFИспытание #FF0000провалено#FFFFFF: {motivo}!</t>
+    <t id="chal.motivo_veiculo">Вы вышли из транспорта / сменили его</t>
+    <t id="chal.motivo_tempo">Время вышло</t>
+    <t id="chal.motivo_teleporte">Обнаружен телепорт</t>
+    <t id="chal.hud_checkpoint">Чекпоинт {atual}/{total}</t>
+    <t id="rec.novo">#FF6600[Испытание] #FFFFFFНовый мировой рекорд на #2B7FFF{nome}#FFFFFF: #00FF00{tempo} #FFFFFF— #FF6600{jogador}#FFFFFF!</t>
+    <t id="pag.recebido">+#00FF00${valor} #FFFFFFза #2B7FFF{nome}#FFFFFF!</t>
+
+    <!-- ============ ТЕЛЕПОРТ (сервер) ============ -->
+    <t id="tp.sem_perm">Нет прав на телепорт через панель.</t>
+    <t id="tp.veiculo_trocado">Транспорт заменён на {veiculo} (требуется стантом).</t>
+    <t id="tp.veiculo_criado">Транспорт {veiculo} создан для станта.</t>
+    <t id="tp.exige_veiculo">Внимание: этот стант требует {veiculo} ({id}).</t>
+    <t id="tp.qualquer_veiculo">Этот стант принимает любой транспорт (кроме самолётов/вертолётов). Возьмите любой, чтобы проверить.</t>
+    <t id="tp.challenge">Телепорт на старт испытания '{nome}'. Проедьте через синий маркер, чтобы начать.</t>
+    <t id="tp.ok">Телепорт к '{nome}'.</t>
+    <t id="tp.editor_janela">Закройте окно редактора (Browse... / Properties) перед телепортом.</t>
+    <t id="tp.editor_saindo">Выход из режима редактирования в режим теста перед телепортом...</t>
+    <t id="tp.editor_timeout">Не удалось выйти из режима редактирования. Нажмите F5 и попробуйте телепорт снова.</t>
+
+    <!-- ============ СТАТУС КОМАНДЫ (сервер) ============ -->
+    <t id="status.srv_sem_perm">Нет прав на изменение статуса команды.</t>
+    <t id="status.srv_login">Войдите в аккаунт (/login), чтобы менять статус проверки.</t>
+    <t id="status.srv_marcado">'{nome}' отмечен как {status}#FFFFFF.</t>
+
+    <!-- ============ СИНХРОНИЗАЦИЯ КАРТЫ (сервер) ============ -->
+    <t id="sync.aguarde">Подождите несколько секунд перед повторной синхронизацией.</t>
+    <t id="sync.editor_carregando">Sync отменён: Map Editor ещё загружает карту ({mapa}). Дождитесь окончания и нажмите снова.</t>
+    <t id="sync.sem_stunts">Sync отменён: на карте нет загруженных стантов.</t>
+    <t id="sync.sem_nome">Внимание: у карты, открытой в Map Editor, ещё нет имени. Сохраните карту (напр. [STUNTAGE]МояАрена) или используйте /stuntarena [имя]; до тех пор станты остаются в '{arena}'.</t>
+    <t id="sync.confirmacao_expirada">Подтверждение удаления истекло. Нажмите СИНХРОНИЗИРОВАТЬ КАРТУ снова.</t>
+    <t id="sync.falhou">Sync не удался; изменения не внесены.</t>
+    <t id="sync.alerta_critico">#FF2020[КРИТИЧЕСКОЕ ПРЕДУПРЕЖДЕНИЕ] #FFFFFFЭтот sync #FF2020УДАЛИТ {n} стантов #FFFFFFс арены {arena} (более 10% из {total})! Нажмите '#FF2020{botao}#FFFFFF' ещё раз в течение {tempo} секунд, если вы полностью уверены.</t>
+    <t id="sync.remocoes_mudaram">Число удалений изменилось с последнего подтверждения (было {n}).</t>
+    <t id="sync.resumo">[Sync {arena}] Добавлено: {adicionados} | Обновлено/Переименовано: {atualizados} | Удалено: {removidos} #AAAAAA({total} стантов на карте)</t>
+    <t id="sync.duplicados">#FFA500[Sync] {n} стант(ов) с повторяющимся именем на карте. Удалите старые копии в редакторе:</t>
+    <t id="sync.duplicados_mais">#AAAAAA  ... и ещё {n} (используйте /stuntdiag имя)</t>
+    <t id="sync.duplicado_usado">#FFFFFF  {nome} #00FF00используется: {copia}</t>
+    <t id="sync.duplicado_ignorado">#FF6666      игнорируется: {copia}</t>
+
+    <!-- ============ КОМАНДЫ (сервер) ============ -->
+    <t id="cmd.sem_arena">Сейчас не загружена ни одна стант-арена.</t>
+    <t id="cmd.reset_uso">Использование: /resetstunt [название] [all]</t>
+    <t id="cmd.reset_so_admin">Только админы могут сбросить стант для всех игроков.</t>
+    <t id="cmd.reset_nenhum_registro">Записей для '{nome}' на этой арене не найдено.</t>
+    <t id="cmd.reset_todos_ok">Стант '{nome}' сброшен для всех ({n} записей).</t>
+    <t id="cmd.reset_nao_completou">Вы не выполняли стант с названием '{nome}' на этой арене.</t>
+    <t id="cmd.reset_ok">Стант '{nome}' сброшен.</t>
+    <t id="cmd.reset_all_ok">Все ваши станты на арене {arena} сброшены.</t>
+    <t id="cmd.reset_um_ok">Ваш прогресс по этому станту сброшен.</t>
+    <t id="cmd.arena_ativa">Активная арена: #A020F0{arena}{extra}</t>
+    <t id="cmd.arena_nenhuma">нет</t>
+    <t id="cmd.arena_forcada">#AAAAAA(заданное имя: {nome})</t>
+    <t id="cmd.arena_editor">#AAAAAA(Map Editor через {fonte})</t>
+    <t id="cmd.arena_sem_perm">Нет прав на смену арены.</t>
+    <t id="cmd.arena_auto">Автоматическое определение арены восстановлено.</t>
+    <t id="cmd.arena_longo">Слишком длинное имя арены.</t>
+    <t id="cmd.arena_definida">Карты без [STUNTAGE] теперь используют арену '#A020F0{nome}#FFFFFF'.</t>
+    <t id="diag.uso">Использование: /stuntdiag [название станта]</t>
+    <t id="diag.arena">#00FFFF[diag] #FFFFFFАктивная арена: {arena} | Редактор -&gt; {editor}{fonte}</t>
+    <t id="diag.copia">#00FFFF[diag] {tag}#FFFFFF {copia} | арена: {arena}</t>
+    <t id="diag.tag_usado">[ИСПОЛЬЗУЕТСЯ]</t>
+    <t id="diag.tag_ignorado">[ИГНОРИРУЕТСЯ]</t>
+    <t id="diag.tag_fora">[ВНЕ АРЕНЫ]</t>
+    <t id="diag.nenhum">#00FFFF[diag] #FFFFFFНа сервере нет маркера с таким именем.</t>
+    <t id="diag.banco">#00FFFF[diag] #FFFFFFБаза данных: {dados}</t>
+    <t id="diag.nao_cadastrado">не зарегистрирован</t>
+
+    <!-- ============ /mvs ============ -->
+    <t id="mvs.removido">Фильтр транспорта снят.</t>
+    <t id="mvs.uso">Фильтр не активен. Использование: /mvs [id или название транспорта] | /mvs any | /mvs off</t>
+    <t id="mvs.id_invalido">Неверный ID транспорта: {id} (используйте 400-611).</t>
+    <t id="mvs.nome_invalido">Неверное название транспорта.</t>
+    <t id="mvs.nenhum">Транспорт по запросу '{busca}' не найден.</t>
+    <t id="mvs.varios">Найдено несколько: {lista}. Уточните запрос.</t>
+    <t id="mvs.marcados_qualquer">Отмечено оранжевым {n} стантов для любого транспорта. /mvs off — очистить.</t>
+    <t id="mvs.marcados">Отмечено оранжевым {n} стантов для {veiculo} (ID: {id}){extra}. /mvs off — очистить.</t>
+    <t id="mvs.extra_qualquer">(+{n} для любого транспорта)</t>
+
+    <!-- ============ /mark ============ -->
+    <t id="mark.removido">Отметка игрока {nome} снята.</t>
+    <t id="mark.uso">Игрок не отмечен. Использование: /mark [id или ник] | /mark off</t>
+    <t id="mark.nenhum">Игрок по запросу '{busca}' не найден.</t>
+    <t id="mark.varios">Найдено несколько игроков: {lista}. Уточните запрос.</t>
+    <t id="mark.si_mesmo">Нельзя отметить самого себя.</t>
+    <t id="mark.marcando">Игрок {nome} отмечен на карте (голубым). /mark off — снять.</t>
+    <t id="mark.saiu">Отмеченный игрок ({nome}) покинул сервер. Отметка снята.</t>
+
+    <!-- ============ /blipsize ============ -->
+    <t id="blips.tamanho_invalido">#FF6969[BLIPS] #FF0000УКАЖИТЕ ДОПУСТИМЫЙ РАЗМЕР! (1-25)</t>
+    <t id="blips.tamanho_ok">#FF6969[BLIPS] #FF8900РАЗМЕР МЕТОК УСТАНОВЛЕН: #FFFFFF{n}#FF8900!</t>
+
+    <!-- ============ АВТООБНОВЛЕНИЕ ============ -->
+    <t id="upd.selo_nova">Доступна новая версия</t>
+    <t id="upd.nova_disponivel">#FF9900[{nome}] #FFFFFFДоступна новая версия: #FFCC00v{nova} #AAAAAA(установлена: v{atual})</t>
+    <t id="upd.changelog">#AAAAAAИзменения: #FFFFFF{texto}</t>
+    <t id="upd.como_atualizar">#AAAAAAИспользуйте #FFFFFF/{cmd} #AAAAAAдля обновления или скачайте вручную: #8FD3FF{url}</t>
+    <t id="upd.sem_admin">#FF6969Обновлять могут только Admin (ACL Admin).</t>
+    <t id="upd.ocupado">#FFAA00Проверка/обновление уже выполняется.</t>
+    <t id="upd.atualizado">#00FF00У вас уже последняя версия (v{atual}).</t>
+    <t id="upd.falha_checar">#FFAA00Не удалось связаться с GitHub (нет интернета, GitHub недоступен или нет права function.fetchRemote).</t>
+    <t id="upd.manifesto_invalido">#FF6969Манифест версии неверен. Ничего не изменено.</t>
+    <t id="upd.baixando">#8FD3FFЗагрузка v{nova} ({n} файлов)...</t>
+    <t id="upd.erro_download">#FF6969Не удалось скачать {arquivo}. Ничего не изменено.</t>
+    <t id="upd.erro_backup">#FF6969Не удалось создать резервную копию. Ничего не изменено.</t>
+    <t id="upd.erro_gravar">#FF6969Не удалось записать {arquivo}. Резервная копия восстановлена.</t>
+    <t id="upd.sucesso">#00FF00[{nome}] Обновлено до v{nova}! Резервная копия в {pasta}. Перезапуск ресурса...</t>
+    <t id="upd.reinicie">#FFAA00Перезапустите вручную: /restart {recurso}.</t>
+</lang>

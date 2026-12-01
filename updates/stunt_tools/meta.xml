@@ -1,5 +1,5 @@
 <meta>
-    <info author="Maxral" version="1.0.0" name="Stuntage Tools" description="Save/Warp, TAS Replay, Ghost & Freecam Suite" type="script" />
+    <info author="Maxral" version="1.1.0" name="Stuntage Tools" description="Save/Warp, TAS Replay, Ghost & Freecam Suite" type="script" />
     <!-- triggerClientEvent com lista de jogadores (send list) exige servidor >= 1.3.0-9.04570 -->
     <min_mta_version server="1.3.0-9.04570" />
     <!-- Idiomas: lang_c.lua vem ANTES de todos os scripts client (define L / Lf / Lang).
@@ -23,10 +23,33 @@
     <script src="menu_saves.luac" type="client" cache="false" />
     <script src="replay_c.luac" type="client" cache="false" />
     <script src="replay_galeria_c.luac" type="client" cache="false" />
+    <!-- aparencia_c.lua: janela APARÊNCIA (tema, fonte do menu, fundo do menu) -->
+    <script src="aparencia_c.luac" type="client" cache="false" />
+    <!-- ajuda_video_c.lua: janela AJUDA (?) com player do YouTube; HELP_VIDEO_URL no topo do arquivo -->
+    <script src="ajuda_video_c.luac" type="client" cache="false" />
     <file src="localplayer.png" />
-    <!-- Seletor de fonte (CONFIGURAÇÕES > FONTE). Mesmos arquivos no stunt_system: a escolha
-         é sincronizada pelo elementData "hub:fonte". Ausente = a opção some do ciclo. -->
-    <file src="fonts/segoe.ttf" />
-    <file src="fonts/bahnschrift.ttf" />
-    <file src="fonts/calibri.ttf" />
+    <!-- Fontes do menu (CONFIGURAÇÕES > APARÊNCIA), SIL Open Font License (assets/fonts/OFL.txt).
+         download="false": o client só baixa a fonte quando o jogador a escolhe (ou quando o idioma
+         AR pede a Tajawal). A escolha é sincronizada com o stunt_system pelo elementData "hub:fonte". -->
+    <file src="assets/fonts/bahnschrift.ttf" />
+    <file src="assets/fonts/studiosans.otf" />
+    <file src="assets/fonts/play.ttf" download="false" />
+    <file src="assets/fonts/russoone.ttf" download="false" />
+    <file src="assets/fonts/rajdhani.ttf" download="false" />
+    <file src="assets/fonts/tajawal.ttf" download="false" />
+    <!-- Ícones PNG do cabeçalho, das configurações e dos botões de ação -->
+    <file src="assets/icons/help.png" />
+    <file src="assets/icons/settings.png" />
+    <file src="assets/icons/sound_on.png" />
+    <file src="assets/icons/sound_off.png" />
+    <file src="assets/icons/yt.png" />
+    <file src="assets/icons/discord.png" />
+    <file src="assets/icons/save.png" />
+    <file src="assets/icons/delete.png" />
+    <file src="assets/icons/open.png" />
+    <file src="assets/icons/preview.png" />
+    <file src="assets/icons/search.png" />
+    <!-- Fundo personalizado: coloque custom_bg.png na pasta do resource e descomente a linha abaixo
+         (ou cada jogador carrega uma URL em CONFIGURAÇÕES > APARÊNCIA > Fundo do Menu > Personalizado).
+    <file src="custom_bg.png" /> -->
 </meta>

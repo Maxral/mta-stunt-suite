@@ -10,7 +10,7 @@
        and name="..." (name shown in the footer on mouse hover, e.g. Español).
     3. Translate ONLY the TEXT between the tags. Do NOT change the id="...".
     4. Restart the resource (restart stunt_system). The language button shows up by
-       itself in the top-left corner of the Manager (Alt+F2): PT | EN | ES ...
+       itself in the "EN ▾" list in the top-left corner of the Manager (Alt+F2).
   RULES:
     - Any key missing from your file falls back to this en.xml automatically
       (the server console reports how many keys each language is missing).
@@ -30,6 +30,9 @@
     <!-- ============ GENERAL ============ -->
     <!-- Alt+F2 footer when hovering a language button -->
     <t id="ui.idioma_hover">Language: {nome}  •  click to use</t>
+    <t id="ui.fechar_janela">Close window</t>
+    <t id="ui.fechar_menu">Close menu (Alt+F2 or /stunts)</t>
+    <t id="ui.fechar_nota">Close window (Esc)</t>
     <!-- Chat when the resource loads -->
     <t id="geral.iniciado">#00FF00* #FFFFFFScript Started</t>
     <t id="geral.boas_vindas">#FF9900[Stunt System] #AAAAAAStarted! Press #FFFFFFAlt+F2 #AAAAAA(or #FFFFFF/stunts#AAAAAA) to open the Arena Manager and #FFFFFFF2 #AAAAAAto open the Map.</t>
@@ -168,16 +171,97 @@
     <t id="cfg.modo_info_criador">Plugin: creation tools only. No money, ranking, forced spawn or /cv block.</t>
     <t id="cfg.modo_so_admin">Only Admin can change the resource mode.</t>
     <!-- Visual theme -->
-    <t id="cfg.tema_classico">THEME: CLASSIC</t>
-    <t id="cfg.tema_moderno">THEME: MODERN</t>
-    <t id="cfg.tema_minimalista">THEME: MINIMALIST</t>
-    <t id="cfg.tema_hibrido">THEME: HYBRID</t>
-    <t id="cfg.tema_info">Click to switch the window look (also applies to stunt_tools).</t>
-    <t id="cfg.fonte_padrao">FONT: DEFAULT</t>
-    <t id="cfg.fonte_segoe">FONT: SEGOE UI</t>
-    <t id="cfg.fonte_bahnschrift">FONT: BAHNSCHRIFT</t>
-    <t id="cfg.fonte_calibri">FONT: CALIBRI</t>
-    <t id="cfg.fonte_info">Click to change the window text font (also applies to stunt_tools).</t>
+    <!-- {tema} = theme name (apar.tema_*), {nome} = font name -->
+    <t id="cfg.aparencia">APPEARANCE: {tema}</t>
+    <t id="cfg.tema_info">Opens APPEARANCE: theme, menu font and menu background with live preview (also applies to stunt_tools).</t>
+    <t id="cfg.fonte">FONT: {nome}</t>
+    <t id="cfg.fonte_info">Click to cycle the menu font (also applies to stunt_tools).</t>
+    <t id="cfg.som_on">UI SOUND: ON</t>
+    <t id="cfg.som_off">UI SOUND: OFF</t>
+    <t id="cfg.som_info">Click to turn menu sound effects on/off (also applies to stunt_tools and mmth).</t>
+
+    <!-- ============ HEADER ICONS ============ -->
+    <t id="ui.cab_ajuda">Help: video tutorial</t>
+    <t id="ui.cab_som_on">Interface sounds: ON  •  click to mute</t>
+    <t id="ui.cab_som_off">Interface sounds: OFF  •  click to enable</t>
+    <t id="ui.cab_config">Settings</t>
+
+    <!-- ============ APPEARANCE WINDOW (aparencia_c.lua) ============ -->
+    <t id="apar.titulo">APPEARANCE</t>
+    <t id="apar.tema">THEME</t>
+    <t id="apar.fonte">MENU FONT</t>
+    <t id="apar.fundo">MENU BACKGROUND</t>
+    <t id="apar.escurecer">Darken</t>
+    <t id="apar.tema_carbon">Carbon Orange</t>
+    <t id="apar.tema_hibrido">Classic Dark</t>
+    <t id="apar.tema_moderno">Modern</t>
+    <t id="apar.tema_minimalista">Minimalist</t>
+    <t id="apar.tema_classico">Classic</t>
+    <t id="apar.fonte_unicode">Unicode (system)</t>
+    <t id="apar.amostra">The quick brown fox jumps over the lazy dog  ·  0123456789</t>
+    <t id="apar.fonte_fallback">{idioma} needs another alphabet: the menu automatically uses {fonte}.</t>
+    <t id="apar.fundo_solido">Solid</t>
+    <t id="apar.fundo_gradiente">Gradient</t>
+    <t id="apar.fundo_carbono">Carbon</t>
+    <t id="apar.fundo_grade">Grid</t>
+    <t id="apar.fundo_custom">Custom</t>
+    <t id="apar.carregar">LOAD</t>
+    <t id="apar.concluir">DONE</t>
+    <t id="apar.custom_ok">Custom image loaded. Paste another PNG/JPG URL and click LOAD to replace it.</t>
+    <t id="apar.custom_falta">No image yet: paste a PNG/JPG URL and click LOAD (or the server puts custom_bg.png in the resource folder).</t>
+    <t id="apar.bg_baixando">Downloading image...</t>
+    <t id="apar.bg_ok">Background image loaded!</t>
+    <t id="apar.bg_erro_url">Invalid URL: it must start with http:// or https://</t>
+    <t id="apar.bg_erro_rede">Could not download the image (check the link and your connection).</t>
+    <t id="apar.bg_erro_formato">The file is not a PNG or JPG image.</t>
+    <t id="apar.bg_erro_disco">Could not save the image on your PC.</t>
+    <t id="apar.bg_erro_bloqueado">Download blocked: the site was not authorized.</t>
+    <t id="apar.dica">Changes apply instantly to every menu and are saved only on this PC.</t>
+
+    <!-- ============ HELP · VIDEO TUTORIAL (ajuda_video_c.lua) ============ -->
+    <t id="ajudav.titulo">HELP  ·  VIDEO TUTORIAL</t>
+    <t id="ajudav.capitulos">CHAPTERS</t>
+    <t id="ajudav.cap_arena">Arena &amp; Stunt Manager</t>
+    <t id="ajudav.cap_criar">Creating &amp; Editing Stunts</t>
+    <t id="ajudav.cap_sync">Sync &amp; Teleports</t>
+    <t id="ajudav.copiar_link">COPY VIDEO LINK</t>
+    <t id="ajudav.comandos">COMMANDS</t>
+    <t id="ajudav.voltar">BACK TO VIDEO</t>
+    <t id="ajudav.links">LINKS</t>
+    <t id="ajudav.link_copiado">#ff9900[Help] #ffffff{nome} link copied to the clipboard.</t>
+    <t id="ajudav.carregando">Loading video...</t>
+    <t id="ajudav.bloqueado">The video player needs YouTube to be allowed in MTA. Click below to authorize it.</t>
+    <t id="ajudav.autorizar">AUTHORIZE PLAYER</t>
+    <t id="ajudav.erro_browser">The MTA web browser is disabled (Settings &gt; Web Browser).</t>
+    <t id="ajudav.erro_carregar">Could not load the video. Check your connection and authorize the player.</t>
+    <t id="ajudav.sem_video">No tutorial video configured yet (HELP_VIDEO_URL at the top of ajuda_video_c.lua).</t>
+    <t id="ajudav.dica">Click a chapter to jump to that moment of the video. Mouse and scroll wheel work inside the player.</t>
+    <t id="ajudav.cmd_titulo">HELP  ·  COMMANDS &amp; SHORTCUTS</t>
+    <t id="ajudav.cmd_texto">
+        <l>--- MENUS &amp; KEYS ---</l>
+        <l>Alt+F2 or /stunts: opens/closes the Stunt Arena Manager.</l>
+        <l>F2: opens/closes the arena map (scroll: zoom, drag: move, blue house: go to the CV Zone).</l>
+        <l>F11: native GTA map.</l>
+        <l>Manager list: Up/Down arrows move the selection; double click or Enter teleports (team); right click: stunt notes (team).</l>
+        <l>Esc: closes this help or the note window.</l>
+        <l>--- PLAYER COMMANDS ---</l>
+        <l>/mvs [id or name]: highlights a vehicle's stunts in orange (/mvs any, /mvs off).</l>
+        <l>/mark [id or name]: tracks a player on the radar and map (/mark off).</l>
+        <l>/blips: recreates the stunt blips.  /blipsize [1-25]: blip size.</l>
+        <l>/resetstunt [name]: resets your progress on one stunt.</l>
+        <l>/resetallstunts: resets all your stunts in the active arena.</l>
+        <l>/resetstunts: reloads the markers' state from the server.</l>
+        <l>/stuntarena: shows the active arena.</l>
+        <l>--- TEAM / ADMIN COMMANDS ---</l>
+        <l>/resetstunt [name] all: resets a stunt for every player (Admin).</l>
+        <l>/stuntarena [name]: forces the arena name for maps without [STUNTAGE] (/stuntarena off: automatic).</l>
+        <l>/stuntdiag [name]: shows every copy of a stunt on the server and what the database has.</l>
+        <l>/cvdiag: CV Zone diagnostics (why /cv is allowed or not).</l>
+        <l>/atualizarstunt: checks GitHub and updates the resource (Admin).</l>
+        <l>--- TIPS ---</l>
+        <l>Create the stunts in the Map Editor, save the map as [STUNTAGE]Name and click SYNC MAP in the Manager.</l>
+        <l>Settings &amp; Difficulties: value caps ($), resource mode, APPEARANCE, font, UI sound and progress reset.</l>
+    </t>
     <t id="cfg.reset_btn">RESET MY PROGRESS</t>
     <t id="cfg.reset_confirmar">CONFIRM RESET?</t>
     <t id="cfg.reset_info">Deletes only your completed stunts in this arena (team status and other players are unchanged).</t>
