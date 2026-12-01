@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Map Tools Hub (MMST) - LANGUAGE: English   *** DEFAULT / FALLBACK FILE ***
+  Any key missing from another language falls back to this file. Keep it complete.
+  New language: copy to lang/<code>.xml, change code="" and name="", translate only the text
+  (never the id="..."), restart the resource. {tokens} are filled in by the script.
+  #RRGGBB changes the chat color. In XML write &lt; &gt; &amp; for < > &.
+-->
+<lang code="EN" name="English">
+
+    <t id="geral.boas_vindas">#FF7A00[Map Tools Hub] #AAAAAAStarted! Press #FFFFFF{tecla} #AAAAAA(or #FFFFFF/mth#AAAAAA) to open the 3D Map Editor.</t>
+
+    <!-- ============ MAIN MENU ============ -->
+    <t id="ui.subtitulo">Map: {mapa}</t>
+    <t id="ui.mapa_nao_salvo">(new map - not saved yet)</t>
+    <t id="ui.modo_stuntage">MODE: STUNTAGE</t>
+    <t id="ui.modo_full">MODE: FULL (ALL)</t>
+    <t id="ui.nova_mecanica">NEW MECHANIC</t>
+    <t id="ui.elementos">MAP ELEMENTS ({n})</t>
+    <t id="ui.buscar_lista">Search: name, group, type...</t>
+    <t id="ui.lista_sem_resultado">Nothing matches this search / filter. Clear the search (×) or switch the filter.</t>
+    <t id="ui.filtro_padrao">Groups</t>
+    <t id="ui.filtro_recentes">Newest</t>
+    <t id="ui.filtro_antigos">Oldest</t>
+    <t id="ui.filtro_grupos">Only groups</t>
+    <t id="ui.filtro_tipo">By type</t>
+    <t id="ui.filtro_padrao_dica">Default (groups together)  ·  arrows / DEL</t>
+    <t id="ui.filtro_recentes_dica">Newest first (last created on top)</t>
+    <t id="ui.filtro_antigos_dica">Oldest first (first created on top)</t>
+    <t id="ui.filtro_grupos_dica">Only groups (hides loose elements)</t>
+    <t id="ui.filtro_tipo_dica">By type (Air Jump, Turbo Boost, Moving Object...)</t>
+    <t id="ui.lista_vazia">Nothing here yet. Click a mechanic above: the menu closes and you place it right in the world.</t>
+    <t id="ui.nada_selecionado">Select an element on the left (double-click opens the Inspector), or create a new mechanic.</t>
+    <t id="ui.modo_on">EDIT MODE: ON</t>
+    <t id="ui.modo_off">EDIT MODE: OFF</t>
+    <t id="ui.preview_todos">PREVIEW ALL</t>
+    <t id="ui.testar">TEST</t>
+    <t id="ui.parar">STOP</t>
+    <t id="ui.inspetor">INSPECTOR</t>
+    <t id="ui.menu">MENU</t>
+    <t id="ui.duplicar">DUPLICATE</t>
+    <t id="ui.add_script">+ ADD SCRIPT</t>
+    <t id="ui.add_script_titulo">Add script on this anchor / group</t>
+    <t id="ui.add_script_titulo_mapa">Add whole-map skill to this group</t>
+    <t id="ui.grupo_badge">GROUP {n}</t>
+    <t id="ui.grupo_global">GLOBAL {n}</t>
+    <t id="ui.desatrelar">UNLINK</t>
+    <t id="ui.apagar">DELETE</t>
+    <t id="ui.exportar">EXPORT TO MAP</t>
+    <t id="ui.pos">POS</t>
+    <t id="ui.mira">AIM</t>
+    <t id="ui.veic">VEH</t>
+    <t id="ui.sim">ON</t>
+    <t id="ui.nao">OFF</t>
+    <t id="ui.selecionar">SELECT</t>
+    <t id="ui.cancelar">CANCEL</t>
+    <t id="ui.criar_ancora">CREATE</t>
+    <t id="ui.ancora_ok">Anchor in the Map Editor: arrows / PgUp / PgDn / rotate / scale</t>
+    <t id="ui.ancora_nenhuma">No anchor - click CREATE to move it like an object</t>
+    <t id="ui.ancora_sem_editor">Map Editor closed - use POS / AIM / mouse wheel</t>
+    <t id="ui.objeto_removido">Original object removed - click SELECT to link another</t>
+    <t id="ui.sfx_on">SFX: ON</t>
+    <t id="ui.sfx_off">SFX: OFF</t>
+    <t id="ui.config">CONFIG</t>
+    <t id="ui.ferramentas">TOOLS</t>
+    <t id="ui.ferramentas_dica">CONFIG: enable / disable modules</t>
+
+    <!-- ============ CONFIG PAGE (SFX, modules, credits) ============ -->
+    <t id="cfg.audio">INTERFACE AUDIO</t>
+    <t id="cfg.sfx_nome">Interface sounds</t>
+    <t id="cfg.sfx_desc">Click, hover and open / close panels (native GTA sounds).</t>
+    <t id="cfg.export">EXPORT</t>
+    <t id="cfg.hudExport_nome">Skill HUD in the export</t>
+    <t id="cfg.hudExport_desc">OFF: mmst_script.lua is generated without the JUMP / BOOST bar (no screen drawing code at all).</t>
+    <t id="cfg.modulos">INTEGRATED MODULES</t>
+    <t id="cfg.modulos_dica">Saved on this PC. OFF = binds, commands and rendering 100% disabled. KEY: click it and press the new key or combo (Esc cancels, right-click = default).</t>
+    <t id="cfg.on">ON</t>
+    <t id="cfg.off">OFF</t>
+    <t id="cfg.abrir">OPEN</t>
+    <t id="cfg.atalho">Shortcut: {tecla}</t>
+    <t id="cfg.st_off">Disabled</t>
+    <t id="cfg.st_ativo">Ready</t>
+    <t id="cfg.st_editor">Waiting for the Map Editor</t>
+    <t id="cfg.st_standalone">Conflict: standalone '{res}' is running</t>
+    <t id="cfg.st_erro">Loaded with errors ({n}) - see /debugscript 3</t>
+    <t id="cfg.st_falha">Failed to load</t>
+    <t id="cfg.creditos">CREDITS &amp; COLLABORATION</t>
+    <t id="cfg.creditos_dica">Open-source tools integrated into MMST, credited to their original authors.</t>
+    <t id="cfg.por">by {autor}</t>
+    <t id="cfg.licenca">Integrated modules keep their original code and credits.</t>
+    <t id="cfg.voltar">BACK (Esc)</t>
+    <t id="ui.tecla">KEY: {tecla}</t>
+    <t id="ui.tecla_ouvindo">PRESS A KEY...</t>
+    <t id="ui.ao_tocar">ON TOUCH</t>
+    <t id="ui.sem_objeto">No object - click SELECT and pick one in the world</t>
+    <t id="ui.objeto_info">Model {model}  ·  ID {id}</t>
+    <t id="ui.banner_selecao">Aim at an object and click to link it  ·  F = Map Editor cursor  ·  Right-click / ESC cancels</t>
+    <t id="ui.clique_para_selecionar">CLICK TO SELECT</t>
+    <t id="ui.destino">DESTINATION</t>
+    <t id="ui.camera">CAMERA</t>
+    <t id="ui.todos_veiculos">All Vehicles</t>
+    <t id="ui.buscar_veiculo">Search by name or ID (e.g. turismo, 522)...</t>
+    <t id="insp.dica_cursor">Use the Map Editor cursor (F) to edit here</t>
+
+    <t id="modal.apagar_titulo">Delete element?</t>
+    <t id="modal.apagar_texto">"{nome}" and its anchors will be removed from this map.</t>
+    <t id="modal.apagar_raiz_titulo">Delete the whole group?</t>
+    <t id="modal.apagar_raiz_texto">"{nome}" is the main script of its group. Deleting it also removes the {n} script(s) attached to it, and their shared anchor.</t>
+    <t id="modal.sem_objeto_titulo">No object selected</t>
+    <t id="modal.sem_objeto_texto">No object was selected. Do you want to remove this script from the list?</t>
+    <t id="modal.sim">YES (Enter)</t>
+    <t id="modal.nao">NO (Esc)</t>
+    <t id="modal.confirmar">DELETE (Enter)</t>
+    <t id="modal.cancelar">CANCEL (Esc)</t>
+
+    <!-- ============ MECHANIC TYPES ============ -->
+    <t id="tipo.moving">Moving Object</t>
+    <t id="tipo.rotating">Rotating Object</t>
+    <t id="tipo.teleport">Smart Teleport</t>
+    <t id="tipo.airjump">Air Jump</t>
+    <t id="tipo.wallride">Wall-Ride</t>
+    <t id="tipo.boost">Turbo Boost</t>
+    <t id="tipo.gravity">Gravity Zone</t>
+    <t id="tipo.aircontrol">Air Control Assist</t>
+    <t id="tipo.text3d">3D Text</t>
+    <t id="tipo.particle">Particle Effect</t>
+    <t id="tipo.slowmo">Slowmotion Zone</t>
+    <t id="tipo.ambiente">Environment</t>
+    <t id="tipo.camera">Camera Zone</t>
+
+    <t id="tipo.movingvehicle">Moving Vehicle</t>
+    <t id="desc.moving">Moves an existing object to an offset and back (loop, proximity or marker).</t>
+    <t id="desc.rotating">Spins an existing object continuously on X / Y / Z.</t>
+    <t id="desc.teleport">Zone or marker that sends the vehicle to a position + rotation.</t>
+    <t id="desc.airjump">Blue marker: jumps on touch. 3D zone or whole map: Jump Skill on a key (LSHIFT) with ground/air/multi jump, charges and duration.</t>
+    <t id="desc.wallride">Inside the box the car sticks to side walls and keeps driving.</t>
+    <t id="desc.boost">Blue marker: boost on touch. 3D zone or whole map: Boost Skill on a key (LCTRL), instant, hold or chargeable, any direction.</t>
+    <t id="desc.gravity">Changes vehicle gravity only while inside the box.</t>
+    <t id="desc.aircontrol">Inside the box W/S and A/D rotate the car in the air, with auto-stabilizing.</t>
+    <t id="desc.text3d">Floating text in the world.</t>
+    <t id="desc.particle">GTA particle effect (fire, smoke, water...).</t>
+    <t id="desc.slowmo">Slows the game down while inside the box.</t>
+    <t id="desc.ambiente">Weather, time, sky, water and clouds inside the box (or on the whole map).</t>
+    <t id="desc.camera">Fixed cinematic camera while inside the box.</t>
+
+    <t id="desc.movingvehicle">A real vehicle that moves like a Moving Object (loop, proximity or marker).</t>
+    <!-- ============ FIELDS ============ -->
+    <t id="campo.nome">Name</t>
+    <t id="campo.veiculos">Vehicles</t>
+    <t id="campo.obj">Object</t>
+    <t id="campo.ancora_o">Anchor</t>
+    <t id="campo.ancora_d">Anchor (target)</t>
+    <t id="campo.c">Position</t>
+    <t id="campo.tam">Half size X Y Z</t>
+    <t id="campo.yaw">Rotation (deg)</t>
+    <t id="campo.pitch">Pitch (deg)</t>
+    <t id="campo.esc">Scale</t>
+    <t id="campo.off">Destination offset</t>
+    <t id="campo.rotOff">Rotation offset</t>
+    <t id="campo.gatilho">Trigger</t>
+    <t id="campo.raio">Radius</t>
+    <t id="campo.mk">Marker position</t>
+    <t id="campo.mkTam">Marker size</t>
+    <t id="campo.duracao">Duration (ms)</t>
+    <t id="campo.easing">Easing</t>
+    <t id="campo.voltar">Return to start</t>
+    <t id="campo.pausa">Pause (ms)</t>
+    <t id="campo.vel">Speed (deg/s) X Y Z</t>
+    <t id="campo.modo">Origin</t>
+    <t id="campo.dst">Destination</t>
+    <t id="campo.dstr">Dest. rotation</t>
+    <t id="campo.velModo">Vehicle speed</t>
+    <t id="campo.mult">Multiplier</t>
+    <t id="campo.cargas">Charges</t>
+    <t id="campo.forca">Strength</t>
+    <t id="campo.distancia">Distance</t>
+    <t id="campo.direcao">Direction</t>
+    <t id="campo.inclinacao">Pitch (deg)</t>
+    <t id="campo.aplicacao">Apply</t>
+    <t id="campo.tecla">Skill on key (off = pad)</t>
+    <t id="campo.recarga">Cooldown (ms)</t>
+    <t id="campo.grav">Gravity X Y Z</t>
+    <t id="campo.estabilizar">Auto-stabilize</t>
+    <t id="campo.soNoAr">Only in the air</t>
+    <t id="campo.texto">Text</t>
+    <t id="campo.cor">Color R G B</t>
+    <t id="campo.tamTexto">Text size</t>
+    <t id="campo.efeito">Effect</t>
+    <t id="campo.rot">Rotation X Y Z</t>
+    <t id="campo.velocidade">Game speed</t>
+    <t id="campo.global">Whole map</t>
+    <t id="campo.clima">Weather ID</t>
+    <t id="campo.hora">Hour</t>
+    <t id="campo.minuto">Minute</t>
+    <t id="campo.cam">Camera position</t>
+    <t id="campo.camr">Camera rotation</t>
+    <t id="campo.olhar">Look at</t>
+
+    <t id="campo.modelo">Vehicle model</t>
+    <t id="campo.ceuOn">Custom sky</t>
+    <t id="campo.ceuTopo">Sky top R G B</t>
+    <t id="campo.ceuBase">Sky horizon R G B</t>
+    <t id="campo.aguaOn">Custom water</t>
+    <t id="campo.agua">Water color R G B</t>
+    <t id="campo.aguaA">Water opacity</t>
+    <t id="campo.nuvens">Clouds</t>
+    <t id="campo.fxVel">Effect speed</t>
+    <t id="campo.fxDens">Effect density</t>
+    <t id="campo.shake">Camera shake</t>
+    <t id="campo.escopo">Scope</t>
+    <t id="campo.soDentro">Only inside zone</t>
+    <t id="campo.teclaNome">Activation key</t>
+    <t id="campo.modoPulo">Mode</t>
+    <t id="campo.condUso">Usage condition</t>
+    <t id="campo.resetChao">Reset on land</t>
+    <t id="campo.grupoNome">Group name</t>
+    <t id="campo.modoRecarga">Recharge mode</t>
+    <t id="campo.tempoRecarga">Recharge time (ms)</t>
+    <t id="campo.tempoCargaPulo">Charge time (ms)</t>
+    <t id="campo.forcaMin">Minimum force (%)</t>
+    <t id="campo.postRechargeDelay">Delay after recharge (ms)</t>
+    <t id="campo.combo">Combo unlock</t>
+    <t id="campo.comboN">Charges of the other</t>
+    <t id="campo.comboCarga">Trigger charge (N)</t>
+    <t id="campo.travarNoCiclo">Lock on partner restart</t>
+    <t id="campo.hud">Show HUD on screen</t>
+    <t id="campo.comboDevolver">Using it refills the other</t>
+    <t id="campo.altura">Vertical height</t>
+    <t id="campo.empurrao">Forward push</t>
+    <t id="campo.tempo">Duration (s)</t>
+    <t id="campo.comportamento">Behavior</t>
+    <t id="campo.energia">Energy (s)</t>
+    <t id="campo.regen">Energy refill (s)</t>
+    <t id="campo.tempoCarga">Full charge (ms)</t>
+    <t id="campo.preset">Preset</t>
+    <t id="campo.escala">Charge scaling</t>
+    <t id="campo.fator">Multiplier</t>
+    <t id="campo.curva">Curve</t>
+    <t id="campo.previa">Preview</t>
+    <t id="campo.carga">Charge {n}</t>
+    <t id="dica.fator">0.5 = halves · 1.5 = +50% · 2.0 = doubles</t>
+    <t id="dica.raio">units</t>
+    <t id="dica.mkTam">radius</t>
+    <t id="dica.duracao">1000 = 1 second</t>
+    <t id="dica.pausa">wait at each end</t>
+    <t id="dica.mult">1.0 = keep</t>
+    <t id="dica.cargas">0 = unlimited (cooldown only) · up to 10</t>
+    <t id="dica.tempoRecarga">1 charge back every X ms after use</t>
+    <t id="dica.postRechargeDelay">0 = no extra wait</t>
+    <t id="dica.comboN_pulo">Air Jump jumps to unlock</t>
+    <t id="dica.comboN_boost">Turbo Boost uses to unlock</t>
+    <t id="dica.comboCarga">1 = 1st use · 2 = 2nd... · releases once per cycle</t>
+    <t id="dica.forca">wheel: Shift x10 · Alt x0.1</t>
+    <t id="dica.distancia">units</t>
+    <t id="dica.inclinacao">+ up / - down</t>
+    <t id="dica.recarga">time between boosts</t>
+    <t id="dica.yaw">0 = north</t>
+    <t id="dica.pitch">+ up / - down</t>
+    <t id="dica.esc">multiplies the size</t>
+    <t id="dica.tamTexto">scale</t>
+    <t id="dica.velocidade">1.0 = normal · 0.3 = slow</t>
+    <t id="dica.clima">0 - 255</t>
+    <t id="dica.hora">0 - 23</t>
+    <t id="dica.minuto">0 - 59</t>
+
+    <t id="dica.modelo">400 - 611 (411 = Infernus)</t>
+    <t id="dica.aguaA">0 - 255</t>
+    <t id="dica.fxVel">1.0 = normal</t>
+    <t id="dica.fxDens">1.0 = normal</t>
+    <t id="dica.shake">0 = none · 255 = max</t>
+    <t id="dica.teclaNome">click, then press any key (Esc cancels)</t>
+    <t id="dica.recargaPulo">time between jumps</t>
+    <t id="dica.recargaToque">min. time between touches</t>
+    <t id="dica.empurrao">0 = off · - pushes back</t>
+    <t id="dica.tempo">0 = unlimited · HUD countdown</t>
+    <t id="dica.energia">holding time on a full bar</t>
+    <t id="dica.regen">time to refill the bar</t>
+    <t id="dica.tempoCarga">hold time for 100%</t>
+    <t id="dica.forcaHold">push per second held</t>
+    <t id="op.zona">3D Zone</t>
+    <t id="op.marker">Marker</t>
+    <t id="op.loop">Continuous loop</t>
+    <t id="op.proximidade">Proximity</t>
+    <t id="op.manter">Keep</t>
+    <t id="op.multiplicar">Multiply</t>
+    <t id="op.zerar">Stop the car</t>
+    <t id="op.veiculo">Vehicle forward</t>
+    <t id="op.fixa">Zone rotation</t>
+    <t id="op.somar">Add to speed</t>
+    <t id="op.definir">Set speed</t>
+    <t id="op.ligar">Force on</t>
+    <t id="op.desligar">Force off</t>
+    <t id="op.seguir">Follow the player</t>
+    <t id="op.fixo">Fixed direction</t>
+    <t id="op.mapa">Whole map</t>
+    <t id="op.ar">Air only</t>
+    <t id="op.chao">Ground only</t>
+    <t id="op.ambos">Any (Ground + Air)</t>
+    <t id="op.cc_ambos">Any</t>
+    <t id="op.cc_chao">Ground</t>
+    <t id="op.cc_ar">Air</t>
+    <t id="op.instantaneo">Instant</t>
+    <t id="op.segurar">Hold (steady)</t>
+    <t id="op.carregar">Chargeable</t>
+    <t id="op.cima">Up</t>
+    <t id="op.baixo">Down</t>
+    <t id="op.esquerda">Left</t>
+    <t id="op.direita">Right</t>
+    <t id="op.wasd">Directional (Vehicle)</t>
+    <t id="op.wasd_hibrido">Hybrid Directional (W/S Vehicle + A/D Horizontal)</t>
+    <t id="op.wasd_horizontal">Constant Directional (Horizontal)</t>
+    <t id="op.p_custom">Custom</t>
+    <t id="op.pj_duplo">Classic Double Jump</t>
+    <t id="op.pj_decay">Decaying Jump (Decay)</t>
+    <t id="op.pj_cresc">Rising Super Jump</t>
+    <t id="op.pj_inf">Infinite Air Hop</t>
+    <t id="op.pb_multi">Multi-Stage Nitro</t>
+    <t id="op.pb_overheat">Overheat / Decay</t>
+    <t id="op.pb_carga">Chargeable</t>
+    <t id="op.pb_down">Downforce</t>
+    <t id="op.uniforme">Uniform (constant)</t>
+    <t id="op.progressivo">Progressive (multiplier)</t>
+    <t id="op.individual">Per charge</t>
+    <t id="op.geometrica">Multiplicative (geometric)</t>
+    <t id="op.linear">Linear (additive)</t>
+    <t id="op.herdar">Global direction</t>
+    <t id="op.pouso">On land</t>
+    <t id="op.tempo">Timer / Cooldown</t>
+    <t id="op.reentrar">On zone re-enter / respawn</t>
+    <t id="op.grupo">Linked trigger (group)</t>
+    <t id="op.livre">Free (independent)</t>
+    <t id="op.usar">After using X of the other</t>
+    <t id="op.esgotar">After emptying the other</t>
+    <t id="op.carga">After charge N of the other</t>
+
+    <!-- ============ MESSAGES ============ -->
+    <t id="aviso.sem_permissao">You are not allowed to use Map Tools Hub (ACL group Admin or authorized mapper).</t>
+    <t id="aviso.escolha_objeto">Click the object in the world that this mechanic will animate.</t>
+    <t id="aviso.objeto_removido">Original object removed from the map. Click SELECT to link another one.</t>
+    <t id="aviso.objeto_sem_id">This object has no ID in the Map Editor, so it cannot be linked.</t>
+    <t id="aviso.tecla_definida">Open key set to {tecla}. /mth always works.</t>
+    <t id="geral.boas_vindas_ferr">#FF7A00[Map Tools Hub] #AAAAAATools: {lista}</t>
+    <t id="aviso.tecla_ferr">{nome}: key set to {tecla}.</t>
+    <t id="aviso.tecla_conflito">{tecla} is already used by {nome}. Pick another key.</t>
+    <t id="aviso.smt_on">Maxral Map Script Tool (MMST) enabled.</t>
+    <t id="aviso.smt_off">Maxral Map Script Tool (MMST) disabled: dock, Edit Mode, 3D rendering and mechanics off. The open key and /mth still work.</t>
+    <t id="aviso.smt_desligado">Maxral Map Script Tool (MMST) is OFF. Turn it ON in CONFIG to create mechanics.</t>
+    <t id="aviso.objeto_ok">Object {model} linked.</t>
+    <t id="aviso.ancora_criada">Anchor created and selected: move it with the arrows / PgUp / PgDn.</t>
+    <t id="aviso.script_apagado_ancora">Anchor deleted in the Map Editor: script "{nome}" removed too.</t>
+    <t id="aviso.scripts_apagados_ancora">Anchor deleted in the Map Editor: {n} scripts removed too.</t>
+    <t id="aviso.script_adicionado">{tipo} added on the same anchor.</t>
+    <t id="aviso.script_adicionado_grupo">{tipo} added to the whole-map group.</t>
+    <t id="aviso.desatrelado">"{nome}" unlinked: it is now an independent script.</t>
+    <t id="aviso.escopo_bloqueado">Cannot switch the group to Whole map: {tipo} only works in a 3D Zone. Unlink or delete it first.</t>
+    <t id="aviso.exportando">Exporting...</t>
+    <t id="aviso.exportado">Exported {n} element(s) to {pasta}</t>
+    <t id="aviso.exportado_meta">Paste these lines into the map's meta.xml (copied to the clipboard):</t>
+    <t id="aviso.exportado_auto">Exported and configured automatically in :{mapa}/meta.xml! ({arquivo})</t>
+    <t id="aviso.exportado_resumo">{arquivo}: {n} lines, only with: {lista}.</t>
+    <t id="aviso.exportar_gerar_erro">Could not generate mmst_script.lua: {erro}. Nothing was changed in the map.</t>
+    <t id="aviso.exportado_fallback">Could not write to :{mapa}/meta.xml (map still zipped, or no permission). Extract the map folder and export again, or copy the files from {pasta}.</t>
+    <t id="aviso.exportado_sem_mapa">This map has not been saved in the Map Editor yet, so there is no map folder to configure. Save the map and export again, or use the files from {pasta}.</t>
+    <t id="aviso.exportar_vazio">Nothing to export: this map has no MMST elements.</t>
+    <t id="aviso.exportar_erro">Export failed (could not write the files).</t>
+    <t id="aviso.limite">Element limit reached ({n}).</t>
+    <t id="aviso.mapa_invalido">Invalid map name.</t>
+    <t id="aviso.mapa_definido">Now editing the mechanics of map '{mapa}'.</t>
+    <t id="aviso.uso_smtmap">Current map: {mapa}. Usage: /smtmap &lt;map resource name&gt;</t>
+    <t id="aviso.mod_ligado">{nome} enabled.</t>
+    <t id="aviso.mod_desligado">{nome} disabled: binds, commands and rendering removed.</t>
+    <t id="aviso.mod_aguardando">{nome} enabled: it starts as soon as the Map Editor is running.</t>
+    <t id="aviso.mod_standalone">{nome} not started: the standalone resource '{res}' is running. Stop it to use the integrated one.</t>
+    <t id="aviso.mod_erro">{nome} started with errors. See /debugscript 3.</t>
+    <t id="aviso.mod_aberto">{nome} opened.</t>
+    <t id="aviso.mod_aberto_cursor">{nome} opened. Press F (Map Editor cursor) to use its window.</t>
+    <t id="aviso.mod_carregando">{nome} is still starting, try again in a moment.</t>
+    <t id="aviso.mod_inativo">{nome} is not active. Enable it in CONFIG.</t>
+
+    <!-- ============ HELP BAR (strip shown on mouse hover) ============ -->
+    <t id="ajuda.atual">Now:</t>
+    <t id="ajuda.idle_menu">Hover any button, mechanic or field to see here what it does and an example. Click a mechanic under NEW MECHANIC to create it; select an element in the list to edit its properties on the right.</t>
+    <t id="ajuda.idle_insp">Hover any field to see what it does. The tabs at the top switch between the scripts of the same group or anchor; MENU opens the Main Menu.</t>
+    <t id="ajuda.criar">{nome}: {desc} Click to create it; the menu closes and you place it straight in the world.</t>
+    <t id="ajuda.lista_busca">Search: filters the list as you type, by script name, group name or mechanic type. Examples: jump, boost, group 1, ramp.</t>
+    <t id="ajuda.lista_item">Click to select and edit the properties on the right; double click opens the Inspector. Use the up and down arrows to browse and Delete to remove.</t>
+    <t id="ajuda.lista_item_grupo">Script of a linked group (orange outline). The first one in the group is the main script: deleting it deletes the whole group, after a confirmation. Double click opens the Inspector with the group tabs.</t>
+    <t id="ajuda.filtro_padrao">Groups (default): normal order, keeping the scripts of each group together, with the orange outline and the tree linking the main script to its children. Click to change the filter.</t>
+    <t id="ajuda.filtro_recentes">Newest: shows from the last created script to the first, without grouping. Temporary filter: the list goes back to Groups when you restart the game.</t>
+    <t id="ajuda.filtro_antigos">Oldest: shows from the first created script to the last, without grouping. Temporary filter: the list goes back to Groups when you restart the game.</t>
+    <t id="ajuda.filtro_grupos">Only groups: hides loose scripts and shows only the linked combos. Handy to review every group of the map quickly.</t>
+    <t id="ajuda.filtro_tipo">By type: groups the list by mechanic (Air Jump, Turbo Boost, Moving Object...), with a header for each type. Scripts of a group show the group name beside them.</t>
+    <t id="ajuda.btn.edicao">Edit Mode: turns the 3D drawings and the mechanic anchors on the map on or off. On, you see and select everything; off, the world is clean for real testing.</t>
+    <t id="ajuda.btn.preview">Preview all: animates every moving and rotating object at once, even while editing in the Map Editor, so you see the final result without testing them one by one.</t>
+    <t id="ajuda.btn.config">Settings: interface sounds, integrated modules (MSTU and others), the menu open key, credits and the APPEARANCE tab (theme, menu font and background).</t>
+    <t id="ajuda.btn.testar">Test: runs this object's animation now, to see the movement before exporting. Click STOP to go back to normal.</t>
+    <t id="ajuda.btn.parar">Stop: ends the test and puts the object back in its original position.</t>
+    <t id="ajuda.btn.inspetor">Inspector: opens the compact panel on the right with this script (and the group tabs) and closes the menu, so you can edit while looking at the map.</t>
+    <t id="ajuda.btn.duplicar">Duplicate: creates an independent copy of the selected script, with its own anchor and outside any group. To create a linked script use + ADD SCRIPT.</t>
+    <t id="ajuda.btn.add">Add script: creates another script in the same place (same anchor) or in the same Whole map group, forming a linked group. Example: a Turbo Boost together with the Air Jump to make combos.</t>
+    <t id="ajuda.btn.apagar">Delete: removes the selected script and the anchors nobody else uses. If it is the main script of a group, it deletes the whole group, after asking for confirmation.</t>
+    <t id="ajuda.btn.exportar">Export to map: generates a single mmst_script.lua with only the code of this map mechanics, writes it into the map folder and leaves its meta.xml with a single line. If the map is zipped, it creates the copy in export_ for you to copy.</t>
+    <t id="ajuda.btn.modo">Mode: STUNTAGE shows only the stunt mechanics (movement, teleport, Air Jump, Turbo Boost...). FULL shows all of them, including 3D text, particles, camera, ambient and slow motion.</t>
+    <t id="ajuda.btn.idioma">Interface language: English, Português, Español, Русский or العربية. Applies to every Map Tools Hub menu, including this help bar and the skill HUD.</t>
+    <t id="ajuda.btn.fechar">Close the menu. To open it again use Alt+F5 or the /mth command.</t>
+    <t id="ajuda.btn.arrastar">Drag the title bar to move this window.</t>
+    <t id="ajuda.btn.ferramenta">{nome}: opens this integrated tool. The key shown on the button is its shortcut; it can be changed on the settings page.</t>
+    <t id="ajuda.btn.menu_insp">Opens or closes the Main Menu without leaving the Inspector.</t>
+    <t id="ajuda.btn.fechar_insp">Closes the Inspector. Your values were already saved automatically.</t>
+    <t id="ajuda.btn.aba">{nome}: switches to this script of the group or of the same anchor. Linked scripts share position, size and scope.</t>
+    <t id="ajuda.btn.desatrelar">Unlink: takes this script out of the group and makes it 100% independent (in 3D Zone it gets its own anchor). Only child scripts can be unlinked; the main one cannot.</t>
+
+    <!-- ============ HELP: FIELDS ============ -->
+    <t id="ajuda.campo.nome">Name: how this script appears in the MAP ELEMENTS list. Use clear names, for example Final ramp boost, to find it quickly later.</t>
+    <t id="ajuda.campo.grupoNome">Group name: name of the linked group, shown on the orange badge of the list. Applies to every script of the group. Leave it empty to go back to the default name (GROUP 1, GLOBAL 1...).</t>
+    <t id="ajuda.campo.veiculos">Vehicles: which vehicles trigger this script (all by default). Click + to pick specific models. Example: only the Infernus (411) can use this Boost.</t>
+    <t id="ajuda.campo.escopo">Scope: 3D Zone only works inside a box or marker placed in the world. Whole map works anywhere on the map, with no anchor. In a group, changing the scope changes it for every linked script at once.</t>
+    <t id="ajuda.op.escopo.zona">3D Zone: the script acts only inside the zone you place.</t>
+    <t id="ajuda.op.escopo.mapa">Whole map: the script acts on the whole map, with no zone or anchor.</t>
+    <t id="ajuda.campo.modo">Origin: 3D Zone uses a box with size and rotation. Marker uses a round marker on the ground. The blue marker gives the impulse the moment you touch it, with no key; the 3D Zone unlocks key, charges and every option.</t>
+    <t id="ajuda.op.modo.zona">3D Zone: box with size and rotation.</t>
+    <t id="ajuda.op.modo.marker">Marker: circle on the ground, only its size.</t>
+    <t id="ajuda.campo.c">Position: X Y Z coordinates of the center. POS uses where your character is and AIM uses the point the camera looks at. You can also move the anchor with the arrow keys in the Map Editor.</t>
+    <t id="ajuda.campo.tam">Half size: half of the box size on X, Y and Z. Example: 3 3 3 makes a 6 by 6 by 6 meter box. The mouse wheel adjusts the selected field.</t>
+    <t id="ajuda.campo.yaw">Rotation: zone rotation in degrees (0 = north). VEH copies your vehicle heading. For a Boost with the Zone rotation direction, it sets where the impulse goes.</t>
+    <t id="ajuda.campo.esc">Scale: multiplies the size of the whole zone. 2 = double. Handy to adjust the zone without redoing the measures.</t>
+    <t id="ajuda.campo.mkTam">Marker size: radius of the round marker, in meters.</t>
+    <t id="ajuda.campo.preset">Preset: ready-made setups, like the classic Double Jump or staged Nitro. It only fills the fields below; afterwards everything stays editable and the preset goes back to Custom.</t>
+    <t id="ajuda.campo.soDentro">Only inside zone: on, the skill works only inside the zone and goes away when you leave. Off, once you enter you keep the skill outside it until the time or the charges run out.</t>
+    <t id="ajuda.campo.teclaNome">Activation key: click and press the key you want (Esc cancels). LSHIFT and LCTRL work on their own. Default: jump on Shift and boost on Ctrl.</t>
+    <t id="ajuda.campo.modoPulo">Usage condition: when the jump can be used. Any = on the ground or in the air. Ground only = with the wheels on the asphalt. Air only = only in flight, like the classic double jump. With Per charge scaling each charge has its own.</t>
+    <t id="ajuda.campo.condUso">Usage condition: when the boost can be used. Outside the condition it does not fire and does not spend a charge. Example: Air only blocks the boost on the ground. With Per charge scaling each charge has its own condition.</t>
+    <t id="ajuda.op.condUso.ambos">Any: works on the ground and in the air.</t>
+    <t id="ajuda.op.condUso.chao">Ground only: only with the wheels touching the ground.</t>
+    <t id="ajuda.op.condUso.ar">Air only: only while the vehicle is flying.</t>
+    <t id="ajuda.campo.cargas">Charges: how many times the skill can be used before recharging. 0 = unlimited (only the cooldown between uses applies). Maximum 10. Example: 2 charges on the Air Jump = double jump.</t>
+    <t id="ajuda.campo.modoRecarga">Recharge mode: defines when spent charges come back. It can be on land, by time, on zone re-enter or when another script of the group releases it. Only shown with limited charges.</t>
+    <t id="ajuda.op.modoRecarga.pouso">On land: charges come back when the wheels touch the ground after a flight. Spending on the ground does not recharge right away.</t>
+    <t id="ajuda.op.modoRecarga.tempo">Timer: 1 charge comes back every X milliseconds after use (see Recharge time).</t>
+    <t id="ajuda.op.modoRecarga.reentrar">On zone re-enter: never recharges by itself; only comes back when you leave and enter the zone again (or on respawn, in Whole map).</t>
+    <t id="ajuda.op.modoRecarga.grupo">Linked trigger: charges only come back when the Combo unlock rule is met by the other script.</t>
+    <t id="ajuda.campo.tempoRecarga">Recharge time: milliseconds until 1 charge comes back in Timer mode. Example: 3000 = 3 seconds per charge.</t>
+    <t id="ajuda.campo.comportamento.airjump">Behavior: Instant jumps as soon as you press the key. Chargeable fills a force bar while you hold the key and jumps on release, with height and forward push proportional to the charge. Hold (continuous) applies continuous vertical thrust while the key is held, draining the Energy bar.</t>
+    <t id="ajuda.campo.tempoCarga.airjump">Charge time (ms): how long you must hold the key to reach 100 percent of the jump force in Chargeable mode.</t>
+    <t id="ajuda.campo.forcaMin">Minimum force (%): force of a jump released right away in Chargeable mode. 20 = even a quick tap gives 20 percent of the jump.</t>
+    <t id="ajuda.campo.energia.airjump">Energy (s): how many seconds you can hold the jump thrust with a full bar.</t>
+    <t id="ajuda.campo.regen.airjump">Energy recharge (s): time the bar takes to refill after you release, following the Recharge mode (landing or timer).</t>
+    <t id="ajuda.campo.postRechargeDelay">Delay after recharge: milliseconds the jump stays locked after the charges are refilled (landing, re-entering the zone, cycle restart). The HUD shows the time left (JUMP: WAIT 1.2s). 0 = no extra wait. Example: 1000 = 1 second.</t>
+    <t id="ajuda.campo.combo">Combo unlock: the script starts locked and is only released when the other script of the group (Air Jump or Turbo Boost) meets the rule. Example: the Boost only works after 2 jumps. Only shown with a Jump and a Boost in the same group.</t>
+    <t id="ajuda.op.combo.livre">Free: works normally, without depending on the other script.</t>
+    <t id="ajuda.op.combo.usar">After using X charges: releases after the other one spends X charges in the same cycle. Example: 2 = releases after the 2nd jump.</t>
+    <t id="ajuda.op.combo.carga">After charge N of the other: releases exactly when the other one fires charge N. Releases only once per cycle; a new cycle starts when the other one recharges.</t>
+    <t id="ajuda.op.combo.esgotar">After emptying the other: releases only when the other one has spent every charge. Example: Boost after the last jump.</t>
+    <t id="ajuda.campo.comboN">Charges of the other (X): how many uses of the partner script are needed to release this one. Example: 2 on the Boost = needs 2 Air Jump jumps before it unlocks.</t>
+    <t id="ajuda.campo.comboCarga">Trigger charge (N): exact number of the other script's charge that releases this one. Example: N = 2 releases the Boost on the 2nd jump. Releases only once per cycle: the 3rd jump does not give another Boost until the Jump recharges (landing, re-enter...) and charge N is used again.</t>
+    <t id="ajuda.campo.travarNoCiclo">Lock on partner restart: if this script was released by the partner but you did not use it, and the partner recharged (e.g. the Jump recharged on landing), its charges drop to zero and it goes back to LOCKED until the combo rule is met again. Off, it keeps the released charges.</t>
+    <t id="ajuda.campo.hud">Show HUD on screen: shows the JUMP / BOOST bar with charges and cooldown. Off, the skill works silently (sounds only). If no skill of the map uses the HUD (or the export HUD is OFF in CONFIG), the exported script has no drawing code at all.</t>
+    <t id="ajuda.campo.comboDevolver">Using it refills the other: when you spend this script, the partner's charges come back full and its cycle restarts, creating continuous combos in the air. Example: using the Boost gives back the Air Jump jumps.</t>
+    <t id="ajuda.campo.escala">Charge scaling: strength of each charge. Uniform = all equal. Progressive = each charge changes by a factor (e.g. each jump 35 percent weaker). Per charge = you set the strength and condition of each charge.</t>
+    <t id="ajuda.op.escala.uniforme">Uniform: every charge has the same strength.</t>
+    <t id="ajuda.op.escala.progressivo">Progressive: each charge multiplies the previous one by the Multiplier; see the preview below.</t>
+    <t id="ajuda.op.escala.individual">Per charge: one row per charge, with strength in percent and usage condition (and direction, on the Boost).</t>
+    <t id="ajuda.campo.fator">Multiplier: 0.5 = each charge half of the previous one; 1.5 = 50 percent stronger; 2 = doubles every charge.</t>
+    <t id="ajuda.campo.curva">Curve: Multiplicative applies the factor in cascade (1, 0.65, 0.42...). Linear adds the factor on each charge (1, 0.65, 0.3...).</t>
+    <t id="ajuda.campo.previa">Preview: strength of each charge in percent, in the order of use. Shows what the factor and curve give before testing in game.</t>
+    <t id="ajuda.campo.carga">Charge: strength of this charge in percent (100 = normal) and its usage condition (any, ground or air). On the Boost you also pick the charge direction.</t>
+    <t id="ajuda.campo.forca.airjump">Height: upward force of the jump. 0.35 is a medium jump. The mouse wheel adjusts the value (Shift x10, Alt x0.1).</t>
+    <t id="ajuda.campo.forca.boost">Strength: speed added by the boost. 0.6 is strong. In Hold mode it is the strength per second held.</t>
+    <t id="ajuda.campo.forca.wallride">Strength: how hard the car is pulled to the wall. Higher values stick more.</t>
+    <t id="ajuda.campo.forca.aircontrol">Strength: air control intensity. Higher = the car rotates faster with W, S, A and D in the air.</t>
+    <t id="ajuda.campo.empurrao">Forward push: extra impulse in front of the vehicle when jumping. 0 turns it off; a negative value pushes backwards.</t>
+    <t id="ajuda.campo.recarga.airjump">Cooldown: minimum time between two jumps, in milliseconds (250 = 0.25 s). With Marker it is the minimum time between two touches.</t>
+    <t id="ajuda.campo.recarga.boost">Cooldown: minimum time between two boosts, in milliseconds. In Hold mode it is the wait before the energy bar starts filling again.</t>
+    <t id="ajuda.campo.tempo">Duration: seconds the skill stays active after entering the zone (or the map). 0 = no limit. A countdown shows on the HUD.</t>
+    <t id="ajuda.campo.tecla">Skill on key: on, the Boost works by key, with charges and behavior. Off, it becomes a pad: instant impulse when entering the zone.</t>
+    <t id="ajuda.campo.comportamento">Behavior: Instant gives one impulse when you press. Hold gives a continuous impulse while you hold, spending energy. Chargeable builds strength while held and releases it when you let go of the key.</t>
+    <t id="ajuda.op.comportamento.instantaneo">Instant: one impulse every time you press the key.</t>
+    <t id="ajuda.op.comportamento.segurar">Hold: continuous impulse while the key is pressed; spends the energy bar.</t>
+    <t id="ajuda.op.comportamento.carregar">Chargeable: the longer you hold, the stronger the impulse when you release.</t>
+    <t id="ajuda.campo.direcao">Direction: where the boost pushes. Vehicle forward, up, down, sides, WASD (the direction you press) or Zone rotation (fixed direction set by rotation and pitch).</t>
+    <t id="ajuda.campo.inclinacao">Pitch: vertical angle of the impulse in the Zone rotation direction. 0 = horizontal, 45 = diagonal upwards, negative = downwards.</t>
+    <t id="ajuda.campo.aplicacao">Apply: Add to speed adds the impulse to the current speed. Set speed replaces the car speed with the impulse (exact direction, without keeping the previous speed).</t>
+    <t id="ajuda.op.aplicacao.somar">Add to speed: the impulse is added to the speed the car already has.</t>
+    <t id="ajuda.op.aplicacao.definir">Set speed: the car speed becomes exactly the impulse.</t>
+    <t id="ajuda.campo.energia">Energy (s): for how many seconds you can hold the boost with a full bar.</t>
+    <t id="ajuda.campo.regen">Energy refill (s): how long the bar takes to fill up again after you let go.</t>
+    <t id="ajuda.campo.tempoCarga">Full charge (ms): how long to hold the key to reach 100 percent of the strength in Chargeable mode.</t>
+    <t id="ajuda.campo.off">Destination offset: how far the object moves from its original position (X Y Z). CURRENT uses where you are as the destination. Example: 0 0 10 = goes up 10 meters.</t>
+    <t id="ajuda.campo.rotOff">Rotation offset: how much the object rotates, in degrees, during the movement.</t>
+    <t id="ajuda.campo.gatilho">Trigger: Loop always moves. Proximity moves when a player gets close. Marker moves when someone enters a marker.</t>
+    <t id="ajuda.campo.raio">Radius: distance in meters for the proximity trigger to fire.</t>
+    <t id="ajuda.campo.mk">Trigger marker: position of the marker that starts the movement.</t>
+    <t id="ajuda.campo.duracao">Duration: time of the object's trip, in milliseconds. 1000 = 1 second.</t>
+    <t id="ajuda.campo.easing">Easing: how the movement speeds up and slows down. Linear is constant; InOutQuad smooths start and end; OutBounce bounces at the end.</t>
+    <t id="ajuda.campo.voltar">Return to start: on, the object goes back to its original position after reaching the destination.</t>
+    <t id="ajuda.campo.pausa">Pause: wait in milliseconds at each end before reversing the movement.</t>
+    <t id="ajuda.campo.vel">Spin speed: degrees per second on X, Y and Z. Example: 0 0 45 spins 45 degrees per second on the vertical axis.</t>
+    <t id="ajuda.campo.obj">Object: the Map Editor object this script animates. Click SELECT and then the object in the world.</t>
+    <t id="ajuda.campo.modelo">Vehicle model: model ID, from 400 to 611. Example: 411 = Infernus.</t>
+    <t id="ajuda.campo.cor">Color: R G B values from 0 to 255.</t>
+    <t id="ajuda.campo.dst">Destination: position the teleport sends the vehicle to. POS uses your position and AIM uses the point you aim at.</t>
+    <t id="ajuda.campo.dstr">Destination rotation: direction the vehicle faces on arrival. VEH copies your vehicle rotation.</t>
+    <t id="ajuda.campo.velModo">Vehicle speed: Keep preserves the speed when teleporting, Multiply applies the multiplier and Stop sets the speed to zero.</t>
+    <t id="ajuda.campo.mult">Multiplier: 1 = keeps the speed, 2 = doubles, 0.5 = half.</t>
+    <t id="ajuda.campo.distancia.wallride">Distance: reach in meters to find the side wall.</t>
+    <t id="ajuda.campo.distancia">Distance: how far away, in meters, the text or effect shows for the player.</t>
+    <t id="ajuda.campo.grav">Gravity X Y Z: acceleration inside the zone. The game normal is 0 0 -1; -0.3 makes everything much lighter.</t>
+    <t id="ajuda.campo.estabilizar">Auto-stabilize: the car levels itself when landing.</t>
+    <t id="ajuda.campo.soNoAr">Only in the air: air control only acts while the vehicle is not touching the ground.</t>
+    <t id="ajuda.campo.texto">Text: what floats in the world.</t>
+    <t id="ajuda.campo.tamTexto">Text size: scale of the letters. 2 is a medium size.</t>
+    <t id="ajuda.campo.efeito">Effect: which GTA particle effect shows (fire, smoke, water, sparks...). Use the arrows to change it.</t>
+    <t id="ajuda.campo.rot">Rotation: spin on X, Y and Z in degrees; sets where the effect points.</t>
+    <t id="ajuda.campo.fxVel">Effect speed: 1 = normal, 2 = double.</t>
+    <t id="ajuda.campo.fxDens">Effect density: 1 = normal; higher = more particles.</t>
+    <t id="ajuda.campo.velocidade">Game speed: 1 = normal, 0.3 = strong slow motion inside the zone.</t>
+    <t id="ajuda.campo.global">Whole map: on, the ambient applies to the whole map, with no zone needed.</t>
+    <t id="ajuda.campo.clima">Weather ID: from 0 to 255 (sunny, rain, fog, storm...).</t>
+    <t id="ajuda.campo.hora">Hour of the day: from 0 to 23. 22 = night.</t>
+    <t id="ajuda.campo.minuto">Minute: from 0 to 59, together with the hour.</t>
+    <t id="ajuda.campo.nuvens">Clouds: Keep leaves them alone, Force on or Force off inside the zone.</t>
+    <t id="ajuda.campo.ceuOn">Custom sky: on, you choose the sky colors (top and horizon).</t>
+    <t id="ajuda.campo.ceuTopo">Sky color at the top (R G B from 0 to 255).</t>
+    <t id="ajuda.campo.ceuBase">Sky color at the horizon (R G B from 0 to 255).</t>
+    <t id="ajuda.campo.aguaOn">Custom water: on, you change the water color and opacity.</t>
+    <t id="ajuda.campo.agua">Water color (R G B from 0 to 255).</t>
+    <t id="ajuda.campo.aguaA">Water opacity: 0 = transparent, 255 = fully opaque.</t>
+    <t id="ajuda.campo.cam">Camera position: where the fixed camera sits while you are in the zone. POS uses your position and AIM uses the point you aim at.</t>
+    <t id="ajuda.campo.camr">Camera rotation: where the camera looks in Fixed direction mode. VEH copies your vehicle rotation.</t>
+    <t id="ajuda.campo.olhar">Look at: Follow the player keeps the vehicle centered; Fixed direction uses the camera rotation.</t>
+    <t id="ajuda.campo.shake">Camera shake: 0 = none, 255 = maximum.</t>
+    <t id="ajuda.campo.ancora_o">Anchor: a Map Editor cone that marks the position of this zone. Move it with the arrows, PgUp and PgDn, rotate and scale it; linked scripts share the same anchor. SELECT picks it in the editor.</t>
+    <t id="ajuda.campo.ancora_d">Destination anchor: cone that marks the teleport destination or the camera position. SELECT picks it in the editor so you can move it.</t>
+
+    <!-- ============ v1.0.0: APPEARANCE · HELP · UPDATE ============ -->
+    <t id="ui.update_disponivel">v{atual}  ·  v{nova} available: /atualizarmmth</t>
+    <t id="ajuda.update">New version v{nova} available. Type /atualizarmmth to update: automatic backup, the data/*.json files (map mechanics) are kept.</t>
+    <t id="ajuda.btn.som">Interface sounds on / off (click, hover, open / close). Same switch as CONFIG &gt; Interface sounds.</t>
+    <t id="ajuda.btn.ajuda">Help: tutorial video with clickable chapters, a button to copy the video link and the community links.</t>
+    <t id="cfg.aba_geral">GENERAL</t>
+    <t id="cfg.aba_visual">APPEARANCE</t>
+    <t id="ajuda.cfg.aba_geral">General: interface audio, export, integrated modules, keys and credits.</t>
+    <t id="ajuda.cfg.aba_visual">Appearance: theme, menu font and menu background. Saved only on this PC.</t>
+    <t id="cfg.tema">THEME</t>
+    <t id="cfg.tema_classic">Classic Dark</t>
+    <t id="cfg.tema_carbon">Carbon Orange</t>
+    <t id="ajuda.cfg.tema_classic">Classic Dark: the original Map Tools Hub colors, dark blue-gray panels with #FF7A00 orange.</t>
+    <t id="ajuda.cfg.tema_carbon">Carbon Orange (default): deep black #0D0E12 with vibrant orange #E86F1C bars and high-contrast text.</t>
+    <t id="cfg.fonte">MENU FONT</t>
+    <t id="cfg.fonte_unicode">Unicode (system)</t>
+    <t id="cfg.fonte_amostra">Aa Bb Cc 0123  ·  Map Tools Hub  ·  Turbo Boost &amp; Air Jump</t>
+    <t id="cfg.fonte_fallback">This font has no letters for {idioma}: a compatible font is used automatically while this language is active.</t>
+    <t id="ajuda.cfg.fonte">Menu font: changes the letters of every Map Tools Hub panel. Play, Russo One and Rajdhani are downloaded only when you pick them. Unicode (system) shows any alphabet.</t>
+    <t id="cfg.fundo">MENU BACKGROUND</t>
+    <t id="cfg.fundo_solido">Solid</t>
+    <t id="cfg.fundo_gradiente">Gradient</t>
+    <t id="cfg.fundo_carbono">Carbon</t>
+    <t id="cfg.fundo_grade">Grid</t>
+    <t id="cfg.fundo_custom">Custom</t>
+    <t id="ajuda.cfg.fundo_solido">Solid: the plain theme color, no texture.</t>
+    <t id="ajuda.cfg.fundo_gradiente">Gradient: soft orange glow from the top of the panel.</t>
+    <t id="ajuda.cfg.fundo_carbono">Carbon: carbon fiber weave texture.</t>
+    <t id="ajuda.cfg.fundo_grade">Grid: blueprint style grid lines.</t>
+    <t id="ajuda.cfg.fundo_custom">Custom: your own image (custom_bg.png in the resource or loaded from a URL). Use Darken to keep the text readable.</t>
+    <t id="cfg.escurecer">Darken</t>
+    <t id="ajuda.cfg.escurecer">Darken / opacity: a dark layer over the texture or image so the text stays 100% readable. 0 = image at full strength.</t>
+    <t id="cfg.fundo_url_dica">Image URL (PNG / JPG)...</t>
+    <t id="cfg.fundo_carregar">LOAD</t>
+    <t id="ajuda.cfg.fundo_url">Paste the direct link of a PNG or JPG image and click LOAD. MTA asks you to allow the site; the image is saved on this PC.</t>
+    <t id="cfg.fundo_custom_ok">custom_bg.png found: it is being used as the background.</t>
+    <t id="cfg.fundo_custom_falta">No custom_bg.png yet: load an image URL above (saved on this PC) or ask the server admin to add custom_bg.png to the resource.</t>
+    <t id="cfg.previa">PREVIEW</t>
+    <t id="cfg.visual_local">Theme, font and background are saved only on this PC. Hover an option to see what it does.</t>
+    <t id="aviso.bg_baixando">Downloading background image...</t>
+    <t id="aviso.bg_ok">Background image loaded and saved on this PC.</t>
+    <t id="aviso.bg_erro_url">Invalid URL: it must start with http:// or https://</t>
+    <t id="aviso.bg_erro_rede">Could not download the image (check the link and your connection).</t>
+    <t id="aviso.bg_erro_formato">The link is not a PNG or JPG image.</t>
+    <t id="aviso.bg_erro_disco">Could not save the image on this PC.</t>
+    <t id="aviso.bg_erro_bloqueado">Site not allowed: the image was not downloaded.</t>
+    <t id="aviso.link_copiado">{nome} link copied to the clipboard.</t>
+    <t id="help.titulo">HELP  ·  VIDEO TUTORIAL</t>
+    <t id="help.fechar_hover">Close help (Esc)</t>
+    <t id="help.capitulos">CHAPTERS</t>
+    <t id="help.cap_visao">Overview</t>
+    <t id="help.cap_modulos">Modules</t>
+    <t id="help.copiar_link">COPY VIDEO LINK</t>
+    <t id="help.links">LINKS (copy to clipboard)</t>
+    <t id="help.dica">Click a chapter to jump the video to that moment. Esc or X closes this window and stops the video.</t>
+    <t id="help.sem_video">No tutorial video configured yet: set HELP_VIDEO_URL at the top of help_c.lua.</t>
+    <t id="help.carregando">Loading player...</t>
+    <t id="help.bloqueado">The video player needs YouTube domains that are blocked in your MTA. Click AUTHORIZE PLAYER and accept.</t>
+    <t id="help.autorizar">AUTHORIZE PLAYER</t>
+    <t id="help.erro_browser">The browser is disabled in your MTA settings (Settings &gt; Web Browser). Enable remote websites to watch the tutorial.</t>
+    <t id="help.erro_carregar">Could not load the video. Check your connection and try again.</t>
+    <t id="aviso.update_chat">New version v{nova} available (installed v{atual}). Type /atualizarmmth to update.</t>
+    <t id="aviso.update_verificando">Checking for updates...</t>
+    <t id="aviso.update_em_dia">Already on the latest version (v{versao}). Use /atualizarmmth force to reinstall.</t>
+    <t id="aviso.update_baixando">Downloading {n} file(s) of v{versao}...</t>
+    <t id="aviso.update_ok">Updated to v{versao}: {n} file(s) written, backup in {pasta}. data/*.json kept. Restarting...</t>
+    <t id="aviso.update_falha_baixar">Download failed ({arquivo}). Nothing was changed.</t>
+    <t id="aviso.update_falha_gravar">Could not write {arquivo} (check the permissions). The backup is safe.</t>
+    <t id="aviso.update_reiniciar">Restart the resource manually (restart mmth): the ACL right function.restartResource is missing.</t>
+    <t id="aviso.update_em_andamento">An update is already running.</t>
+    <t id="aviso.update_sem_url">Auto-update not configured: set the update_url setting to the raw.githubusercontent.com folder of the repository.</t>
+    <t id="aviso.update_erro_rede">Could not read version.json from the repository.</t>
+    <t id="aviso.update_sem_permissao">Only admins can update Map Tools Hub.</t>
+
+</lang>

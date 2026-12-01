@@ -1,0 +1,160 @@
+<meta>
+    <info author="Maxral" version="1.0.0" name="Map Tools Hub" description="All-in-One Visual 3D Map Scripting &amp; Mapping Suite" type="script" />
+    <min_mta_version server="1.5.9" client="1.5.9" />
+    <!-- OOP: exigido pelo MSTU e pelo AutoShade (as funções procedurais do MMST continuam iguais) -->
+    <oop>true</oop>
+
+    <!-- Quem pode abrir o hub (Alt+F5 / /mth / /mmst / /smt). Grupos ACL separados por vírgula. -->
+    <settings>
+        <setting name="*allowed_groups" value="Admin,Mapper,SMT" />
+        <!-- Auto-Update (/atualizarmmth): pasta raw do repositório com version.json (+ meta.xml / arquivos) -->
+        <setting name="*update_url" value="https://raw.githubusercontent.com/Maxral/mta-stunt-suite/main/updates/mmth/" />
+        <!-- Quem vê o aviso de atualização no rodapé e pode usar /atualizarmmth -->
+        <setting name="*update_groups" value="Admin" />
+    </settings>
+
+    <!-- SERVIDOR -->
+    <script src="lang_s.luac" type="server" />
+    <script src="smt_export_s.luac" type="server" />
+    <script src="smt_server.luac" type="server" />
+    <script src="updater_s.luac" type="server" />
+
+    <!-- MÓDULOS INTEGRADOS (modules/): manifesto + sandbox nos dois lados, loader por lado.
+         Os scripts das ferramentas NÃO são <script>: o sandbox lê os arquivos e roda cada uma
+         num ambiente isolado (globais / binds / comandos / render liga-desliga por client).
+         Partes server (lidas direto do disco, nunca enviadas ao client):
+           modules/mstu/server/server_main.lua, modules/mstu/server/saveLib.lua, modules/mstu/client/edf.lua
+           modules/autoshade/autoshade_server.lua
+           modules/gute_amt/amt_generate.lua, modules/gute_amt/amt_duplicate.lua
+           modules/mtp/server_compat.lua -->
+    <!-- (type="shared" NAO executou no client: declarados explicitamente como server e client) -->
+    <script src="modules/manifest.luac" type="server" />
+    <script src="modules/sandbox.luac" type="server" />
+    <script src="modules/loader_s.luac" type="server" />
+
+    <!-- CLIENT (ordem importa):
+         lang_c.lua   define L / Lf / Lang e a flag SMT_EDITOR
+         ui_c.lua     toolkit DX (cores, fontes, botões, campos)
+         smt_runtime_c.lua  as 7 mecânicas (o MESMO arquivo é copiado no export standalone)
+         preview3d_c.lua    renderizador 3D do Modo Edição (ANTES do editor: os rótulos 3D
+                        são desenhados primeiro e o painel do menu fica POR CIMA)
+         modules/loader_c.lua  liga / desliga os módulos integrados (API SMTMod)
+         editor_c.lua painel Alt+F5 / Inspetor / CONFIG -->
+    <script src="lang_c.luac" type="client" cache="false" />
+    <script src="ui_c.luac" type="client" cache="false" />
+    <script src="smt_runtime_c.luac" type="client" cache="false" />
+    <script src="preview3d_c.luac" type="client" cache="false" />
+    <script src="modules/manifest.luac" type="client" cache="false" />
+    <script src="modules/sandbox.luac" type="client" cache="false" />
+    <script src="modules/loader_c.luac" type="client" cache="false" />
+    <script src="editor_c.luac" type="client" cache="false" />
+    <!-- help_c.lua  janela AJUDA (?) com player do YouTube; HELP_VIDEO_URL no topo do arquivo -->
+    <script src="help_c.luac" type="client" cache="false" />
+
+    <file src="fonts/bahnschrift.ttf" />
+    <!-- Fontes do menu (CONFIG > APARÊNCIA), SIL Open Font License (fonts/OFL.txt). download="false":
+         o client só baixa a fonte quando o jogador a escolhe (ou quando o idioma AR pede a Tajawal). -->
+    <file src="fonts/play.ttf" download="false" />
+    <file src="fonts/russoone.ttf" download="false" />
+    <file src="fonts/rajdhani.ttf" download="false" />
+    <file src="fonts/tajawal.ttf" download="false" />
+    <!-- Fundo personalizado: coloque custom_bg.png na pasta do resource e descomente a linha abaixo
+         (ou cada jogador carrega uma URL em CONFIG > APARÊNCIA > Fundo do Menu > Personalizado).
+    <file src="custom_bg.png" /> -->
+    <!-- Ícones PNG das mecânicas (NEW MECHANIC / MAP ELEMENTS). Os demais ícones são vetoriais, em DX. -->
+    <file src="icons/moving object.png" />
+    <file src="icons/moving vehicle.png" />
+    <file src="icons/teleport.png" />
+    <file src="icons/jump.png" />
+    <file src="icons/camera.png" />
+    <file src="icons/3dtext.png" />
+    <file src="icons/effect.png" />
+    <file src="icons/slow motion.png" />
+    <file src="icons/watersky.png" />
+
+    <!-- ===== MÓDULO: MSTU - Multi Selection Tool Ultimate v1.2.1 (Krzysztof) ===== -->
+    <file src="modules/mstu/client/main.lua" />
+    <file src="modules/mstu/client/gui.lua" />
+    <file src="modules/mstu/client/krzyLib.lua" />
+    <file src="modules/mstu/client/c_utility.lua" />
+    <file src="modules/mstu/client/selection.lua" />
+    <file src="modules/mstu/client/editor_settings.lua" />
+    <file src="modules/mstu/client/attachment.lua" />
+    <file src="modules/mstu/client/getObjectNameFromModel.lua" />
+    <file src="modules/mstu/client/quaternion_lib.lua" />
+    <file src="modules/mstu/client/edf.lua" />
+    <file src="modules/mstu/client/element_library.lua" />
+    <file src="modules/mstu/client/element_properties.lua" />
+    <file src="modules/mstu/client/cover.lua" />
+    <file src="modules/mstu/client/settings.lua" />
+    <file src="modules/mstu/client/help.lua" />
+    <file src="modules/mstu/client/undo_redo.lua" />
+    <file src="modules/mstu/client/element_preview.lua" />
+    <file src="modules/mstu/client/welcome_message.lua" />
+    <file src="modules/mstu/client/duplicate.lua" />
+    <file src="modules/mstu/client/mirror.lua" />
+    <file src="modules/mstu/colorpicker/colorpicker.lua" />
+    <file src="modules/mstu/colorpicker/palette.png" />
+    <file src="modules/mstu/colorpicker/alpha.png" />
+    <config src="modules/mstu/cover.xml" type="client" />
+    <file src="modules/mstu/data/shaders/color.fx" />
+    <file src="modules/mstu/data/shaders/mta-helper.fx" />
+    <file src="modules/mstu/data/shaders/mirror.fx" />
+    <file src="modules/mstu/data/shaders/mirror_orig.fx" />
+    <file src="modules/mstu/data/images/gui/selection1.png" />
+    <file src="modules/mstu/data/images/gui/selection2.png" />
+    <file src="modules/mstu/data/images/gui/selection3.png" />
+    <file src="modules/mstu/data/images/gui/selection4.png" />
+    <file src="modules/mstu/data/images/gui/clone.png" />
+    <file src="modules/mstu/data/images/gui/destroy.png" />
+    <file src="modules/mstu/data/images/gui/undo.png" />
+    <file src="modules/mstu/data/images/gui/redo.png" />
+    <file src="modules/mstu/data/images/gui/duplicate.png" />
+    <file src="modules/mstu/data/images/gui/mirror.png" />
+    <file src="modules/mstu/data/images/discord.png" />
+    <file src="modules/mstu/data/images/tc.png" />
+    <file src="modules/mstu/data/images/yt.png" />
+    <file src="modules/mstu/data/font/font.otf" />
+    <file src="modules/mstu/data/images/logo.png" />
+    <file src="modules/mstu/data/images/gui/settings.png" />
+    <file src="modules/mstu/data/images/gui/library.png" />
+    <file src="modules/mstu/data/images/gui/help.png" />
+    <file src="modules/mstu/data/images/gui/cover.png" />
+    <file src="modules/mstu/data/images/gui/search.png" />
+    <file src="modules/mstu/data/images/gui/delete.png" />
+    <file src="modules/mstu/data/images/gui/save.png" />
+    <file src="modules/mstu/data/images/gui/open.png" />
+    <file src="modules/mstu/data/images/gui/preview.png" />
+    <file src="modules/mstu/data/images/gui/arrow.png" />
+    <file src="modules/mstu/data/images/material.png" />
+    <file src="modules/mstu/data/images/circle.png" />
+    <file src="modules/mstu/data/images/sound_on.png" />
+    <file src="modules/mstu/data/images/sound_off.png" />
+    <file src="modules/mstu/data/images/gui/measure.png" />
+    <file src="modules/mstu/data/images/gui/reset.png" />
+    <file src="modules/mstu/data/sounds/click.mp3" />
+
+    <!-- ===== MÓDULO: AutoShade v0.0.1 (Gr0x) ===== -->
+    <file src="modules/autoshade/autoshade_client.lua" />
+
+    <!-- ===== MÓDULO: Gute AMT - Arezu's Mapping Toolbox (~pS|Arezu, imagens ~pS|Rextox) ===== -->
+    <file src="modules/gute_amt/amt_gui.lua" />
+    <file src="modules/gute_amt/record/record_c.lua" />
+    <file src="modules/gute_amt/img/cimg.png" />
+    <file src="modules/gute_amt/img/generator_background.png" />
+    <file src="modules/gute_amt/font/bumped.ttf" />
+    <file src="modules/gute_amt/font/Arialic Hollow.ttf" />
+
+    <!-- ===== MÓDULO: MTP - Magic Tool+ v1.4.1 (chris1384, ideia original Mirage / MMT) ===== -->
+    <file src="modules/mtp/config.lua" />
+    <file src="modules/mtp/offsets.lua" />
+    <file src="modules/mtp/client.lua" />
+
+    <!-- MSTU: grava os addons dele em :editor_main/ e reinicia o editor ao instalar
+         (o mesmo que o resource standalone pedia) -->
+    <aclrequest>
+        <right name="general.ModifyOtherObjects" access="true" />
+        <right name="function.restartResource" access="true" />
+    </aclrequest>
+
+</meta>

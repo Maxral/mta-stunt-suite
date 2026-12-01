@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Map Tools Hub (MMST) - IDIOMA: Português (Brasil)
+  Chaves que faltarem aqui usam o texto de lang/en.xml. Traduza só o texto, nunca o id="...".
+-->
+<lang code="PT" name="Português (BR)">
+
+    <t id="geral.boas_vindas">#FF7A00[Map Tools Hub] #AAAAAAIniciado! Aperte #FFFFFF{tecla} #AAAAAA(ou #FFFFFF/mth#AAAAAA) para abrir o Editor 3D de Mapas.</t>
+
+    <!-- ============ MENU PRINCIPAL ============ -->
+    <t id="ui.subtitulo">Mapa: {mapa}</t>
+    <t id="ui.mapa_nao_salvo">(mapa novo - ainda não salvo)</t>
+    <t id="ui.modo_stuntage">MODO: STUNTAGE</t>
+    <t id="ui.modo_full">MODO: FULL (TODOS)</t>
+    <t id="ui.nova_mecanica">NOVA MECÂNICA</t>
+    <t id="ui.elementos">ELEMENTOS DO MAPA ({n})</t>
+    <t id="ui.buscar_lista">Buscar: nome, grupo, tipo...</t>
+    <t id="ui.lista_sem_resultado">Nada encontrado com esta busca / filtro. Limpe a busca (×) ou troque o filtro.</t>
+    <t id="ui.filtro_padrao">Grupos</t>
+    <t id="ui.filtro_recentes">Recentes</t>
+    <t id="ui.filtro_antigos">Antigos</t>
+    <t id="ui.filtro_grupos">Só grupos</t>
+    <t id="ui.filtro_tipo">Por tipo</t>
+    <t id="ui.filtro_padrao_dica">Padrão (grupos unidos)  ·  setas / DEL</t>
+    <t id="ui.filtro_recentes_dica">Mais recentes (último criado no topo)</t>
+    <t id="ui.filtro_antigos_dica">Mais antigos (primeiro criado no topo)</t>
+    <t id="ui.filtro_grupos_dica">Apenas grupos (oculta elementos soltos)</t>
+    <t id="ui.filtro_tipo_dica">Por tipo (Air Jump, Turbo Boost, Moving Object...)</t>
+    <t id="ui.lista_vazia">Nada aqui ainda. Clique numa mecânica acima: o menu fecha e você posiciona direto no mundo.</t>
+    <t id="ui.nada_selecionado">Selecione um elemento à esquerda (duplo clique abre o Inspetor) ou crie uma nova mecânica.</t>
+    <t id="ui.modo_on">MODO EDIÇÃO: ON</t>
+    <t id="ui.modo_off">MODO EDIÇÃO: OFF</t>
+    <t id="ui.preview_todos">PREVIEW TODOS</t>
+    <t id="ui.testar">TESTAR</t>
+    <t id="ui.parar">PARAR</t>
+    <t id="ui.inspetor">INSPETOR</t>
+    <t id="ui.menu">MENU</t>
+    <t id="ui.duplicar">DUPLICAR</t>
+    <t id="ui.add_script">+ ADD FUNÇÃO</t>
+    <t id="ui.add_script_titulo">Adicionar função nesta âncora / grupo</t>
+    <t id="ui.add_script_titulo_mapa">Adicionar skill global neste grupo</t>
+    <t id="ui.grupo_badge">GRUPO {n}</t>
+    <t id="ui.grupo_global">GLOBAL {n}</t>
+    <t id="ui.desatrelar">DESATRELAR</t>
+    <t id="ui.apagar">APAGAR</t>
+    <t id="ui.exportar">EXPORTAR PARA O MAPA</t>
+    <t id="ui.pos">POS</t>
+    <t id="ui.mira">MIRA</t>
+    <t id="ui.veic">VEÍC</t>
+    <t id="ui.sim">SIM</t>
+    <t id="ui.nao">NÃO</t>
+    <t id="ui.selecionar">SELECIONAR</t>
+    <t id="ui.cancelar">CANCELAR</t>
+    <t id="ui.criar_ancora">CRIAR</t>
+    <t id="ui.ancora_ok">Âncora no Map Editor: setas / PgUp / PgDn / girar / escala</t>
+    <t id="ui.ancora_nenhuma">Sem âncora - clique em CRIAR para mover como um objeto</t>
+    <t id="ui.ancora_sem_editor">Map Editor fechado - use POS / MIRA / roda do mouse</t>
+    <t id="ui.objeto_removido">Objeto original removido - clique em SELECIONAR para vincular outro</t>
+    <t id="ui.sfx_on">SFX: ON</t>
+    <t id="ui.sfx_off">SFX: OFF</t>
+    <t id="ui.config">CONFIG</t>
+    <t id="ui.ferramentas">FERRAMENTAS</t>
+    <t id="ui.ferramentas_dica">CONFIG: liga / desliga os módulos</t>
+
+    <!-- ============ PÁGINA CONFIG (SFX, módulos, créditos) ============ -->
+    <t id="cfg.audio">ÁUDIO DA INTERFACE</t>
+    <t id="cfg.sfx_nome">Sons da interface</t>
+    <t id="cfg.sfx_desc">Clique, hover e abrir / fechar painéis (efeitos nativos do GTA).</t>
+    <t id="cfg.export">EXPORTAR</t>
+    <t id="cfg.hudExport_nome">HUD das skills no export</t>
+    <t id="cfg.hudExport_desc">OFF: o mmst_script.lua sai sem a barra PULO / BOOST (zero código de desenho na tela).</t>
+    <t id="cfg.modulos">MÓDULOS INTEGRADOS</t>
+    <t id="cfg.modulos_dica">Salvo neste PC. OFF = binds, comandos e desenhos 100% desligados. KEY: clique e aperte a nova tecla ou combinação (Esc cancela, botão direito = padrão).</t>
+    <t id="cfg.on">ON</t>
+    <t id="cfg.off">OFF</t>
+    <t id="cfg.abrir">ABRIR</t>
+    <t id="cfg.atalho">Atalho: {tecla}</t>
+    <t id="cfg.st_off">Desligado</t>
+    <t id="cfg.st_ativo">Pronto</t>
+    <t id="cfg.st_editor">Aguardando o Map Editor</t>
+    <t id="cfg.st_standalone">Conflito: '{res}' standalone rodando</t>
+    <t id="cfg.st_erro">Carregou com erros ({n}) - veja /debugscript 3</t>
+    <t id="cfg.st_falha">Falha ao carregar</t>
+    <t id="cfg.creditos">CRÉDITOS &amp; COLABORAÇÃO</t>
+    <t id="cfg.creditos_dica">Ferramentas open-source integradas ao MMST, com o crédito dos autores originais.</t>
+    <t id="cfg.por">por {autor}</t>
+    <t id="cfg.licenca">Os módulos integrados mantêm o código e os créditos originais.</t>
+    <t id="cfg.voltar">VOLTAR (Esc)</t>
+    <t id="ui.tecla">TECLA: {tecla}</t>
+    <t id="ui.tecla_ouvindo">APERTE UMA TECLA...</t>
+    <t id="ui.ao_tocar">AO TOCAR</t>
+    <t id="ui.sem_objeto">Sem objeto - clique em SELECIONAR e escolha um no mundo</t>
+    <t id="ui.objeto_info">Modelo {model}  ·  ID {id}</t>
+    <t id="ui.banner_selecao">Mire em um objeto e clique para vincular  ·  F = cursor do Map Editor  ·  Botão direito / ESC cancela</t>
+    <t id="ui.clique_para_selecionar">CLIQUE PARA SELECIONAR</t>
+    <t id="ui.destino">DESTINO</t>
+    <t id="ui.camera">CÂMERA</t>
+    <t id="ui.todos_veiculos">Todos os Veículos</t>
+    <t id="ui.buscar_veiculo">Buscar por nome ou ID (ex.: turismo, 522)...</t>
+    <t id="insp.dica_cursor">Use o cursor do Map Editor (F) para editar aqui</t>
+
+    <t id="modal.apagar_titulo">Apagar elemento?</t>
+    <t id="modal.apagar_texto">"{nome}" e as suas âncoras serão removidos deste mapa.</t>
+    <t id="modal.apagar_raiz_titulo">Apagar o grupo inteiro?</t>
+    <t id="modal.apagar_raiz_texto">"{nome}" é o script principal do grupo. Apagá-lo remove também os {n} script(s) atrelado(s) a ele e a âncora compartilhada. Deseja continuar?</t>
+    <t id="modal.sem_objeto_titulo">Nenhum objeto selecionado</t>
+    <t id="modal.sem_objeto_texto">Nenhum objeto foi selecionado. Deseja remover este script da lista?</t>
+    <t id="modal.sim">SIM (Enter)</t>
+    <t id="modal.nao">NÃO (Esc)</t>
+    <t id="modal.confirmar">APAGAR (Enter)</t>
+    <t id="modal.cancelar">CANCELAR (Esc)</t>
+
+    <!-- ============ TIPOS ============ -->
+    <t id="tipo.moving">Objeto Móvel</t>
+    <t id="tipo.rotating">Objeto Giratório</t>
+    <t id="tipo.teleport">Teleporte Inteligente</t>
+    <t id="tipo.airjump">Air Jump</t>
+    <t id="tipo.wallride">Wall-Ride</t>
+    <t id="tipo.boost">Turbo Boost</t>
+    <t id="tipo.gravity">Zona de Gravidade</t>
+    <t id="tipo.aircontrol">Controle Aéreo</t>
+    <t id="tipo.text3d">Texto 3D</t>
+    <t id="tipo.particle">Efeito de Partícula</t>
+    <t id="tipo.slowmo">Zona Câmera Lenta</t>
+    <t id="tipo.ambiente">Ambiente</t>
+    <t id="tipo.camera">Zona de Câmera</t>
+
+    <t id="tipo.movingvehicle">Veículo Móvel</t>
+    <t id="desc.moving">Move um objeto existente até um offset e volta (loop, proximidade ou marker).</t>
+    <t id="desc.rotating">Gira um objeto existente continuamente em X / Y / Z.</t>
+    <t id="desc.teleport">Zona ou marker que envia o veículo para uma posição + rotação.</t>
+    <t id="desc.airjump">Marker azul: pula ao encostar. Zona 3D ou mapa inteiro: Skill de Pulo na tecla (LSHIFT) com pulo no chão/ar/múltiplo, cargas e duração.</t>
+    <t id="desc.wallride">Dentro da caixa o carro gruda nas paredes laterais e segue andando.</t>
+    <t id="desc.boost">Marker azul: boost ao encostar. Zona 3D ou mapa inteiro: Skill de Boost na tecla (LCTRL), instantâneo, segurar ou carregável, qualquer direção.</t>
+    <t id="desc.gravity">Altera a gravidade do veículo só enquanto estiver dentro da caixa.</t>
+    <t id="desc.aircontrol">Dentro da caixa W/S e A/D giram o carro no ar, com auto-estabilização.</t>
+    <t id="desc.text3d">Texto flutuando no mundo.</t>
+    <t id="desc.particle">Efeito de partícula do GTA (fogo, fumaça, água...).</t>
+    <t id="desc.slowmo">Deixa o jogo mais lento enquanto estiver dentro da caixa.</t>
+    <t id="desc.ambiente">Clima, hora, céu, água e nuvens dentro da caixa (ou no mapa inteiro).</t>
+    <t id="desc.camera">Câmera cinematográfica fixa enquanto estiver dentro da caixa.</t>
+
+    <t id="desc.movingvehicle">Um veículo de verdade que se move como o Objeto Móvel (loop, proximidade ou marker).</t>
+    <!-- ============ CAMPOS ============ -->
+    <t id="campo.nome">Nome</t>
+    <t id="campo.veiculos">Veículos</t>
+    <t id="campo.obj">Objeto</t>
+    <t id="campo.ancora_o">Âncora</t>
+    <t id="campo.ancora_d">Âncora (alvo)</t>
+    <t id="campo.c">Posição</t>
+    <t id="campo.tam">Meia medida X Y Z</t>
+    <t id="campo.yaw">Rotação (graus)</t>
+    <t id="campo.pitch">Inclinação (graus)</t>
+    <t id="campo.esc">Escala</t>
+    <t id="campo.off">Offset do destino</t>
+    <t id="campo.rotOff">Offset de rotação</t>
+    <t id="campo.gatilho">Gatilho</t>
+    <t id="campo.raio">Raio</t>
+    <t id="campo.mk">Posição do marker</t>
+    <t id="campo.mkTam">Tamanho do marker</t>
+    <t id="campo.duracao">Duração (ms)</t>
+    <t id="campo.easing">Easing</t>
+    <t id="campo.voltar">Voltar ao início</t>
+    <t id="campo.pausa">Pausa (ms)</t>
+    <t id="campo.vel">Velocidade (°/s) X Y Z</t>
+    <t id="campo.modo">Origem</t>
+    <t id="campo.dst">Destino</t>
+    <t id="campo.dstr">Rotação do destino</t>
+    <t id="campo.velModo">Velocidade do veículo</t>
+    <t id="campo.mult">Multiplicador</t>
+    <t id="campo.cargas">Cargas</t>
+    <t id="campo.forca">Força</t>
+    <t id="campo.distancia">Distância</t>
+    <t id="campo.direcao">Direção</t>
+    <t id="campo.inclinacao">Inclinação (graus)</t>
+    <t id="campo.aplicacao">Aplicação</t>
+    <t id="campo.tecla">Skill na tecla (off = pad)</t>
+    <t id="campo.recarga">Recarga (ms)</t>
+    <t id="campo.grav">Gravidade X Y Z</t>
+    <t id="campo.estabilizar">Auto-estabilizar</t>
+    <t id="campo.soNoAr">Só no ar</t>
+    <t id="campo.texto">Texto</t>
+    <t id="campo.cor">Cor R G B</t>
+    <t id="campo.tamTexto">Tamanho do texto</t>
+    <t id="campo.efeito">Efeito</t>
+    <t id="campo.rot">Rotação X Y Z</t>
+    <t id="campo.velocidade">Velocidade do jogo</t>
+    <t id="campo.global">Mapa inteiro</t>
+    <t id="campo.clima">ID do clima</t>
+    <t id="campo.hora">Hora</t>
+    <t id="campo.minuto">Minuto</t>
+    <t id="campo.cam">Posição da câmera</t>
+    <t id="campo.camr">Rotação da câmera</t>
+    <t id="campo.olhar">Olhar para</t>
+
+    <t id="campo.modelo">Modelo do veículo</t>
+    <t id="campo.ceuOn">Céu personalizado</t>
+    <t id="campo.ceuTopo">Céu (topo) R G B</t>
+    <t id="campo.ceuBase">Céu (horizonte) R G B</t>
+    <t id="campo.aguaOn">Água personalizada</t>
+    <t id="campo.agua">Cor da água R G B</t>
+    <t id="campo.aguaA">Opacidade da água</t>
+    <t id="campo.nuvens">Nuvens</t>
+    <t id="campo.fxVel">Velocidade do efeito</t>
+    <t id="campo.fxDens">Densidade do efeito</t>
+    <t id="campo.shake">Tremor da câmera</t>
+    <t id="campo.escopo">Escopo</t>
+    <t id="campo.soDentro">Só dentro da zona</t>
+    <t id="campo.teclaNome">Tecla de ativação</t>
+    <t id="campo.modoPulo">Condição de uso</t>
+    <t id="campo.condUso">Condição de uso</t>
+    <t id="campo.resetChao">Recarregar ao pousar</t>
+    <t id="campo.grupoNome">Nome do grupo</t>
+    <t id="campo.modoRecarga">Modo de recarga</t>
+    <t id="campo.tempoRecarga">Tempo de recarga (ms)</t>
+    <t id="campo.tempoCargaPulo">Tempo de carga (ms)</t>
+    <t id="campo.forcaMin">Força mínima (%)</t>
+    <t id="campo.postRechargeDelay">Delay após recarregar (ms)</t>
+    <t id="campo.combo">Liberação por combo</t>
+    <t id="campo.comboN">Cargas do outro</t>
+    <t id="campo.comboCarga">Carga gatilho (N)</t>
+    <t id="campo.travarNoCiclo">Travar ao reiniciar ciclo</t>
+    <t id="campo.hud">Exibir HUD na tela</t>
+    <t id="campo.comboDevolver">Ao usar, repõe o outro</t>
+    <t id="campo.altura">Altura do pulo</t>
+    <t id="campo.empurrao">Impulso frontal</t>
+    <t id="campo.tempo">Duração (s)</t>
+    <t id="campo.comportamento">Comportamento</t>
+    <t id="campo.energia">Energia (s)</t>
+    <t id="campo.regen">Recarga da energia (s)</t>
+    <t id="campo.tempoCarga">Carga total (ms)</t>
+    <t id="campo.preset">Preset</t>
+    <t id="campo.escala">Escala das cargas</t>
+    <t id="campo.fator">Fator multiplicador</t>
+    <t id="campo.curva">Curva</t>
+    <t id="campo.previa">Prévia</t>
+    <t id="campo.carga">Carga {n}</t>
+    <t id="dica.fator">0.5 = metade · 1.5 = +50% · 2.0 = dobra</t>
+    <t id="dica.raio">unidades</t>
+    <t id="dica.mkTam">raio</t>
+    <t id="dica.duracao">1000 = 1 segundo</t>
+    <t id="dica.pausa">espera em cada ponta</t>
+    <t id="dica.mult">1.0 = manter</t>
+    <t id="dica.cargas">0 = ilimitado (só o cooldown) · até 10</t>
+    <t id="dica.tempoRecarga">volta 1 carga a cada X ms após gastar</t>
+    <t id="dica.postRechargeDelay">0 = sem espera extra</t>
+    <t id="dica.comboN_pulo">pulos do Air Jump p/ liberar</t>
+    <t id="dica.comboN_boost">boosts do Turbo Boost p/ liberar</t>
+    <t id="dica.comboCarga">1 = 1º uso · 2 = 2º... · libera 1 vez por ciclo</t>
+    <t id="dica.forca">roda: Shift x10 · Alt x0.1</t>
+    <t id="dica.distancia">unidades</t>
+    <t id="dica.inclinacao">+ sobe / - desce</t>
+    <t id="dica.recarga">tempo entre boosts</t>
+    <t id="dica.yaw">0 = norte</t>
+    <t id="dica.pitch">+ sobe / - desce</t>
+    <t id="dica.esc">multiplica o tamanho</t>
+    <t id="dica.tamTexto">escala</t>
+    <t id="dica.velocidade">1.0 = normal · 0.3 = lento</t>
+    <t id="dica.clima">0 - 255</t>
+    <t id="dica.hora">0 - 23</t>
+    <t id="dica.minuto">0 - 59</t>
+
+    <t id="dica.modelo">400 - 611 (411 = Infernus)</t>
+    <t id="dica.aguaA">0 - 255</t>
+    <t id="dica.fxVel">1.0 = normal</t>
+    <t id="dica.fxDens">1.0 = normal</t>
+    <t id="dica.shake">0 = nenhum · 255 = máximo</t>
+    <t id="dica.teclaNome">clique e aperte qualquer tecla (Esc cancela)</t>
+    <t id="dica.recargaPulo">tempo entre pulos</t>
+    <t id="dica.recargaToque">tempo mínimo entre toques</t>
+    <t id="dica.empurrao">0 = desligado · - empurra para trás</t>
+    <t id="dica.tempo">0 = ilimitado · contador na HUD</t>
+    <t id="dica.energia">tempo segurando com a barra cheia</t>
+    <t id="dica.regen">tempo para encher a barra</t>
+    <t id="dica.tempoCarga">tempo segurando para 100%</t>
+    <t id="dica.forcaHold">impulso por segundo segurando</t>
+    <t id="op.zona">Zona 3D</t>
+    <t id="op.marker">Marker</t>
+    <t id="op.loop">Loop contínuo</t>
+    <t id="op.proximidade">Proximidade</t>
+    <t id="op.manter">Manter</t>
+    <t id="op.multiplicar">Multiplicar</t>
+    <t id="op.zerar">Parar o carro</t>
+    <t id="op.veiculo">Frente do veículo</t>
+    <t id="op.fixa">Rotação da zona</t>
+    <t id="op.somar">Somar à velocidade</t>
+    <t id="op.definir">Definir velocidade</t>
+    <t id="op.ligar">Forçar ligadas</t>
+    <t id="op.desligar">Forçar desligadas</t>
+    <t id="op.seguir">Seguir o jogador</t>
+    <t id="op.fixo">Direção fixa</t>
+    <t id="op.mapa">Mapa inteiro</t>
+    <t id="op.ar">Só no ar</t>
+    <t id="op.chao">Só no chão</t>
+    <t id="op.ambos">Qualquer (Chão + Ar)</t>
+    <t id="op.cc_ambos">Qualquer</t>
+    <t id="op.cc_chao">Chão</t>
+    <t id="op.cc_ar">Ar</t>
+    <t id="op.instantaneo">Instantâneo</t>
+    <t id="op.segurar">Segurar (contínuo)</t>
+    <t id="op.carregar">Carregável</t>
+    <t id="op.cima">Para cima</t>
+    <t id="op.baixo">Para baixo</t>
+    <t id="op.esquerda">Esquerda</t>
+    <t id="op.direita">Direita</t>
+    <t id="op.wasd">Direcional (Veículo)</t>
+    <t id="op.wasd_hibrido">Direcional Híbrido (W/S Carro + A/D Horizontal)</t>
+    <t id="op.wasd_horizontal">Direcional Constante (Horizontal)</t>
+    <t id="op.p_custom">Custom (manual)</t>
+    <t id="op.pj_duplo">Double Jump Clássico</t>
+    <t id="op.pj_decay">Pulo Decrescente (Decay)</t>
+    <t id="op.pj_cresc">Super Salto Crescente</t>
+    <t id="op.pj_inf">Infinite Air Hop</t>
+    <t id="op.pb_multi">Multi-Stage Nitro</t>
+    <t id="op.pb_overheat">Overheat / Decay</t>
+    <t id="op.pb_carga">Carregável</t>
+    <t id="op.pb_down">Downforce / Cola no Chão</t>
+    <t id="op.uniforme">Uniforme (constante)</t>
+    <t id="op.progressivo">Progressivo (multiplicador)</t>
+    <t id="op.individual">Individual por carga</t>
+    <t id="op.geometrica">Multiplicativa (geométrica)</t>
+    <t id="op.linear">Linear (aditiva)</t>
+    <t id="op.herdar">Direção global</t>
+    <t id="op.pouso">Ao pousar</t>
+    <t id="op.tempo">Por tempo</t>
+    <t id="op.reentrar">Ao reentrar na zona / respawn</t>
+    <t id="op.grupo">Por outro script do grupo</t>
+    <t id="op.livre">Livre (independente)</t>
+    <t id="op.usar">Após usar X cargas do outro</t>
+    <t id="op.esgotar">Após esgotar o outro</t>
+    <t id="op.carga">Após a carga N do outro</t>
+
+    <!-- ============ MENSAGENS ============ -->
+    <t id="aviso.sem_permissao">Você não tem permissão para usar o Map Tools Hub (grupo ACL Admin ou mapper autorizado).</t>
+    <t id="aviso.escolha_objeto">Clique no objeto do mundo que esta mecânica vai animar.</t>
+    <t id="aviso.objeto_removido">Objeto original removido do mapa. Clique em SELECIONAR para vincular outro.</t>
+    <t id="aviso.objeto_sem_id">Este objeto não tem ID no Map Editor, então não dá para vincular.</t>
+    <t id="aviso.tecla_definida">Tecla de abertura: {tecla}. O /mth sempre funciona.</t>
+    <t id="geral.boas_vindas_ferr">#FF7A00[Map Tools Hub] #AAAAAAFerramentas: {lista}</t>
+    <t id="aviso.tecla_ferr">{nome}: tecla definida para {tecla}.</t>
+    <t id="aviso.tecla_conflito">{tecla} já é usada por {nome}. Escolha outra tecla.</t>
+    <t id="aviso.smt_on">Maxral Map Script Tool (MMST) ligado.</t>
+    <t id="aviso.smt_off">Maxral Map Script Tool (MMST) desligado: dock, Modo Edição, render 3D e mecânicas desativados. A tecla de abertura e o /mth continuam funcionando.</t>
+    <t id="aviso.smt_desligado">O Map Tools Hub está OFF. Ligue em CONFIG para criar mecânicas.</t>
+    <t id="aviso.objeto_ok">Objeto {model} vinculado.</t>
+    <t id="aviso.ancora_criada">Âncora criada e selecionada: mova com as setas / PgUp / PgDn.</t>
+    <t id="aviso.script_apagado_ancora">Âncora apagada no Map Editor: o script "{nome}" foi removido junto.</t>
+    <t id="aviso.scripts_apagados_ancora">Âncora apagada no Map Editor: {n} scripts removidos junto.</t>
+    <t id="aviso.script_adicionado">{tipo} adicionado na mesma âncora.</t>
+    <t id="aviso.script_adicionado_grupo">{tipo} adicionado ao grupo do mapa inteiro.</t>
+    <t id="aviso.desatrelado">"{nome}" desatrelado: agora é um script independente.</t>
+    <t id="aviso.escopo_bloqueado">Não dá para trocar o grupo para Mapa inteiro: {tipo} só funciona em Zona 3D. Desatrele ou apague esse script antes.</t>
+    <t id="aviso.exportando">Exportando...</t>
+    <t id="aviso.exportado">{n} elemento(s) exportado(s) para {pasta}</t>
+    <t id="aviso.exportado_meta">Cole estas linhas no meta.xml do mapa (já copiadas para a área de transferência):</t>
+    <t id="aviso.exportado_auto">Exportado e configurado automaticamente em :{mapa}/meta.xml! ({arquivo})</t>
+    <t id="aviso.exportado_resumo">{arquivo}: {n} linhas, só com: {lista}.</t>
+    <t id="aviso.exportar_gerar_erro">Falha ao gerar o mmst_script.lua: {erro}. Nada foi alterado no mapa.</t>
+    <t id="aviso.exportado_fallback">Não foi possível gravar em :{mapa}/meta.xml (mapa ainda compactado em .zip, ou sem permissão). Extraia a pasta do mapa e exporte de novo, ou copie os arquivos de {pasta}.</t>
+    <t id="aviso.exportado_sem_mapa">Este mapa ainda não foi salvo no Map Editor, então não há pasta de mapa para configurar. Salve o mapa e exporte de novo, ou use os arquivos de {pasta}.</t>
+    <t id="aviso.exportar_vazio">Nada para exportar: este mapa não tem elementos do MMST.</t>
+    <t id="aviso.exportar_erro">Falha ao exportar (não foi possível gravar os arquivos).</t>
+    <t id="aviso.limite">Limite de elementos atingido ({n}).</t>
+    <t id="aviso.mapa_invalido">Nome de mapa inválido.</t>
+    <t id="aviso.mapa_definido">Agora editando as mecânicas do mapa '{mapa}'.</t>
+    <t id="aviso.uso_smtmap">Mapa atual: {mapa}. Uso: /smtmap &lt;nome do resource do mapa&gt;</t>
+    <t id="aviso.mod_ligado">{nome} ligado.</t>
+    <t id="aviso.mod_desligado">{nome} desligado: binds, comandos e desenhos removidos.</t>
+    <t id="aviso.mod_aguardando">{nome} ligado: ativa assim que o Map Editor estiver rodando.</t>
+    <t id="aviso.mod_standalone">{nome} não iniciou: o resource standalone '{res}' está rodando. Pare-o para usar o integrado.</t>
+    <t id="aviso.mod_erro">{nome} iniciou com erros. Veja /debugscript 3.</t>
+    <t id="aviso.mod_aberto">{nome} aberto.</t>
+    <t id="aviso.mod_aberto_cursor">{nome} aberto. Aperte F (cursor do Map Editor) para usar a janela.</t>
+    <t id="aviso.mod_carregando">{nome} ainda está iniciando, tente de novo em instantes.</t>
+    <t id="aviso.mod_inativo">{nome} não está ativo. Ligue em CONFIG.</t>
+
+    <!-- ============ BARRA DE AJUDA (faixa ao passar o mouse) ============ -->
+    <t id="ajuda.atual">Agora:</t>
+    <t id="ajuda.idle_menu">Passe o mouse sobre qualquer botão, mecânica ou campo para ver aqui o que ele faz e um exemplo de uso. Clique numa mecânica em NOVA MECÂNICA para criá-la; selecione um elemento da lista para editar as propriedades dele à direita.</t>
+    <t id="ajuda.idle_insp">Passe o mouse sobre qualquer campo para ver o que ele faz. As abas no topo trocam entre os scripts do mesmo grupo ou da mesma âncora; MENU abre o Menu Principal.</t>
+    <t id="ajuda.criar">{nome}: {desc} Clique para criar; o menu fecha e você posiciona direto no mundo.</t>
+    <t id="ajuda.lista_busca">Buscar: filtra a lista enquanto você digita, por nome do script, nome do grupo ou tipo de mecânica. Exemplos: jump, boost, grupo 1, rampa.</t>
+    <t id="ajuda.lista_item">Clique para selecionar e editar as propriedades à direita; duplo clique abre o Inspetor. Use as setas para cima e para baixo para navegar e Delete para apagar.</t>
+    <t id="ajuda.lista_item_grupo">Script de um grupo atrelado (contorno laranja). O primeiro do grupo é o principal: apagá-lo apaga o grupo inteiro, com confirmação. Duplo clique abre o Inspetor com as abas do grupo.</t>
+    <t id="ajuda.filtro_padrao">Grupos (padrão): lista na ordem normal e mantém os scripts de cada grupo juntos, com o contorno laranja e a árvore ligando o script principal aos filhos. Clique para trocar o filtro.</t>
+    <t id="ajuda.filtro_recentes">Recentes: mostra do último script criado para o primeiro, sem agrupar. Filtro temporário: ao reiniciar o jogo a lista volta para Grupos.</t>
+    <t id="ajuda.filtro_antigos">Antigos: mostra do primeiro script criado para o último, sem agrupar. Filtro temporário: ao reiniciar o jogo a lista volta para Grupos.</t>
+    <t id="ajuda.filtro_grupos">Só grupos: esconde os scripts soltos e mostra apenas os combos atrelados. Útil para revisar rapidamente todos os grupos do mapa.</t>
+    <t id="ajuda.filtro_tipo">Por tipo: agrupa a lista por mecânica (Air Jump, Turbo Boost, Objeto Móvel...), com um cabeçalho para cada tipo. Cada script de grupo mostra o nome do grupo ao lado.</t>
+    <t id="ajuda.btn.edicao">Modo Edição: liga ou desliga os desenhos 3D e as âncoras das mecânicas no mapa. Ligado, você vê e seleciona tudo; desligado, o mundo fica limpo para testar de verdade.</t>
+    <t id="ajuda.btn.preview">Preview todos: anima todos os objetos móveis e giratórios ao mesmo tempo, mesmo editando no Map Editor, para você ver o resultado final sem testar um por um.</t>
+    <t id="ajuda.btn.config">Configurações: sons da interface, módulos integrados (MSTU e outros), tecla de abertura do menu, créditos e a aba APARÊNCIA (tema, fonte do menu e fundo).</t>
+    <t id="ajuda.btn.testar">Testar: executa agora a animação deste objeto, para ver o movimento antes de exportar. Clique em PARAR para voltar ao normal.</t>
+    <t id="ajuda.btn.parar">Parar: encerra o teste e devolve o objeto à posição original.</t>
+    <t id="ajuda.btn.inspetor">Inspetor: abre o painel compacto no canto direito com este script (e as abas do grupo) e fecha o menu, para você editar enquanto olha o mapa.</t>
+    <t id="ajuda.btn.duplicar">Duplicar: cria uma cópia independente do script selecionado, com âncora própria e fora de qualquer grupo. Para criar um script atrelado use + ADD FUNÇÃO.</t>
+    <t id="ajuda.btn.add">Adicionar função: cria outro script no mesmo lugar (mesma âncora) ou no mesmo grupo do Mapa inteiro, formando um grupo atrelado. Exemplo: um Turbo Boost junto do Air Jump para fazer combos.</t>
+    <t id="ajuda.btn.apagar">Apagar: remove o script selecionado e as âncoras que ninguém mais usa. Se for o script principal de um grupo, apaga o grupo inteiro, depois de pedir confirmação.</t>
+    <t id="ajuda.btn.exportar">Exportar para o mapa: gera um único mmst_script.lua só com o código das mecânicas deste mapa, grava na pasta do mapa e deixa o meta.xml dele com uma linha só. Se o mapa estiver em .zip, gera a cópia em export_ para você copiar.</t>
+    <t id="ajuda.btn.modo">Modo: STUNTAGE mostra só as mecânicas de stunt (movimento, teleporte, Air Jump, Turbo Boost...). FULL mostra todas, incluindo texto 3D, partículas, câmera, ambiente e câmera lenta.</t>
+    <t id="ajuda.btn.idioma">Idioma da interface: English, Português, Español, Русский ou العربية. Vale para todos os menus do Map Tools Hub, inclusive esta barra de ajuda e a HUD das skills.</t>
+    <t id="ajuda.btn.fechar">Fechar o menu. Para abrir de novo use Alt+F5 ou o comando /mth.</t>
+    <t id="ajuda.btn.arrastar">Arraste a barra do título para mover esta janela.</t>
+    <t id="ajuda.btn.ferramenta">{nome}: abre esta ferramenta integrada. A tecla mostrada no botão é o atalho dela; ela pode ser trocada na página de configurações.</t>
+    <t id="ajuda.btn.menu_insp">Abre ou fecha o Menu Principal sem sair do Inspetor.</t>
+    <t id="ajuda.btn.fechar_insp">Fecha o Inspetor. Os valores já foram salvos automaticamente.</t>
+    <t id="ajuda.btn.aba">{nome}: troca para este script do grupo ou da mesma âncora. Os scripts atrelados compartilham a posição, o tamanho e o escopo.</t>
+    <t id="ajuda.btn.desatrelar">Desatrelar: tira este script do grupo e o torna 100% independente (em Zona 3D ele ganha uma âncora própria). Só scripts filhos podem ser desatrelados; o principal não.</t>
+
+    <!-- ============ AJUDA: CAMPOS ============ -->
+    <t id="ajuda.campo.nome">Nome: como este script aparece na lista ELEMENTOS DO MAPA. Use nomes claros, por exemplo Boost da rampa final, para achar rápido depois.</t>
+    <t id="ajuda.campo.grupoNome">Nome do grupo: nome do grupo de scripts atrelados, mostrado no selo laranja da lista. Vale para todos os scripts do grupo. Deixe vazio para voltar ao nome padrão (GRUPO 1, GLOBAL 1...).</t>
+    <t id="ajuda.campo.veiculos">Veículos: quais veículos ativam este script (todos por padrão). Clique no + para escolher modelos específicos. Exemplo: só o Infernus (411) consegue usar este Boost.</t>
+    <t id="ajuda.campo.escopo">Escopo: Zona 3D vale só dentro de uma caixa ou marker posicionado no mundo. Mapa inteiro vale em qualquer lugar do mapa, sem âncora. Num grupo, trocar o escopo troca o de todos os scripts atrelados juntos.</t>
+    <t id="ajuda.op.escopo.zona">Zona 3D: o script age só dentro da zona que você posiciona.</t>
+    <t id="ajuda.op.escopo.mapa">Mapa inteiro: o script age em todo o mapa, sem zona nem âncora.</t>
+    <t id="ajuda.campo.modo">Origem: Zona 3D usa uma caixa com tamanho e rotação. Marker usa um marker redondo no chão. O marker azul dá o impulso na hora em que encosta, sem tecla; a Zona 3D libera tecla, cargas e todas as opções.</t>
+    <t id="ajuda.op.modo.zona">Zona 3D: caixa com tamanho e rotação.</t>
+    <t id="ajuda.op.modo.marker">Marker: círculo no chão, só o tamanho dele.</t>
+    <t id="ajuda.campo.c">Posição: coordenadas X Y Z do centro. POS usa onde seu personagem está e MIRA usa o ponto para onde a câmera aponta. Também dá para mover a âncora com as setas no Map Editor.</t>
+    <t id="ajuda.campo.tam">Meia medida: metade do tamanho da caixa em X, Y e Z. Exemplo: 3 3 3 gera uma caixa de 6 por 6 por 6 metros. A roda do mouse ajusta o campo selecionado.</t>
+    <t id="ajuda.campo.yaw">Rotação: giro da zona em graus (0 = norte). VEÍC copia a direção do seu veículo. No Boost com direção Rotação da zona, define para onde o impulso vai.</t>
+    <t id="ajuda.campo.esc">Escala: multiplica o tamanho da zona inteira. 2 = o dobro. Útil para ajustar a zona sem refazer as medidas.</t>
+    <t id="ajuda.campo.mkTam">Tamanho do marker: raio do marker redondo, em metros.</t>
+    <t id="ajuda.campo.preset">Preset: modelos prontos, como Double Jump clássico ou Nitro em estágios. Ele só preenche os campos abaixo; depois tudo continua editável e o preset volta para Custom.</t>
+    <t id="ajuda.campo.soDentro">Só dentro da zona: ligado, a skill funciona só dentro da zona e some ao sair. Desligado, depois de entrar você mantém a skill fora dela até acabar o tempo ou as cargas.</t>
+    <t id="ajuda.campo.teclaNome">Tecla de ativação: clique e aperte a tecla desejada (Esc cancela). LSHIFT e LCTRL funcionam sozinhas. Padrão: pulo no Shift e boost no Ctrl.</t>
+    <t id="ajuda.campo.modoPulo">Condição de uso: quando o pulo pode ser usado. Qualquer = no chão ou no ar. Só no chão = com as rodas no asfalto. Só no ar = só em voo, como o pulo duplo clássico. No Individual por carga cada carga tem a sua.</t>
+    <t id="ajuda.campo.condUso">Condição de uso: quando o boost pode ser usado. Fora da condição ele não dispara e não gasta carga. Exemplo: Só no ar impede o boost no chão. No Individual por carga cada carga tem a sua condição.</t>
+    <t id="ajuda.op.condUso.ambos">Qualquer: funciona no chão e no ar.</t>
+    <t id="ajuda.op.condUso.chao">Só no chão: só com as rodas tocando o chão.</t>
+    <t id="ajuda.op.condUso.ar">Só no ar: só com o veículo voando.</t>
+    <t id="ajuda.campo.cargas">Cargas: quantas vezes a skill pode ser usada antes de recarregar. 0 = ilimitado (vale só a recarga entre usos). Máximo 10. Exemplo: 2 cargas no Air Jump = pulo duplo.</t>
+    <t id="ajuda.campo.modoRecarga">Modo de recarga: define quando as cargas gastas voltam. Pode ser ao pousar, por tempo, ao reentrar na zona ou quando outro script do grupo liberar. Aparece só com cargas limitadas.</t>
+    <t id="ajuda.op.modoRecarga.pouso">Ao pousar: as cargas voltam quando as rodas tocam o chão depois de um voo. Gastar no chão não recarrega na hora.</t>
+    <t id="ajuda.op.modoRecarga.tempo">Por tempo: volta 1 carga a cada X milissegundos depois do uso (veja Tempo de recarga).</t>
+    <t id="ajuda.op.modoRecarga.reentrar">Ao reentrar na zona: nunca recarrega sozinho; só volta ao sair e entrar de novo na zona (ou ao dar respawn, no Mapa inteiro).</t>
+    <t id="ajuda.op.modoRecarga.grupo">Por outro script do grupo: as cargas só voltam quando a regra de Liberação por combo for cumprida pelo outro script.</t>
+    <t id="ajuda.campo.tempoRecarga">Tempo de recarga: milissegundos até voltar 1 carga no modo Por tempo. Exemplo: 3000 = 3 segundos por carga.</t>
+    <t id="ajuda.campo.comportamento.airjump">Comportamento: Instantâneo pula assim que você aperta a tecla. Carregável enche uma barra de força enquanto você segura e pula ao soltar, com altura e impulso frontal proporcionais à carga. Segurar (contínuo) aplica propulsão vertical contínua enquanto a tecla está pressionada, gastando a barra de Energia.</t>
+    <t id="ajuda.campo.tempoCarga.airjump">Tempo de carga (ms): quanto tempo segurar a tecla para chegar a 100 por cento da força do pulo no modo Carregável.</t>
+    <t id="ajuda.campo.forcaMin">Força mínima (%): força de um pulo solto na hora no modo Carregável. 20 = mesmo um toque rápido dá 20 por cento do pulo.</t>
+    <t id="ajuda.campo.energia.airjump">Energia (s): por quantos segundos você sustenta a propulsão do pulo com a barra cheia.</t>
+    <t id="ajuda.campo.regen.airjump">Recarga da energia (s): quanto tempo a barra leva para encher de novo depois que você solta, conforme o Modo de recarga (ao pousar ou por tempo).</t>
+    <t id="ajuda.campo.postRechargeDelay">Delay após recarregar: milissegundos em que o pulo fica bloqueado depois que as cargas são recarregadas (ao pousar, reentrar na zona ou reiniciar o ciclo). A HUD mostra o tempo restante (PULO: AGUARDE 1.2s). 0 = sem espera extra. Exemplo: 1000 = 1 segundo.</t>
+    <t id="ajuda.campo.combo">Liberação por combo: o script começa bloqueado e só libera quando o outro script do grupo (Air Jump ou Turbo Boost) cumprir a regra. Exemplo: o Boost só funciona depois de 2 pulos. Aparece só com um Jump e um Boost no mesmo grupo.</t>
+    <t id="ajuda.op.combo.livre">Livre: funciona normalmente, sem depender do outro script.</t>
+    <t id="ajuda.op.combo.usar">Após usar X cargas: libera depois que o outro gastar X cargas no mesmo ciclo. Exemplo: 2 = libera após o 2º pulo.</t>
+    <t id="ajuda.op.combo.carga">Após a carga N do outro: libera exatamente quando o outro dispara a carga N. Libera só 1 vez por ciclo; um novo ciclo começa quando o outro recarrega.</t>
+    <t id="ajuda.op.combo.esgotar">Após esgotar o outro: libera só quando o outro gastar todas as cargas. Exemplo: Boost depois do último pulo.</t>
+    <t id="ajuda.campo.comboN">Cargas do outro (X): quantos usos do script parceiro são necessários para liberar este. Exemplo: 2 no Boost = precisa de 2 pulos do Air Jump antes de liberar.</t>
+    <t id="ajuda.campo.comboCarga">Carga gatilho (N): número exato da carga do outro script que libera este. Exemplo: N = 2 libera o Boost no 2º pulo. Libera só 1 vez por ciclo: o 3º pulo não dá outro Boost até o Jump recarregar (pouso, reentrada...) e a carga N ser usada de novo.</t>
+    <t id="ajuda.campo.travarNoCiclo">Travar ao reiniciar ciclo: se este script foi liberado pelo parceiro mas você não usou, e o parceiro recarregou (ex.: o Jump recarregou ao pousar), as cargas dele zeram e ele volta a BLOQUEADO até a regra do combo ser cumprida de novo. Desligado, ele mantém as cargas liberadas.</t>
+    <t id="ajuda.campo.hud">Exibir HUD na tela: mostra a barra PULO / BOOST com cargas e recarga. Desligado, a skill funciona em silêncio (só os sons). Se nenhuma skill do mapa usar a HUD (ou o HUD no export estiver OFF em CONFIG), o script exportado sai sem nenhum código de desenho.</t>
+    <t id="ajuda.campo.comboDevolver">Ao usar, repõe o outro: quando você gasta este script, as cargas do parceiro voltam cheias e o ciclo dele recomeça, criando combos contínuos no ar. Exemplo: usar o Boost devolve os pulos do Air Jump.</t>
+    <t id="ajuda.campo.escala">Escala das cargas: força de cada carga. Uniforme = todas iguais. Progressivo = cada carga muda por um fator (ex.: cada pulo 35 por cento mais fraco). Individual = você define a força e a condição de cada carga.</t>
+    <t id="ajuda.op.escala.uniforme">Uniforme: todas as cargas têm a mesma força.</t>
+    <t id="ajuda.op.escala.progressivo">Progressivo: cada carga multiplica a anterior pelo Fator; veja a prévia abaixo.</t>
+    <t id="ajuda.op.escala.individual">Individual por carga: uma linha por carga, com força em porcentagem e condição de uso (e direção, no Boost).</t>
+    <t id="ajuda.campo.fator">Fator multiplicador: 0,5 = cada carga com metade da anterior; 1,5 = 50 por cento mais forte; 2 = dobra a cada carga.</t>
+    <t id="ajuda.campo.curva">Curva: Multiplicativa aplica o fator em cascata (1, 0,65, 0,42...). Linear soma o fator a cada carga (1, 0,65, 0,3...).</t>
+    <t id="ajuda.campo.previa">Prévia: força de cada carga em porcentagem na ordem de uso. Mostra o resultado do fator e da curva antes de testar no jogo.</t>
+    <t id="ajuda.campo.carga">Carga: força desta carga em porcentagem (100 = normal) e a condição de uso (qualquer, chão ou ar). No Boost você também escolhe a direção da carga.</t>
+    <t id="ajuda.campo.forca.airjump">Altura: força do pulo para cima. 0,35 é um pulo médio. A roda do mouse ajusta o valor (Shift x10, Alt x0,1).</t>
+    <t id="ajuda.campo.forca.boost">Força: velocidade adicionada pelo boost. 0,6 é forte. No modo Segurar, é a força por segundo segurando.</t>
+    <t id="ajuda.campo.forca.wallride">Força: o quanto o carro é puxado para a parede. Valores maiores grudam mais.</t>
+    <t id="ajuda.campo.forca.aircontrol">Força: intensidade do controle aéreo. Maior = o carro gira mais rápido com W, S, A e D no ar.</t>
+    <t id="ajuda.campo.empurrao">Empurrão frontal: impulso extra para a frente do veículo ao pular. 0 desliga; valor negativo empurra para trás.</t>
+    <t id="ajuda.campo.recarga.airjump">Recarga: tempo mínimo entre dois pulos, em milissegundos (250 = 0,25 s). Com Marker, é o tempo mínimo entre dois toques.</t>
+    <t id="ajuda.campo.recarga.boost">Recarga: tempo mínimo entre dois boosts, em milissegundos. No modo Segurar, é a espera antes de a barra de energia voltar a encher.</t>
+    <t id="ajuda.campo.tempo">Duração: segundos que a skill fica ativa depois de entrar na zona (ou no mapa). 0 = sem limite. Um contador aparece na HUD.</t>
+    <t id="ajuda.campo.tecla">Skill na tecla: ligado, o Boost funciona por tecla, com cargas e comportamento. Desligado, vira um pad: impulso na hora ao entrar na zona.</t>
+    <t id="ajuda.campo.comportamento">Comportamento: Instantâneo dá um impulso ao apertar. Segurar dá impulso contínuo enquanto você segura, gastando a energia. Carregável acumula força segurando e solta ao largar a tecla.</t>
+    <t id="ajuda.op.comportamento.instantaneo">Instantâneo: um impulso a cada vez que você aperta a tecla.</t>
+    <t id="ajuda.op.comportamento.segurar">Segurar: impulso contínuo enquanto a tecla está pressionada; gasta a barra de energia.</t>
+    <t id="ajuda.op.comportamento.carregar">Carregável: quanto mais tempo segura, mais forte o impulso na hora de soltar.</t>
+    <t id="ajuda.campo.direcao">Direção: para onde o boost empurra. Frente do veículo, cima, baixo, laterais, WASD (a direção que você pressiona) ou Rotação da zona (direção fixa definida pela rotação e inclinação).</t>
+    <t id="ajuda.campo.inclinacao">Inclinação: ângulo vertical do impulso na direção Rotação da zona. 0 = horizontal, 45 = diagonal para cima, valor negativo = para baixo.</t>
+    <t id="ajuda.campo.aplicacao">Aplicação: Somar adiciona o impulso à velocidade atual. Definir troca a velocidade do carro pelo impulso (direção exata, sem herdar a velocidade anterior).</t>
+    <t id="ajuda.op.aplicacao.somar">Somar: o impulso se soma à velocidade que o carro já tem.</t>
+    <t id="ajuda.op.aplicacao.definir">Definir: a velocidade do carro passa a ser exatamente o impulso.</t>
+    <t id="ajuda.campo.energia">Energia (s): por quantos segundos você consegue segurar o boost com a barra cheia.</t>
+    <t id="ajuda.campo.regen">Recarga da energia (s): quanto tempo a barra leva para encher de novo depois que você solta.</t>
+    <t id="ajuda.campo.tempoCarga">Carga total (ms): quanto tempo segurar a tecla para chegar a 100 por cento da força no modo Carregável.</t>
+    <t id="ajuda.campo.off">Deslocamento: quanto o objeto se move a partir da posição original (X Y Z). ATUAL usa onde você está como destino. Exemplo: 0 0 10 = sobe 10 metros.</t>
+    <t id="ajuda.campo.rotOff">Rotação extra: quanto o objeto gira, em graus, durante o movimento.</t>
+    <t id="ajuda.campo.gatilho">Gatilho: Loop se move sempre. Proximidade se move quando um jogador chega perto. Marker se move quando alguém entra num marker.</t>
+    <t id="ajuda.campo.raio">Raio: distância em metros para o gatilho de proximidade disparar.</t>
+    <t id="ajuda.campo.mk">Marker do gatilho: posição do marker que dispara o movimento.</t>
+    <t id="ajuda.campo.duracao">Duração: tempo da ida do objeto, em milissegundos. 1000 = 1 segundo.</t>
+    <t id="ajuda.campo.easing">Suavização: como o movimento acelera e freia. Linear é constante; InOutQuad suaviza começo e fim; OutBounce quica no final.</t>
+    <t id="ajuda.campo.voltar">Voltar ao início: ligado, o objeto retorna à posição original depois de chegar ao destino.</t>
+    <t id="ajuda.campo.pausa">Pausa: espera em milissegundos em cada ponta antes de inverter o movimento.</t>
+    <t id="ajuda.campo.vel">Velocidade de giro: graus por segundo em X, Y e Z. Exemplo: 0 0 45 gira 45 graus por segundo no eixo vertical.</t>
+    <t id="ajuda.campo.obj">Objeto: o objeto do Map Editor que este script anima. Clique em SELECIONAR e depois no objeto no mundo.</t>
+    <t id="ajuda.campo.modelo">Modelo do veículo: ID do modelo, de 400 a 611. Exemplo: 411 = Infernus.</t>
+    <t id="ajuda.campo.cor">Cor: valores R G B de 0 a 255.</t>
+    <t id="ajuda.campo.dst">Destino: posição para onde o teleporte envia o veículo. POS usa a sua posição e MIRA usa o ponto apontado.</t>
+    <t id="ajuda.campo.dstr">Rotação do destino: direção em que o veículo fica ao chegar. VEÍC copia a rotação do seu veículo.</t>
+    <t id="ajuda.campo.velModo">Velocidade do veículo: Manter conserva a velocidade ao teleportar, Multiplicar aplica o multiplicador e Parar zera a velocidade.</t>
+    <t id="ajuda.campo.mult">Multiplicador: 1 = mantém a velocidade, 2 = dobra, 0,5 = metade.</t>
+    <t id="ajuda.campo.distancia.wallride">Distância: alcance em metros para encontrar a parede lateral.</t>
+    <t id="ajuda.campo.distancia">Distância: a que distância, em metros, o texto ou o efeito aparece para o jogador.</t>
+    <t id="ajuda.campo.grav">Gravidade X Y Z: aceleração dentro da zona. O normal do jogo é 0 0 -1; -0,3 deixa tudo bem mais leve.</t>
+    <t id="ajuda.campo.estabilizar">Auto-estabilizar: o carro se nivela sozinho ao aterrissar.</t>
+    <t id="ajuda.campo.soNoAr">Só no ar: o controle aéreo só age quando o veículo está sem tocar o chão.</t>
+    <t id="ajuda.campo.texto">Texto: o que aparece flutuando no mundo.</t>
+    <t id="ajuda.campo.tamTexto">Tamanho do texto: escala das letras. 2 é um tamanho médio.</t>
+    <t id="ajuda.campo.efeito">Efeito: qual efeito de partícula do GTA aparece (fogo, fumaça, água, faíscas...). Use as setas para trocar.</t>
+    <t id="ajuda.campo.rot">Rotação: giro em X, Y e Z em graus; define para onde o efeito aponta.</t>
+    <t id="ajuda.campo.fxVel">Velocidade do efeito: 1 = normal, 2 = o dobro.</t>
+    <t id="ajuda.campo.fxDens">Densidade do efeito: 1 = normal; maior = mais partículas.</t>
+    <t id="ajuda.campo.velocidade">Velocidade do jogo: 1 = normal, 0,3 = câmera lenta forte dentro da zona.</t>
+    <t id="ajuda.campo.global">Mapa inteiro: ligado, o ambiente vale em todo o mapa, sem precisar de zona.</t>
+    <t id="ajuda.campo.clima">ID do clima: de 0 a 255 (ensolarado, chuva, neblina, tempestade...).</t>
+    <t id="ajuda.campo.hora">Hora do dia: de 0 a 23. 22 = noite.</t>
+    <t id="ajuda.campo.minuto">Minuto: de 0 a 59, junto com a hora.</t>
+    <t id="ajuda.campo.nuvens">Nuvens: Manter não mexe, Forçar ligadas ou Forçar desligadas dentro da zona.</t>
+    <t id="ajuda.campo.ceuOn">Céu personalizado: ligado, você escolhe as cores do céu (topo e horizonte).</t>
+    <t id="ajuda.campo.ceuTopo">Cor do céu no topo (R G B de 0 a 255).</t>
+    <t id="ajuda.campo.ceuBase">Cor do céu no horizonte (R G B de 0 a 255).</t>
+    <t id="ajuda.campo.aguaOn">Água personalizada: ligado, você muda a cor e a opacidade da água.</t>
+    <t id="ajuda.campo.agua">Cor da água (R G B de 0 a 255).</t>
+    <t id="ajuda.campo.aguaA">Opacidade da água: 0 = transparente, 255 = totalmente opaca.</t>
+    <t id="ajuda.campo.cam">Posição da câmera: onde a câmera fixa fica enquanto você está na zona. POS usa a sua posição e MIRA usa o ponto apontado.</t>
+    <t id="ajuda.campo.camr">Rotação da câmera: para onde a câmera olha no modo Direção fixa. VEÍC copia a rotação do seu veículo.</t>
+    <t id="ajuda.campo.olhar">Olhar: Seguir o jogador mantém o veículo no centro; Direção fixa usa a rotação da câmera.</t>
+    <t id="ajuda.campo.shake">Tremor da câmera: 0 = nenhum, 255 = máximo.</t>
+    <t id="ajuda.campo.ancora_o">Âncora: um cone do Map Editor que marca a posição desta zona. Mova com as setas, PgUp e PgDn, gire e escale; os scripts atrelados compartilham a mesma âncora. SELECIONAR a escolhe no editor.</t>
+    <t id="ajuda.campo.ancora_d">Âncora do destino: cone que marca o destino do teleporte ou a posição da câmera. SELECIONAR a escolhe no editor para mover.</t>
+
+    <!-- ============ v1.0.0: APARÊNCIA · AJUDA · ATUALIZAÇÃO ============ -->
+    <t id="ui.update_disponivel">v{atual}  ·  v{nova} disponível: /atualizarmmth</t>
+    <t id="ajuda.update">Nova versão v{nova} disponível. Digite /atualizarmmth para atualizar: backup automático e os arquivos data/*.json (mecânicas dos mapas) são preservados.</t>
+    <t id="ajuda.btn.som">Liga / desliga os sons da interface (clique, hover, abrir / fechar). É o mesmo switch de CONFIG &gt; Sons da interface.</t>
+    <t id="ajuda.btn.ajuda">Ajuda: vídeo tutorial com capítulos clicáveis, botão para copiar o link do vídeo e os links da comunidade.</t>
+    <t id="cfg.aba_geral">GERAL</t>
+    <t id="cfg.aba_visual">APARÊNCIA</t>
+    <t id="ajuda.cfg.aba_geral">Geral: áudio da interface, exportação, módulos integrados, teclas e créditos.</t>
+    <t id="ajuda.cfg.aba_visual">Aparência: tema, fonte do menu e fundo do menu. Salvo só neste PC.</t>
+    <t id="cfg.tema">TEMA</t>
+    <t id="cfg.tema_classic">Classic Dark</t>
+    <t id="cfg.tema_carbon">Carbon Orange</t>
+    <t id="ajuda.cfg.tema_classic">Classic Dark: as cores originais do Map Tools Hub, painéis cinza-azulados escuros com laranja #FF7A00.</t>
+    <t id="ajuda.cfg.tema_carbon">Carbon Orange (padrão): preto profundo #0D0E12 com barras laranja vibrante #E86F1C e texto de alto contraste.</t>
+    <t id="cfg.fonte">FONTE DO MENU</t>
+    <t id="cfg.fonte_unicode">Unicode (sistema)</t>
+    <t id="cfg.fonte_amostra">Aa Bb Cc 0123  ·  Map Tools Hub  ·  Turbo Boost &amp; Air Jump  ·  ação, coração</t>
+    <t id="cfg.fonte_fallback">Esta fonte não tem as letras de {idioma}: uma fonte compatível é usada automaticamente enquanto este idioma estiver ativo.</t>
+    <t id="ajuda.cfg.fonte">Fonte do menu: muda as letras de todos os painéis do Map Tools Hub. Play, Russo One e Rajdhani só são baixadas quando você as escolhe. Unicode (sistema) mostra qualquer alfabeto.</t>
+    <t id="cfg.fundo">FUNDO DO MENU</t>
+    <t id="cfg.fundo_solido">Sólido</t>
+    <t id="cfg.fundo_gradiente">Gradiente</t>
+    <t id="cfg.fundo_carbono">Carbono</t>
+    <t id="cfg.fundo_grade">Grade</t>
+    <t id="cfg.fundo_custom">Personalizado</t>
+    <t id="ajuda.cfg.fundo_solido">Sólido: a cor lisa do tema, sem textura.</t>
+    <t id="ajuda.cfg.fundo_gradiente">Gradiente: brilho laranja suave vindo do topo do painel.</t>
+    <t id="ajuda.cfg.fundo_carbono">Carbono: textura de trama de fibra de carbono.</t>
+    <t id="ajuda.cfg.fundo_grade">Grade: linhas de grade no estilo planta técnica.</t>
+    <t id="ajuda.cfg.fundo_custom">Personalizado: sua própria imagem (custom_bg.png no resource ou carregada de uma URL). Use o Escurecimento para manter o texto legível.</t>
+    <t id="cfg.escurecer">Escurecimento</t>
+    <t id="ajuda.cfg.escurecer">Escurecimento / opacidade: camada escura sobre a textura ou imagem para o texto ficar 100% legível. 0 = imagem com força total.</t>
+    <t id="cfg.fundo_url_dica">URL da imagem (PNG / JPG)...</t>
+    <t id="cfg.fundo_carregar">CARREGAR</t>
+    <t id="ajuda.cfg.fundo_url">Cole o link direto de uma imagem PNG ou JPG e clique em CARREGAR. O MTA pede para você autorizar o site; a imagem fica salva neste PC.</t>
+    <t id="cfg.fundo_custom_ok">custom_bg.png encontrado: está sendo usado como fundo.</t>
+    <t id="cfg.fundo_custom_falta">Ainda não há custom_bg.png: carregue uma URL de imagem acima (salva neste PC) ou peça ao admin do servidor para colocar custom_bg.png no resource.</t>
+    <t id="cfg.previa">PRÉ-VISUALIZAÇÃO</t>
+    <t id="cfg.visual_local">Tema, fonte e fundo ficam salvos só neste PC. Passe o mouse numa opção para ver o que ela faz.</t>
+    <t id="aviso.bg_baixando">Baixando a imagem de fundo...</t>
+    <t id="aviso.bg_ok">Imagem de fundo carregada e salva neste PC.</t>
+    <t id="aviso.bg_erro_url">URL inválida: precisa começar com http:// ou https://</t>
+    <t id="aviso.bg_erro_rede">Não foi possível baixar a imagem (confira o link e a sua conexão).</t>
+    <t id="aviso.bg_erro_formato">O link não é uma imagem PNG ou JPG.</t>
+    <t id="aviso.bg_erro_disco">Não foi possível salvar a imagem neste PC.</t>
+    <t id="aviso.bg_erro_bloqueado">Site não autorizado: a imagem não foi baixada.</t>
+    <t id="aviso.link_copiado">Link do {nome} copiado para a área de transferência.</t>
+    <t id="help.titulo">AJUDA  ·  VÍDEO TUTORIAL</t>
+    <t id="help.fechar_hover">Fechar ajuda (Esc)</t>
+    <t id="help.capitulos">CAPÍTULOS</t>
+    <t id="help.cap_visao">Visão Geral</t>
+    <t id="help.cap_modulos">Módulos</t>
+    <t id="help.copiar_link">COPIAR LINK DO VÍDEO</t>
+    <t id="help.links">LINKS (copia para a área de transferência)</t>
+    <t id="help.dica">Clique num capítulo para avançar o vídeo até aquele momento. Esc ou X fecha esta janela e para o vídeo.</t>
+    <t id="help.sem_video">Nenhum vídeo tutorial configurado ainda: defina HELP_VIDEO_URL no topo do help_c.lua.</t>
+    <t id="help.carregando">Carregando o player...</t>
+    <t id="help.bloqueado">O player de vídeo precisa de domínios do YouTube que estão bloqueados no seu MTA. Clique em AUTORIZAR PLAYER e aceite.</t>
+    <t id="help.autorizar">AUTORIZAR PLAYER</t>
+    <t id="help.erro_browser">O navegador está desativado nas configurações do MTA (Configurações &gt; Navegador Web). Ative os sites remotos para assistir ao tutorial.</t>
+    <t id="help.erro_carregar">Não foi possível carregar o vídeo. Verifique a conexão e tente de novo.</t>
+    <t id="aviso.update_chat">Nova versão v{nova} disponível (instalada v{atual}). Digite /atualizarmmth para atualizar.</t>
+    <t id="aviso.update_verificando">Verificando atualizações...</t>
+    <t id="aviso.update_em_dia">Já está na versão mais recente (v{versao}). Use /atualizarmmth force para reinstalar.</t>
+    <t id="aviso.update_baixando">Baixando {n} arquivo(s) da v{versao}...</t>
+    <t id="aviso.update_ok">Atualizado para a v{versao}: {n} arquivo(s) gravado(s), backup em {pasta}. data/*.json preservados. Reiniciando...</t>
+    <t id="aviso.update_falha_baixar">Falha no download ({arquivo}). Nada foi alterado.</t>
+    <t id="aviso.update_falha_gravar">Não foi possível gravar {arquivo} (verifique as permissões). O backup está seguro.</t>
+    <t id="aviso.update_reiniciar">Reinicie o resource manualmente (restart mmth): falta o direito ACL function.restartResource.</t>
+    <t id="aviso.update_em_andamento">Já existe uma atualização em andamento.</t>
+    <t id="aviso.update_sem_url">Auto-update não configurado: defina o setting update_url com a pasta raw.githubusercontent.com do repositório.</t>
+    <t id="aviso.update_erro_rede">Não foi possível ler o version.json do repositório.</t>
+    <t id="aviso.update_sem_permissao">Só admins podem atualizar o Map Tools Hub.</t>
+
+</lang>
